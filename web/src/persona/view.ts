@@ -27,7 +27,7 @@ export function wordsOf(s: Snapshot): string[] {
     .filter((e) => s.emotions[e] >= WORD_THRESHOLD)
     .sort((a, b) => s.emotions[b] - s.emotions[a])
     .map((e) => WORDS[e]);
-  const words = s.load.overload >= OVERLOADED ? ['on tilt', ...found] : found;
+  const words = s.load.tilt >= OVERLOADED ? ['on tilt', ...found] : found;
   return words.slice(0, MAX_WORDS);
 }
 

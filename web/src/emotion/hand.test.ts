@@ -72,6 +72,38 @@ describe.each(['lola', 'mallorca'] as const)('the hand as %s lives it', (key) =>
     expect(folded.relief).toBeLessThan(0.02);
   });
 
+  it('is glad of the pot she won, however good her cards looked', () => {
+    const won = after(key, [
+      deal(0.85),
+      { kind: 'street', equity: 0.95, ...money(6, 3, 2) },
+      { kind: 'result', netBb: 12, decided: 'heFolded' },
+    ]);
+    const queens = after(key, [deal(0.85)], 2 * PAUSE_S);
+    expect(won.joy).toBeGreaterThan(queens.joy + 0.1);
+  });
+
+  it('is nervous, not on tilt, before anything is lost', () => {
+    const engine = createEngine(PERSONALITIES[key]);
+    for (const event of pushedOff) {
+      engine.event(event);
+      engine.step(PAUSE_S);
+    }
+    const { load, emotions } = engine.snapshot();
+    expect(emotions.fear).toBeGreaterThan(0.3);
+    expect(load.overload).toBeGreaterThan(0.4);
+    expect(load.tilt).toBeLessThan(0.05);
+  });
+
+  it('regrets a third of a buy-in left behind, even to a small last bet', () => {
+    const left = after(key, [
+      deal(0.5),
+      { kind: 'opponentBet', sizeBb: 3, equity: 0.3 },
+      { kind: 'result', netBb: -30, decided: 'sheFolded' },
+    ]);
+    expect(left.distress + left.anger).toBeGreaterThan(0.15);
+    expect(left.relief).toBe(0);
+  });
+
   it('hardly notices an ordinary open or a cheap fold', () => {
     const open: TableEvent[] = [
       deal(0.4),

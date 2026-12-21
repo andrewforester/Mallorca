@@ -66,7 +66,7 @@ const BLANK = {
   unexpected: 0,
 };
 
-type Judged = 'control' | 'robbed' | 'escaped' | 'borne';
+type Judged = 'control' | 'robbed' | 'borne';
 type Axes = Omit<Appraisal, Judged> & Partial<Pick<Appraisal, Judged>>;
 
 function deal(e: Extract<TableEvent, { kind: 'deal' }>): Axes {
@@ -142,14 +142,12 @@ function heFolded(netBb: number, traits: Traits): Axes {
 function sheFolded(netBb: number, belief: number, pressedBb: number): Axes {
   const pushed = 0.8 * scaled(pressedBb);
   const regret = 0.35 * smoothstep(0.35, 0.75, belief);
-  const escaped = (1 - regret) * (1 - scaled(pressedBb)) ** 2;
+  const invested = 0.5 * settled(netBb);
   return {
     ...BLANK,
     opponent: 1,
-    resolved: escaped,
-    escaped,
     expected: belief,
-    value: -settled(netBb) * (1 - (1 - regret) * (1 - pushed)),
+    value: -settled(netBb) * (1 - (1 - regret) * (1 - pushed) * (1 - invested)),
     reason: `she folded, ${Math.abs(netBb)} bb gone, belief ${pct(belief)}`,
   };
 }
@@ -251,7 +249,6 @@ export function appraisalOf(e: TableEvent, c: AppraisalContext): Appraisal | nul
         ...axes,
         control: axes.control ?? c.traits.coping,
         robbed: axes.robbed ?? axes.luck * axes.expected,
-        escaped: axes.escaped ?? 0,
         borne: axes.borne ?? 0,
       };
 }

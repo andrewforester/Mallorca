@@ -31,6 +31,7 @@ export interface LoadReading {
   intensity: number;
   strain: number;
   overload: number;
+  tilt: number;
   reach: number;
   composure: number;
   discipline: number;

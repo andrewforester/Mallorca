@@ -17,7 +17,6 @@ export interface Appraisal {
   opponent: number;
   luck: number;
   robbed: number;
-  escaped: number;
   borne: number;
   expected: number;
   unexpected: number;
@@ -29,7 +28,7 @@ const FELT = 0.005;
 
 type Amounts = Partial<Record<Emotion, number>>;
 
-function badRealized(a: Appraisal, m: number, now: Emotions): Amounts {
+function badRealized(a: Appraisal, m: number): Amounts {
   const { opponent, robbed, expected, control, self } = a;
   return {
     distress: m * (1 - (opponent + robbed) * control),
@@ -37,7 +36,6 @@ function badRealized(a: Appraisal, m: number, now: Emotions): Amounts {
     anger: m * opponent * control,
     shame: m * self,
     disappointment: m * expected * (1 - control),
-    relief: now.fear * a.escaped,
   };
 }
 
@@ -53,7 +51,7 @@ function amountsOf(a: Appraisal, now: Emotions): Amounts {
   const m = remainder(Math.abs(a.value), a.borne);
   const bad = a.value < 0;
   if (a.realized) {
-    return bad ? badRealized(a, m, now) : goodRealized(a, m, now);
+    return bad ? badRealized(a, m) : goodRealized(a, m, now);
   }
   return bad ? badProspective(a, m) : { hope: m };
 }

@@ -1,3 +1,5 @@
+import { wordsOf } from '../persona/view.ts';
+import { REACTION_S } from '../persona/index.ts';
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '../cards/index.ts';
 import { PERSONALITIES } from '../emotion/index.ts';
@@ -52,7 +54,9 @@ describe('journal', () => {
     const result = journal[0];
     expect(result?.impulses.length).toBeGreaterThan(0);
     expect(result?.impulses.every((i) => i.reason.length > 0)).toBe(true);
-    expect(result?.words).toEqual(conversation.moodWords());
+    const landed = conversation.feelingAt(badBeat.length * 1000 + REACTION_S * 1000);
+    expect(result?.words).toEqual(wordsOf(landed));
+    expect(result?.words).not.toContain('pleased');
     expect(journal.every((e) => !e.spoke)).toBe(true);
   });
 

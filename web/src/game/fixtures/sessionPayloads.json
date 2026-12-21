@@ -172,7 +172,7 @@
         "occasion": "you won a 18 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.19
+          "intensity": 0.21
         },
         "words": {
           "min": 2,
@@ -277,7 +277,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.23
+          "intensity": 0.26
         },
         "words": {
           "min": 2,
@@ -371,7 +371,7 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.31
+          "intensity": 0.34
         },
         "words": {
           "min": 1,
@@ -459,7 +459,7 @@
         "occasion": "the player bet the river and showed a bluff; you won a 42 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.48
+          "intensity": 0.54
         },
         "words": {
           "min": 3,
@@ -583,7 +583,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "pride",
-          "intensity": 0.35
+          "intensity": 0.34
         },
         "words": {
           "min": 2,
@@ -697,7 +697,7 @@
         "occasion": "you lost a 16 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.21
+          "intensity": 0.28
         },
         "words": {
           "min": 2,
@@ -828,7 +828,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.39
+          "intensity": 0.44
         },
         "words": {
           "min": 2,
@@ -951,7 +951,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.25
+          "intensity": 0.29
         },
         "words": {
           "min": 2,
@@ -1073,7 +1073,7 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.41
+          "intensity": 0.47
         },
         "words": {
           "min": 2,
@@ -1194,11 +1194,11 @@
         "occasion": "the player raised on the river",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.26
+          "intensity": 0.31
         },
         "words": {
           "min": 2,
-          "max": 7
+          "max": 4
         },
         "humour": null,
         "claim": {
@@ -1325,11 +1325,11 @@
         "occasion": "you stayed in before the flop",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.46
+          "intensity": 0.51
         },
         "words": {
           "min": 2,
-          "max": 7
+          "max": 4
         },
         "humour": {
           "style": "affiliative",
@@ -1453,7 +1453,7 @@
         "occasion": "the player raised on the turn",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.21
+          "intensity": 0.25
         },
         "words": {
           "min": 1,
@@ -1584,11 +1584,11 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.4
+          "intensity": 0.47
         },
         "words": {
           "min": 2,
-          "max": 7
+          "max": 4
         },
         "humour": null,
         "claim": {
@@ -1716,7 +1716,7 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.18
+          "intensity": 0.2
         },
         "words": {
           "min": 2,
@@ -1839,8 +1839,8 @@
         "act": "enjoy",
         "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "relief",
-          "intensity": 0.21
+          "emotion": "joy",
+          "intensity": 0.64
         },
         "words": {
           "min": 2,
@@ -1986,7 +1986,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.55
+          "intensity": 0.59
         },
         "words": {
           "min": 2,
@@ -2113,11 +2113,156 @@
       },
       "plan": {
         "version": 2,
+        "act": "complain",
+        "occasion": "you lost a 18 bb pot",
+        "voice": {
+          "emotion": "distress",
+          "intensity": 0.47
+        },
+        "words": {
+          "min": 2,
+          "max": 4
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "complete",
+          "board": ["Jd", "6s", "7c", "5h", "Jc"],
+          "potBb": 18,
+          "stacksBb": {
+            "her": 147,
+            "player": 109
+          },
+          "actions": [
+            "Mallorca posts 10",
+            "player posts 20",
+            "Mallorca calls 10",
+            "player checks",
+            "flop Jd 6s 7c",
+            "player raises to 80",
+            "Mallorca raises to 160",
+            "player calls 80",
+            "turn 5h",
+            "player checks",
+            "Mallorca checks",
+            "river Jc",
+            "player checks",
+            "Mallorca checks",
+            "Mallorca shows Td Ah",
+            "player shows 5s 8c",
+            "player wins 360"
+          ],
+          "card": null,
+          "result": {
+            "won": false,
+            "potBb": 18
+          },
+          "shown": {
+            "her": ["Td", "Ah"],
+            "player": ["5s", "8c"]
+          }
+        },
+        "heard": null,
+        "session": {
+          "hands": 15,
+          "netBb": 41,
+          "playerBluffsShown": 1,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 2,
+            "mockBluff": 1
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 10,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 15,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
+      },
+      "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Bluffing?"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
         "act": "react",
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.45
+          "intensity": 0.49
         },
         "words": {
           "min": 1,
@@ -2186,10 +2331,6 @@
       },
       "recent": [
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
           "speaker": "player",
           "text": "Bluffing?"
         },
@@ -2216,6 +2357,10 @@
         {
           "speaker": "mallorca",
           "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         }
       ],
       "debug": false
@@ -2238,7 +2383,7 @@
         "occasion": "you lost a 16 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.42
+          "intensity": 0.46
         },
         "words": {
           "min": 2,
@@ -2331,10 +2476,6 @@
       },
       "recent": [
         {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
-        {
           "speaker": "mallorca",
           "text": "Sure"
         },
@@ -2353,6 +2494,10 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2383,7 +2528,7 @@
         "occasion": "you stayed in on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.38
+          "intensity": 0.4
         },
         "words": {
           "min": 2,
@@ -2392,7 +2537,7 @@
         "humour": {
           "style": "aggressive",
           "target": "play",
-          "intensity": "soft",
+          "intensity": "clear",
           "softened": true
         },
         "claim": {
@@ -2471,10 +2616,6 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
           "text": "Here we go"
         },
         {
@@ -2488,6 +2629,10 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2522,7 +2667,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.47
+          "intensity": 0.52
         },
         "words": {
           "min": 1,
@@ -2598,10 +2743,6 @@
       },
       "recent": [
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
           "speaker": "player",
           "text": "Nice hand"
         },
@@ -2612,6 +2753,10 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2646,11 +2791,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "concede",
+        "act": "complain",
         "occasion": "you lost a 18 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.43
+          "intensity": 0.46
         },
         "words": {
           "min": 2,
@@ -2743,16 +2888,16 @@
       },
       "recent": [
         {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
           "speaker": "mallorca",
           "text": "Here we go"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2795,7 +2940,7 @@
         "occasion": "you stayed in on the turn",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.51
+          "intensity": 0.55
         },
         "words": {
           "min": 1,
@@ -2877,11 +3022,11 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
-          "text": "Sure"
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2928,7 +3073,7 @@
         "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.35
+          "intensity": 0.38
         },
         "words": {
           "min": 2,
@@ -3062,7 +3207,7 @@
         "occasion": "the player called your bet and you lost a 18 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.46
+          "intensity": 0.5
         },
         "words": {
           "min": 2,
@@ -3208,7 +3353,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.5
+          "intensity": 0.52
         },
         "words": {
           "min": 2,
@@ -3340,7 +3485,7 @@
         "occasion": "you bet on the river",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.39
+          "intensity": 0.43
         },
         "words": {
           "min": 2,
@@ -3478,7 +3623,7 @@
         "occasion": "the player raised on the turn",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.51
+          "intensity": 0.53
         },
         "words": {
           "min": 1,
@@ -3615,7 +3760,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.49
+          "intensity": 0.51
         },
         "words": {
           "min": 1,
@@ -3744,8 +3889,8 @@
         "act": "react",
         "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "relief",
-          "intensity": 0.3
+          "emotion": "joy",
+          "intensity": 0.6
         },
         "words": {
           "min": 1,
@@ -3890,7 +4035,7 @@
         "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.53
+          "intensity": 0.58
         },
         "words": {
           "min": 2,
@@ -4019,7 +4164,7 @@
         "occasion": "you stayed in on the river",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.52
+          "intensity": 0.56
         },
         "words": {
           "min": 2,
@@ -4158,7 +4303,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.45
+          "intensity": 0.49
         },
         "words": {
           "min": 2,
@@ -4289,7 +4434,7 @@
         "occasion": "you lost a 18 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.48
+          "intensity": 0.5
         },
         "words": {
           "min": 2,
@@ -4434,7 +4579,7 @@
         "occasion": "the player bet the river and showed a bluff; you won a 42 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.56
+          "intensity": 0.6
         },
         "words": {
           "min": 3,
@@ -4580,7 +4725,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.42
+          "intensity": 0.44
         },
         "words": {
           "min": 2,
@@ -4712,7 +4857,7 @@
         "occasion": "you won a 16 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.57
+          "intensity": 0.61
         },
         "words": {
           "min": 2,
@@ -4857,7 +5002,7 @@
         "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.41
+          "intensity": 0.44
         },
         "words": {
           "min": 2,
@@ -4983,7 +5128,7 @@
         "occasion": "you won a 18 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.58
+          "intensity": 0.61
         },
         "words": {
           "min": 2,
@@ -5133,8 +5278,8 @@
         "act": "react",
         "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "relief",
-          "intensity": 0.25
+          "emotion": "joy",
+          "intensity": 0.62
         },
         "words": {
           "min": 1,
@@ -5279,7 +5424,7 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.52
+          "intensity": 0.56
         },
         "words": {
           "min": 2,
@@ -5403,7 +5548,7 @@
         "occasion": "the player raised on the river",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.38
+          "intensity": 0.39
         },
         "words": {
           "min": 2,
@@ -5542,7 +5687,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.4
+          "intensity": 0.42
         },
         "words": {
           "min": 2,
@@ -5674,7 +5819,7 @@
         "occasion": "you lost a 16 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.4
+          "intensity": 0.44
         },
         "words": {
           "min": 2,
@@ -5819,7 +5964,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.21
+          "intensity": 0.23
         },
         "words": {
           "min": 2,
@@ -5952,7 +6097,7 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.36
+          "intensity": 0.39
         },
         "words": {
           "min": 2,
@@ -6089,7 +6234,7 @@
         "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.34
+          "intensity": 0.36
         },
         "words": {
           "min": 2,
@@ -6218,7 +6363,7 @@
         "occasion": "you bet on the river",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.31
+          "intensity": 0.34
         },
         "words": {
           "min": 2,
@@ -6353,7 +6498,7 @@
         "occasion": "you stayed in before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.48
+          "intensity": 0.5
         },
         "words": {
           "min": 1,
@@ -6476,7 +6621,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.43
+          "intensity": 0.5
         },
         "words": {
           "min": 3,
@@ -6609,8 +6754,8 @@
         "act": "answer",
         "occasion": "the player said something",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.47
+          "emotion": "joy",
+          "intensity": 0.55
         },
         "words": {
           "min": 3,
@@ -6754,7 +6899,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.58
+          "intensity": 0.64
         },
         "words": {
           "min": 3,
@@ -6899,7 +7044,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.56
+          "intensity": 0.59
         },
         "words": {
           "min": 3,
@@ -6990,7 +7135,7 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Sure"
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -7043,7 +7188,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.51
+          "intensity": 0.55
         },
         "words": {
           "min": 3,
@@ -7188,7 +7333,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.61
+          "intensity": 0.65
         },
         "words": {
           "min": 3,
@@ -7333,7 +7478,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.57
+          "intensity": 0.62
         },
         "words": {
           "min": 3,
@@ -7477,7 +7622,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.58
+          "intensity": 0.62
         },
         "words": {
           "min": 3,
@@ -7644,1257 +7789,1257 @@
       "stickiness": 0.881601379
     },
     {
-      "aggression": 1.238499559,
-      "bluff": 0.699248418,
-      "tightness": 0.748026185,
-      "sizing": 0.841793817,
-      "stickiness": 0.865284051
+      "aggression": 1.238875602,
+      "bluff": 0.699424559,
+      "tightness": 0.747870939,
+      "sizing": 0.842132846,
+      "stickiness": 0.865376802
     },
     {
-      "aggression": 1.238458778,
-      "bluff": 0.704633077,
-      "tightness": 0.738944828,
-      "sizing": 0.84550294,
-      "stickiness": 0.866578896
+      "aggression": 1.238597472,
+      "bluff": 0.704694519,
+      "tightness": 0.73880645,
+      "sizing": 0.845749819,
+      "stickiness": 0.866428474
     },
     {
-      "aggression": 1.210532981,
-      "bluff": 0.697749096,
-      "tightness": 0.734516409,
-      "sizing": 0.836127442,
-      "stickiness": 0.846763702
+      "aggression": 1.181866622,
+      "bluff": 0.690627599,
+      "tightness": 0.729535505,
+      "sizing": 0.828179696,
+      "stickiness": 0.824944702
     },
     {
-      "aggression": 1.217623397,
-      "bluff": 0.701740466,
-      "tightness": 0.736131557,
-      "sizing": 0.842470385,
-      "stickiness": 0.852668036
+      "aggression": 1.19057189,
+      "bluff": 0.695295148,
+      "tightness": 0.73157135,
+      "sizing": 0.835742258,
+      "stickiness": 0.831867435
     },
     {
-      "aggression": 1.208292691,
-      "bluff": 0.695191792,
-      "tightness": 0.741068547,
-      "sizing": 0.843027736,
-      "stickiness": 0.838291742
+      "aggression": 1.182336744,
+      "bluff": 0.689115217,
+      "tightness": 0.736386214,
+      "sizing": 0.83719134,
+      "stickiness": 0.818063031
     },
     {
-      "aggression": 1.188723144,
-      "bluff": 0.684437007,
-      "tightness": 0.747099138,
-      "sizing": 0.833896609,
-      "stickiness": 0.820873258
+      "aggression": 1.162101413,
+      "bluff": 0.678231991,
+      "tightness": 0.742336834,
+      "sizing": 0.827447218,
+      "stickiness": 0.800952005
     },
     {
-      "aggression": 1.175200634,
-      "bluff": 0.67783931,
-      "tightness": 0.749834858,
-      "sizing": 0.829652755,
-      "stickiness": 0.807645934
+      "aggression": 1.149452216,
+      "bluff": 0.671953319,
+      "tightness": 0.744866678,
+      "sizing": 0.823191449,
+      "stickiness": 0.788868439
     },
     {
-      "aggression": 1.311154431,
-      "bluff": 0.774165382,
-      "tightness": 0.711400474,
-      "sizing": 0.931767736,
-      "stickiness": 0.927231711
+      "aggression": 1.304350263,
+      "bluff": 0.775191662,
+      "tightness": 0.708756829,
+      "sizing": 0.934288134,
+      "stickiness": 0.921095752
     },
     {
-      "aggression": 1.321807688,
-      "bluff": 0.782982005,
-      "tightness": 0.713228873,
-      "sizing": 0.949277481,
-      "stickiness": 0.932905686
+      "aggression": 1.317233739,
+      "bluff": 0.788335449,
+      "tightness": 0.70845199,
+      "sizing": 0.9576635,
+      "stickiness": 0.928023215
     },
     {
-      "aggression": 1.313661419,
-      "bluff": 0.770430723,
-      "tightness": 0.730905894,
-      "sizing": 0.948369776,
-      "stickiness": 0.921726048
+      "aggression": 1.309391864,
+      "bluff": 0.777967155,
+      "tightness": 0.724800852,
+      "sizing": 0.960956549,
+      "stickiness": 0.916575924
     },
     {
-      "aggression": 1.31223341,
-      "bluff": 0.771034944,
-      "tightness": 0.727308378,
-      "sizing": 0.947124151,
-      "stickiness": 0.92050406
+      "aggression": 1.308391221,
+      "bluff": 0.77860207,
+      "tightness": 0.721316252,
+      "sizing": 0.959640054,
+      "stickiness": 0.915675085
     },
     {
-      "aggression": 1.425470678,
-      "bluff": 0.902283539,
-      "tightness": 0.685710802,
-      "sizing": 1.085382199,
-      "stickiness": 1.028612865
+      "aggression": 1.429860458,
+      "bluff": 0.924908854,
+      "tightness": 0.67934659,
+      "sizing": 1.113468414,
+      "stickiness": 1.032110707
     },
     {
-      "aggression": 1.374513297,
-      "bluff": 0.842046257,
-      "tightness": 0.706515304,
-      "sizing": 1.03879799,
-      "stickiness": 0.969963802
+      "aggression": 1.381880483,
+      "bluff": 0.865352551,
+      "tightness": 0.699273596,
+      "sizing": 1.070470143,
+      "stickiness": 0.975179073
     },
     {
-      "aggression": 1.358727395,
-      "bluff": 0.836870089,
-      "tightness": 0.698113222,
-      "sizing": 1.027947865,
-      "stickiness": 0.955643039
+      "aggression": 1.36784043,
+      "bluff": 0.861639264,
+      "tightness": 0.690526219,
+      "sizing": 1.061327312,
+      "stickiness": 0.961949019
     },
     {
-      "aggression": 1.416126497,
-      "bluff": 0.907536147,
-      "tightness": 0.684746444,
-      "sizing": 1.09985174,
-      "stickiness": 1.016753232
+      "aggression": 1.420395672,
+      "bluff": 0.928554735,
+      "tightness": 0.678694408,
+      "sizing": 1.126234214,
+      "stickiness": 1.019600632
     },
     {
-      "aggression": 1.485021256,
-      "bluff": 0.974941918,
-      "tightness": 0.671813491,
-      "sizing": 1.188668292,
-      "stickiness": 1.060634518
+      "aggression": 1.486882024,
+      "bluff": 0.994877118,
+      "tightness": 0.666602858,
+      "sizing": 1.212868256,
+      "stickiness": 1.061330611
     },
     {
-      "aggression": 1.498518614,
-      "bluff": 1.016687185,
-      "tightness": 0.667358549,
-      "sizing": 1.197383761,
-      "stickiness": 1.113444404
+      "aggression": 1.508949807,
+      "bluff": 1.05309453,
+      "tightness": 0.661332419,
+      "sizing": 1.237247463,
+      "stickiness": 1.12517031
     },
     {
-      "aggression": 1.475163696,
-      "bluff": 0.988044949,
-      "tightness": 0.670544819,
-      "sizing": 1.17319413,
-      "stickiness": 1.084914694
+      "aggression": 1.487374033,
+      "bluff": 1.025326607,
+      "tightness": 0.66423653,
+      "sizing": 1.214693207,
+      "stickiness": 1.098070136
     },
     {
-      "aggression": 1.465707531,
-      "bluff": 0.958457125,
-      "tightness": 0.683413295,
-      "sizing": 1.160278386,
-      "stickiness": 1.063689034
+      "aggression": 1.478859168,
+      "bluff": 0.994804194,
+      "tightness": 0.676562976,
+      "sizing": 1.202164154,
+      "stickiness": 1.076928381
     },
     {
-      "aggression": 1.431969083,
-      "bluff": 0.950930923,
-      "tightness": 0.662955539,
-      "sizing": 1.14253522,
-      "stickiness": 1.026000693
+      "aggression": 1.449498333,
+      "bluff": 0.992811461,
+      "tightness": 0.655572048,
+      "sizing": 1.190266449,
+      "stickiness": 1.042300684
     },
     {
-      "aggression": 1.377867846,
-      "bluff": 0.884217536,
-      "tightness": 0.676349718,
-      "sizing": 1.069193968,
-      "stickiness": 0.979886084
+      "aggression": 1.364772347,
+      "bluff": 0.901807589,
+      "tightness": 0.665223036,
+      "sizing": 1.094337004,
+      "stickiness": 0.964471664
     },
     {
-      "aggression": 1.36221216,
-      "bluff": 0.866472678,
-      "tightness": 0.680967025,
-      "sizing": 1.05471972,
-      "stickiness": 0.962709127
+      "aggression": 1.353468212,
+      "bluff": 0.890697141,
+      "tightness": 0.667911937,
+      "sizing": 1.088323706,
+      "stickiness": 0.950933743
     },
     {
-      "aggression": 1.365202268,
-      "bluff": 0.866230955,
-      "tightness": 0.684393861,
-      "sizing": 1.069380726,
-      "stickiness": 0.954615465
+      "aggression": 1.356459935,
+      "bluff": 0.893280348,
+      "tightness": 0.67003208,
+      "sizing": 1.107927997,
+      "stickiness": 0.941949699
     },
     {
-      "aggression": 1.361918782,
-      "bluff": 0.862162087,
-      "tightness": 0.688877353,
-      "sizing": 1.069505786,
-      "stickiness": 0.951033249
+      "aggression": 1.3518308,
+      "bluff": 0.887631061,
+      "tightness": 0.674482906,
+      "sizing": 1.106630422,
+      "stickiness": 0.937278576
     },
     {
-      "aggression": 1.353725416,
-      "bluff": 0.857256543,
-      "tightness": 0.688550669,
-      "sizing": 1.068878121,
-      "stickiness": 0.939831245
+      "aggression": 1.342795369,
+      "bluff": 0.881635143,
+      "tightness": 0.674259355,
+      "sizing": 1.105042004,
+      "stickiness": 0.925541708
     },
     {
-      "aggression": 1.280214252,
-      "bluff": 0.804861,
-      "tightness": 0.683217085,
-      "sizing": 0.98002692,
-      "stickiness": 0.895272082
+      "aggression": 1.26516935,
+      "bluff": 0.834271055,
+      "tightness": 0.663483556,
+      "sizing": 1.022050083,
+      "stickiness": 0.878755273
     },
     {
-      "aggression": 1.286625592,
-      "bluff": 0.82210574,
-      "tightness": 0.681476053,
-      "sizing": 1.012402542,
-      "stickiness": 0.895621067
+      "aggression": 1.269978198,
+      "bluff": 0.84655322,
+      "tightness": 0.663959534,
+      "sizing": 1.04902338,
+      "stickiness": 0.87717428
     },
     {
-      "aggression": 1.294687482,
-      "bluff": 0.828467458,
-      "tightness": 0.684701635,
-      "sizing": 1.019800937,
-      "stickiness": 0.905580732
+      "aggression": 1.278097902,
+      "bluff": 0.850301909,
+      "tightness": 0.668151627,
+      "sizing": 1.052298417,
+      "stickiness": 0.887394284
     },
     {
-      "aggression": 1.29637507,
-      "bluff": 0.827382357,
-      "tightness": 0.683233093,
-      "sizing": 1.01491371,
-      "stickiness": 0.907556262
+      "aggression": 1.280865875,
+      "bluff": 0.84988511,
+      "tightness": 0.666587348,
+      "sizing": 1.047720575,
+      "stickiness": 0.890253568
     },
     {
-      "aggression": 1.320498163,
-      "bluff": 0.863431197,
-      "tightness": 0.665595304,
-      "sizing": 1.068164077,
-      "stickiness": 0.910695193
+      "aggression": 1.319893335,
+      "bluff": 0.901624472,
+      "tightness": 0.649776732,
+      "sizing": 1.11884099,
+      "stickiness": 0.904974122
     },
     {
-      "aggression": 1.286683165,
-      "bluff": 0.837203907,
-      "tightness": 0.673558289,
-      "sizing": 1.058242984,
-      "stickiness": 0.873847041
+      "aggression": 1.284013297,
+      "bluff": 0.86672087,
+      "tightness": 0.65946928,
+      "sizing": 1.099786567,
+      "stickiness": 0.867681145
     },
     {
-      "aggression": 1.290371477,
-      "bluff": 0.84399063,
-      "tightness": 0.667912936,
-      "sizing": 1.059873143,
-      "stickiness": 0.87845181
+      "aggression": 1.288603341,
+      "bluff": 0.875551652,
+      "tightness": 0.653769057,
+      "sizing": 1.103695349,
+      "stickiness": 0.872606481
     },
     {
-      "aggression": 1.297247724,
-      "bluff": 0.853979703,
-      "tightness": 0.659739936,
-      "sizing": 1.059850791,
-      "stickiness": 0.887466004
+      "aggression": 1.297397345,
+      "bluff": 0.890132978,
+      "tightness": 0.644994937,
+      "sizing": 1.108536136,
+      "stickiness": 0.882484415
     },
     {
-      "aggression": 1.293910822,
-      "bluff": 0.850484418,
-      "tightness": 0.660856086,
-      "sizing": 1.066539551,
-      "stickiness": 0.877147761
+      "aggression": 1.292490498,
+      "bluff": 0.881779054,
+      "tightness": 0.647548875,
+      "sizing": 1.109539118,
+      "stickiness": 0.871677325
     },
     {
-      "aggression": 1.242885526,
-      "bluff": 0.847420174,
-      "tightness": 0.64133635,
-      "sizing": 1.050625896,
-      "stickiness": 0.843148545
+      "aggression": 1.237746002,
+      "bluff": 0.878600005,
+      "tightness": 0.628191637,
+      "sizing": 1.093610654,
+      "stickiness": 0.834829128
     },
     {
-      "aggression": 1.250111214,
-      "bluff": 0.851348445,
-      "tightness": 0.64421845,
-      "sizing": 1.056579923,
-      "stickiness": 0.84981355
+      "aggression": 1.244045438,
+      "bluff": 0.88150551,
+      "tightness": 0.630948597,
+      "sizing": 1.09821734,
+      "stickiness": 0.840683054
     },
     {
-      "aggression": 1.245226649,
-      "bluff": 0.840766979,
-      "tightness": 0.648819621,
-      "sizing": 1.062590576,
-      "stickiness": 0.834547688
+      "aggression": 1.239391378,
+      "bluff": 0.863741127,
+      "tightness": 0.637818938,
+      "sizing": 1.095373397,
+      "stickiness": 0.826853375
     },
     {
-      "aggression": 1.263320646,
-      "bluff": 0.862337305,
-      "tightness": 0.645266284,
-      "sizing": 1.074516466,
-      "stickiness": 0.857488523
+      "aggression": 1.256198511,
+      "bluff": 0.889500916,
+      "tightness": 0.632788216,
+      "sizing": 1.112230223,
+      "stickiness": 0.847516566
     },
     {
-      "aggression": 1.282886764,
-      "bluff": 0.862881109,
-      "tightness": 0.648434375,
-      "sizing": 1.06537659,
-      "stickiness": 0.877050525
+      "aggression": 1.289315907,
+      "bluff": 0.911299418,
+      "tightness": 0.633141836,
+      "sizing": 1.127401399,
+      "stickiness": 0.87776104
     },
     {
-      "aggression": 1.276915603,
-      "bluff": 0.855622483,
-      "tightness": 0.651848957,
-      "sizing": 1.061877743,
-      "stickiness": 0.870927491
+      "aggression": 1.282629493,
+      "bluff": 0.900958967,
+      "tightness": 0.637057482,
+      "sizing": 1.120914062,
+      "stickiness": 0.871337412
     },
     {
-      "aggression": 1.276935216,
-      "bluff": 0.851868989,
-      "tightness": 0.654698056,
-      "sizing": 1.071749487,
-      "stickiness": 0.861475839
+      "aggression": 1.282025779,
+      "bluff": 0.892122078,
+      "tightness": 0.641365349,
+      "sizing": 1.124958225,
+      "stickiness": 0.862076269
     },
     {
-      "aggression": 1.262519598,
-      "bluff": 0.835841619,
-      "tightness": 0.660692198,
-      "sizing": 1.061250024,
-      "stickiness": 0.847533735
+      "aggression": 1.267662695,
+      "bluff": 0.872878999,
+      "tightness": 0.64770697,
+      "sizing": 1.11123675,
+      "stickiness": 0.848590406
     },
     {
-      "aggression": 1.253024637,
-      "bluff": 0.831953185,
-      "tightness": 0.65700067,
-      "sizing": 1.060307075,
-      "stickiness": 0.83579189
+      "aggression": 1.259253215,
+      "bluff": 0.867656991,
+      "tightness": 0.644948799,
+      "sizing": 1.108519263,
+      "stickiness": 0.837885182
     },
     {
-      "aggression": 1.259499054,
-      "bluff": 0.863331193,
-      "tightness": 0.63218961,
-      "sizing": 1.078053037,
-      "stickiness": 0.841012253
+      "aggression": 1.261070455,
+      "bluff": 0.903511031,
+      "tightness": 0.618520956,
+      "sizing": 1.131781893,
+      "stickiness": 0.836331803
     },
     {
-      "aggression": 1.277847255,
-      "bluff": 0.879057183,
-      "tightness": 0.637261637,
-      "sizing": 1.098900897,
-      "stickiness": 0.858743254
+      "aggression": 1.277054046,
+      "bluff": 0.917420927,
+      "tightness": 0.623279988,
+      "sizing": 1.150123847,
+      "stickiness": 0.851856782
     },
     {
-      "aggression": 1.27307857,
-      "bluff": 0.864975701,
-      "tightness": 0.645818796,
-      "sizing": 1.089306473,
-      "stickiness": 0.854958021
+      "aggression": 1.271575217,
+      "bluff": 0.899645166,
+      "tightness": 0.631897781,
+      "sizing": 1.136670388,
+      "stickiness": 0.848063047
     },
     {
-      "aggression": 1.281643065,
-      "bluff": 0.876239237,
-      "tightness": 0.640535386,
-      "sizing": 1.096020213,
-      "stickiness": 0.86250687
+      "aggression": 1.280012801,
+      "bluff": 0.913310924,
+      "tightness": 0.626403254,
+      "sizing": 1.145845728,
+      "stickiness": 0.855036052
     },
     {
-      "aggression": 1.371687819,
-      "bluff": 0.989583536,
-      "tightness": 0.621765656,
-      "sizing": 1.231017794,
-      "stickiness": 0.918340325
+      "aggression": 1.395409941,
+      "bluff": 1.057733882,
+      "tightness": 0.609330245,
+      "sizing": 1.305829378,
+      "stickiness": 0.932576771
     },
     {
-      "aggression": 1.354284325,
-      "bluff": 0.954377625,
-      "tightness": 0.633773238,
-      "sizing": 1.207002917,
-      "stickiness": 0.901600447
+      "aggression": 1.377462157,
+      "bluff": 1.014989146,
+      "tightness": 0.621209039,
+      "sizing": 1.275562657,
+      "stickiness": 0.915484175
     },
     {
-      "aggression": 1.358925783,
-      "bluff": 0.96052312,
-      "tightness": 0.632177095,
-      "sizing": 1.211083472,
-      "stickiness": 0.906169382
+      "aggression": 1.382902758,
+      "bluff": 1.022471349,
+      "tightness": 0.61955263,
+      "sizing": 1.28070254,
+      "stickiness": 0.920544841
     },
     {
-      "aggression": 1.366455385,
-      "bluff": 0.972704494,
-      "tightness": 0.627978861,
-      "sizing": 1.218918934,
-      "stickiness": 0.913186309
+      "aggression": 1.390878134,
+      "bluff": 1.037000145,
+      "tightness": 0.615406536,
+      "sizing": 1.290407424,
+      "stickiness": 0.927821686
     },
     {
-      "aggression": 1.400513128,
-      "bluff": 0.981985585,
-      "tightness": 0.629025873,
-      "sizing": 1.244512575,
-      "stickiness": 0.923139744
+      "aggression": 1.418715976,
+      "bluff": 1.034972297,
+      "tightness": 0.618684879,
+      "sizing": 1.30225645,
+      "stickiness": 0.93540247
     },
     {
-      "aggression": 1.405505104,
-      "bluff": 1.011811141,
-      "tightness": 0.616697211,
-      "sizing": 1.234700982,
-      "stickiness": 0.952340336
+      "aggression": 1.45822128,
+      "bluff": 1.129239001,
+      "tightness": 0.60194345,
+      "sizing": 1.357016612,
+      "stickiness": 0.994593575
     },
     {
-      "aggression": 1.401476149,
-      "bluff": 1.000364343,
-      "tightness": 0.619558795,
-      "sizing": 1.224534212,
-      "stickiness": 0.948697139
+      "aggression": 1.453962854,
+      "bluff": 1.114650815,
+      "tightness": 0.604872043,
+      "sizing": 1.345141016,
+      "stickiness": 0.990364699
     },
     {
-      "aggression": 1.389677873,
-      "bluff": 0.969904091,
-      "tightness": 0.628008206,
-      "sizing": 1.211472688,
-      "stickiness": 0.927469969
+      "aggression": 1.437846126,
+      "bluff": 1.067516887,
+      "tightness": 0.614813379,
+      "sizing": 1.317465721,
+      "stickiness": 0.965427832
     },
     {
-      "aggression": 1.382316574,
-      "bluff": 0.951984032,
-      "tightness": 0.636186829,
-      "sizing": 1.199543395,
-      "stickiness": 0.92129513
+      "aggression": 1.428781966,
+      "bluff": 1.043322405,
+      "tightness": 0.622709954,
+      "sizing": 1.300500687,
+      "stickiness": 0.957443843
     },
     {
-      "aggression": 1.44029985,
-      "bluff": 1.025496406,
-      "tightness": 0.620252467,
-      "sizing": 1.244874407,
-      "stickiness": 0.985033929
+      "aggression": 1.486514234,
+      "bluff": 1.129001252,
+      "tightness": 0.605824011,
+      "sizing": 1.352202572,
+      "stickiness": 1.022242357
     },
     {
-      "aggression": 1.43490458,
-      "bluff": 1.014208664,
-      "tightness": 0.623648061,
-      "sizing": 1.237715351,
-      "stickiness": 0.978925285
+      "aggression": 1.480279602,
+      "bluff": 1.113598272,
+      "tightness": 0.609487358,
+      "sizing": 1.342096024,
+      "stickiness": 1.015105465
     },
     {
-      "aggression": 1.426612492,
-      "bluff": 0.989440037,
-      "tightness": 0.631343825,
-      "sizing": 1.229514129,
-      "stickiness": 0.960960726
+      "aggression": 1.467748007,
+      "bluff": 1.075422045,
+      "tightness": 0.618404725,
+      "sizing": 1.321891412,
+      "stickiness": 0.993560994
     },
     {
-      "aggression": 1.4549565,
-      "bluff": 1.044526753,
-      "tightness": 0.623903861,
-      "sizing": 1.269648853,
-      "stickiness": 1.001216987
+      "aggression": 1.495692829,
+      "bluff": 1.136795138,
+      "tightness": 0.610492015,
+      "sizing": 1.364686096,
+      "stickiness": 1.033897891
     },
     {
-      "aggression": 1.463199842,
-      "bluff": 1.060981442,
-      "tightness": 0.619405782,
-      "sizing": 1.27939635,
-      "stickiness": 1.011318884
+      "aggression": 1.504531159,
+      "bluff": 1.156322568,
+      "tightness": 0.605892592,
+      "sizing": 1.376199768,
+      "stickiness": 1.044720598
     },
     {
-      "aggression": 1.468793771,
-      "bluff": 1.069276013,
-      "tightness": 0.612138366,
-      "sizing": 1.286839803,
-      "stickiness": 1.007207281
+      "aggression": 1.528032686,
+      "bluff": 1.191278072,
+      "tightness": 0.59865878,
+      "sizing": 1.406758419,
+      "stickiness": 1.060799074
     },
     {
-      "aggression": 1.460091792,
-      "bluff": 1.050990387,
-      "tightness": 0.615243823,
-      "sizing": 1.280820256,
-      "stickiness": 0.989903518
+      "aggression": 1.516100714,
+      "bluff": 1.161054908,
+      "tightness": 0.603132949,
+      "sizing": 1.390724161,
+      "stickiness": 1.039788409
     },
     {
-      "aggression": 1.406895706,
-      "bluff": 0.96199886,
-      "tightness": 0.635218825,
-      "sizing": 1.218206654,
-      "stickiness": 0.930580784
+      "aggression": 1.460110948,
+      "bluff": 1.052361469,
+      "tightness": 0.623201205,
+      "sizing": 1.315256516,
+      "stickiness": 0.974280984
     },
     {
-      "aggression": 1.418812734,
-      "bluff": 0.979936156,
-      "tightness": 0.631244253,
-      "sizing": 1.231734636,
-      "stickiness": 0.943166921
+      "aggression": 1.471973945,
+      "bluff": 1.072931808,
+      "tightness": 0.61929619,
+      "sizing": 1.330009589,
+      "stickiness": 0.987524767
     },
     {
-      "aggression": 1.378997849,
-      "bluff": 0.969943136,
-      "tightness": 0.616137759,
-      "sizing": 1.199448046,
-      "stickiness": 0.915703605
+      "aggression": 1.42351656,
+      "bluff": 1.062208923,
+      "tightness": 0.602847872,
+      "sizing": 1.299794987,
+      "stickiness": 0.947434951
     },
     {
-      "aggression": 1.327046812,
-      "bluff": 0.895780491,
-      "tightness": 0.634107311,
-      "sizing": 1.143027863,
-      "stickiness": 0.866131465
+      "aggression": 1.370479196,
+      "bluff": 0.971584591,
+      "tightness": 0.621103275,
+      "sizing": 1.231903678,
+      "stickiness": 0.895476248
     },
     {
-      "aggression": 1.350146575,
-      "bluff": 0.928960424,
-      "tightness": 0.626816241,
-      "sizing": 1.172905447,
-      "stickiness": 0.886563042
+      "aggression": 1.394585201,
+      "bluff": 1.009789524,
+      "tightness": 0.614040943,
+      "sizing": 1.264168507,
+      "stickiness": 0.917350067
     },
     {
-      "aggression": 1.347801062,
-      "bluff": 0.932956609,
-      "tightness": 0.622895877,
-      "sizing": 1.174773224,
-      "stickiness": 0.884034686
+      "aggression": 1.392802028,
+      "bluff": 1.013471362,
+      "tightness": 0.610683996,
+      "sizing": 1.26546844,
+      "stickiness": 0.914879722
     },
     {
-      "aggression": 1.348591397,
-      "bluff": 0.898081052,
-      "tightness": 0.63532842,
-      "sizing": 1.156628676,
-      "stickiness": 0.870408844
+      "aggression": 1.387146969,
+      "bluff": 0.963830462,
+      "tightness": 0.624099065,
+      "sizing": 1.233410421,
+      "stickiness": 0.897410505
     },
     {
-      "aggression": 1.462786389,
-      "bluff": 1.074183632,
-      "tightness": 0.608858748,
-      "sizing": 1.291315805,
-      "stickiness": 1.000449251
+      "aggression": 1.501935748,
+      "bluff": 1.166059317,
+      "tightness": 0.595999823,
+      "sizing": 1.382575843,
+      "stickiness": 1.031107149
     },
     {
-      "aggression": 1.451040423,
-      "bluff": 1.057469931,
-      "tightness": 0.610502988,
-      "sizing": 1.277775575,
-      "stickiness": 0.987630697
+      "aggression": 1.490540296,
+      "bluff": 1.147007657,
+      "tightness": 0.597751543,
+      "sizing": 1.367860903,
+      "stickiness": 1.017959357
     },
     {
-      "aggression": 1.430517123,
-      "bluff": 1.021094611,
-      "tightness": 0.616916036,
-      "sizing": 1.254305396,
-      "stickiness": 0.961587873
+      "aggression": 1.468521589,
+      "bluff": 1.101406664,
+      "tightness": 0.604849147,
+      "sizing": 1.337668648,
+      "stickiness": 0.98991753
     },
     {
-      "aggression": 1.431624766,
-      "bluff": 1.026207305,
-      "tightness": 0.61456591,
-      "sizing": 1.254646812,
-      "stickiness": 0.964592796
+      "aggression": 1.470800799,
+      "bluff": 1.109246259,
+      "tightness": 0.602296823,
+      "sizing": 1.34048349,
+      "stickiness": 0.993714952
     },
     {
-      "aggression": 1.388749934,
-      "bluff": 0.99073996,
-      "tightness": 0.613070071,
-      "sizing": 1.214097203,
-      "stickiness": 0.929634518
+      "aggression": 1.420196044,
+      "bluff": 1.067583733,
+      "tightness": 0.599400897,
+      "sizing": 1.297529709,
+      "stickiness": 0.947934039
     },
     {
-      "aggression": 1.385442102,
-      "bluff": 0.981454971,
-      "tightness": 0.617706195,
-      "sizing": 1.210286502,
-      "stickiness": 0.926404102
+      "aggression": 1.415994305,
+      "bluff": 1.054594729,
+      "tightness": 0.604071247,
+      "sizing": 1.290455257,
+      "stickiness": 0.944142449
     },
     {
-      "aggression": 1.38290551,
-      "bluff": 0.962098459,
-      "tightness": 0.625112578,
-      "sizing": 1.204663986,
-      "stickiness": 0.916214876
+      "aggression": 1.41112662,
+      "bluff": 1.026422442,
+      "tightness": 0.612248051,
+      "sizing": 1.276321543,
+      "stickiness": 0.932955509
     },
     {
-      "aggression": 1.40028629,
-      "bluff": 1.000031865,
-      "tightness": 0.618129876,
-      "sizing": 1.230939471,
-      "stickiness": 0.940577167
+      "aggression": 1.429864877,
+      "bluff": 1.072486712,
+      "tightness": 0.604640852,
+      "sizing": 1.309146632,
+      "stickiness": 0.957909294
     },
     {
-      "aggression": 1.404329579,
-      "bluff": 1.005361109,
-      "tightness": 0.617199707,
-      "sizing": 1.235284576,
-      "stickiness": 0.944296108
+      "aggression": 1.434005734,
+      "bluff": 1.078176628,
+      "tightness": 0.603754886,
+      "sizing": 1.313438317,
+      "stickiness": 0.961776029
     },
     {
-      "aggression": 1.427759453,
-      "bluff": 1.02379843,
-      "tightness": 0.61414194,
-      "sizing": 1.242320794,
-      "stickiness": 0.969001548
+      "aggression": 1.483852267,
+      "bluff": 1.140318627,
+      "tightness": 0.598748885,
+      "sizing": 1.362038095,
+      "stickiness": 1.012940239
     },
     {
-      "aggression": 1.414884679,
-      "bluff": 0.996276139,
-      "tightness": 0.620628273,
-      "sizing": 1.22882393,
-      "stickiness": 0.949071344
+      "aggression": 1.46811533,
+      "bluff": 1.099449085,
+      "tightness": 0.606467166,
+      "sizing": 1.337653995,
+      "stickiness": 0.990062676
     },
     {
-      "aggression": 1.380421552,
-      "bluff": 0.930145748,
-      "tightness": 0.641666012,
-      "sizing": 1.18075016,
-      "stickiness": 0.914323284
+      "aggression": 1.432396684,
+      "bluff": 1.018209943,
+      "tightness": 0.626859223,
+      "sizing": 1.279380177,
+      "stickiness": 0.952654988
     },
     {
-      "aggression": 1.381321494,
-      "bluff": 0.936344523,
-      "tightness": 0.637073594,
-      "sizing": 1.184200872,
-      "stickiness": 0.914499562
+      "aggression": 1.432863634,
+      "bluff": 1.025183993,
+      "tightness": 0.622707986,
+      "sizing": 1.283218507,
+      "stickiness": 0.952461302
     },
     {
-      "aggression": 1.339506455,
-      "bluff": 0.939138841,
-      "tightness": 0.616903568,
-      "sizing": 1.17023671,
-      "stickiness": 0.883121435
+      "aggression": 1.39325267,
+      "bluff": 1.030666439,
+      "tightness": 0.603271604,
+      "sizing": 1.272522008,
+      "stickiness": 0.918050423
     },
     {
-      "aggression": 1.316979674,
-      "bluff": 0.896597404,
-      "tightness": 0.632111295,
-      "sizing": 1.138020591,
-      "stickiness": 0.863910082
+      "aggression": 1.368067036,
+      "bluff": 0.977591974,
+      "tightness": 0.617923988,
+      "sizing": 1.232856681,
+      "stickiness": 0.896338551
     },
     {
-      "aggression": 1.317441876,
-      "bluff": 0.898776525,
-      "tightness": 0.630434082,
-      "sizing": 1.13904427,
-      "stickiness": 0.864122472
+      "aggression": 1.368721201,
+      "bluff": 0.980116604,
+      "tightness": 0.616383416,
+      "sizing": 1.234021589,
+      "stickiness": 0.896635406
     },
     {
-      "aggression": 1.349410529,
-      "bluff": 0.946651195,
-      "tightness": 0.620333521,
-      "sizing": 1.180807936,
-      "stickiness": 0.893243273
+      "aggression": 1.401411786,
+      "bluff": 1.035834264,
+      "tightness": 0.606456802,
+      "sizing": 1.279758376,
+      "stickiness": 0.927303344
     },
     {
-      "aggression": 1.392961851,
-      "bluff": 0.978873145,
-      "tightness": 0.616331932,
-      "sizing": 1.224665687,
-      "stickiness": 0.914271749
+      "aggression": 1.437166347,
+      "bluff": 1.059311524,
+      "tightness": 0.604854546,
+      "sizing": 1.310932067,
+      "stickiness": 0.945827029
     },
     {
-      "aggression": 1.425433652,
-      "bluff": 1.042189023,
-      "tightness": 0.61003214,
-      "sizing": 1.263890315,
-      "stickiness": 0.965699319
+      "aggression": 1.477822676,
+      "bluff": 1.147499924,
+      "tightness": 0.596009421,
+      "sizing": 1.370508769,
+      "stickiness": 1.005217888
     },
     {
-      "aggression": 1.415112151,
-      "bluff": 1.025949369,
-      "tightness": 0.612142245,
-      "sizing": 1.251175553,
-      "stickiness": 0.954391498
+      "aggression": 1.467654664,
+      "bluff": 1.127436432,
+      "tightness": 0.598541929,
+      "sizing": 1.355598964,
+      "stickiness": 0.993435172
     },
     {
-      "aggression": 1.392431414,
-      "bluff": 0.980162385,
-      "tightness": 0.622377142,
-      "sizing": 1.22340803,
-      "stickiness": 0.924580236
+      "aggression": 1.441853633,
+      "bluff": 1.066596627,
+      "tightness": 0.609717826,
+      "sizing": 1.31581689,
+      "stickiness": 0.960313434
     },
     {
-      "aggression": 1.38788407,
-      "bluff": 0.970928653,
-      "tightness": 0.62448868,
-      "sizing": 1.215836223,
-      "stickiness": 0.919889287
+      "aggression": 1.437250797,
+      "bluff": 1.055699619,
+      "tightness": 0.611762089,
+      "sizing": 1.30719967,
+      "stickiness": 0.955336661
     },
     {
-      "aggression": 1.474071004,
-      "bluff": 1.094283732,
-      "tightness": 0.60147509,
-      "sizing": 1.312217148,
-      "stickiness": 1.000943406
+      "aggression": 1.518718164,
+      "bluff": 1.184590567,
+      "tightness": 0.590381741,
+      "sizing": 1.400492454,
+      "stickiness": 1.036607765
     },
     {
-      "aggression": 1.460136594,
-      "bluff": 1.069410212,
-      "tightness": 0.605829966,
-      "sizing": 1.295743369,
-      "stickiness": 0.984565111
+      "aggression": 1.504205709,
+      "bluff": 1.154927351,
+      "tightness": 0.594978943,
+      "sizing": 1.380941636,
+      "stickiness": 1.019034875
     },
     {
-      "aggression": 1.445313542,
-      "bluff": 1.030276044,
-      "tightness": 0.614917316,
-      "sizing": 1.273949112,
-      "stickiness": 0.961884017
+      "aggression": 1.486629179,
+      "bluff": 1.105397489,
+      "tightness": 0.604595572,
+      "sizing": 1.350819868,
+      "stickiness": 0.993708589
     },
     {
-      "aggression": 1.428772309,
-      "bluff": 1.004125311,
-      "tightness": 0.619915087,
-      "sizing": 1.25476137,
-      "stickiness": 0.944304952
+      "aggression": 1.469834366,
+      "bluff": 1.07555556,
+      "tightness": 0.609589841,
+      "sizing": 1.329350151,
+      "stickiness": 0.975255976
     },
     {
-      "aggression": 1.433216183,
-      "bluff": 1.033673461,
-      "tightness": 0.60723464,
-      "sizing": 1.273701009,
-      "stickiness": 0.947801491
+      "aggression": 1.476070512,
+      "bluff": 1.109423687,
+      "tightness": 0.597743026,
+      "sizing": 1.351095705,
+      "stickiness": 0.980151983
     },
     {
-      "aggression": 1.431453784,
-      "bluff": 1.104113161,
-      "tightness": 0.590106723,
-      "sizing": 1.332394208,
-      "stickiness": 0.950700359
+      "aggression": 1.446206878,
+      "bluff": 1.157606803,
+      "tightness": 0.582318841,
+      "sizing": 1.387474683,
+      "stickiness": 0.957438133
     },
     {
-      "aggression": 1.427809864,
-      "bluff": 1.083153584,
-      "tightness": 0.596724183,
-      "sizing": 1.323298873,
-      "stickiness": 0.944356173
+      "aggression": 1.441637984,
+      "bluff": 1.13081053,
+      "tightness": 0.589137329,
+      "sizing": 1.372910956,
+      "stickiness": 0.950759333
     },
     {
-      "aggression": 1.413985389,
-      "bluff": 1.042270509,
-      "tightness": 0.608555217,
-      "sizing": 1.294609457,
-      "stickiness": 0.932690398
+      "aggression": 1.426526093,
+      "bluff": 1.086234219,
+      "tightness": 0.600423776,
+      "sizing": 1.34160874,
+      "stickiness": 0.938466368
     },
     {
-      "aggression": 1.410588688,
-      "bluff": 1.037969889,
-      "tightness": 0.607103377,
-      "sizing": 1.290651734,
-      "stickiness": 0.92698574
+      "aggression": 1.42185146,
+      "bluff": 1.079280098,
+      "tightness": 0.599411382,
+      "sizing": 1.335130283,
+      "stickiness": 0.931845253
     },
     {
-      "aggression": 1.44217612,
-      "bluff": 1.068252161,
-      "tightness": 0.597982807,
-      "sizing": 1.299307315,
-      "stickiness": 0.956979667
+      "aggression": 1.502054602,
+      "bluff": 1.187281743,
+      "tightness": 0.587793671,
+      "sizing": 1.41696186,
+      "stickiness": 1.008956078
     },
     {
-      "aggression": 1.420237154,
-      "bluff": 1.01824026,
-      "tightness": 0.610695361,
-      "sizing": 1.26442106,
-      "stickiness": 0.935470082
+      "aggression": 1.47895451,
+      "bluff": 1.128078529,
+      "tightness": 0.599958528,
+      "sizing": 1.377005315,
+      "stickiness": 0.984880498
     },
     {
-      "aggression": 1.417278618,
-      "bluff": 1.019241585,
-      "tightness": 0.607836936,
-      "sizing": 1.264483784,
-      "stickiness": 0.930762548
+      "aggression": 1.476515562,
+      "bluff": 1.128772495,
+      "tightness": 0.597491681,
+      "sizing": 1.376646089,
+      "stickiness": 0.980257991
     },
     {
-      "aggression": 1.412914441,
-      "bluff": 1.01515048,
-      "tightness": 0.606989086,
-      "sizing": 1.26025998,
-      "stickiness": 0.925792927
+      "aggression": 1.472600955,
+      "bluff": 1.12408544,
+      "tightness": 0.596775639,
+      "sizing": 1.372201008,
+      "stickiness": 0.975186846
     },
     {
-      "aggression": 1.411752651,
-      "bluff": 0.967845621,
-      "tightness": 0.620275116,
-      "sizing": 1.233136754,
-      "stickiness": 0.909777681
+      "aggression": 1.462744766,
+      "bluff": 1.056951843,
+      "tightness": 0.610818527,
+      "sizing": 1.328379875,
+      "stickiness": 0.9523874
     },
     {
-      "aggression": 1.416077708,
-      "bluff": 1.054907245,
-      "tightness": 0.58575927,
-      "sizing": 1.286750083,
-      "stickiness": 0.916470023
+      "aggression": 1.473385176,
+      "bluff": 1.160612782,
+      "tightness": 0.577921412,
+      "sizing": 1.392668155,
+      "stickiness": 0.962735196
     },
     {
-      "aggression": 1.410024243,
-      "bluff": 1.041664988,
-      "tightness": 0.587428256,
-      "sizing": 1.275659803,
-      "stickiness": 0.91034418
+      "aggression": 1.467175495,
+      "bluff": 1.145059052,
+      "tightness": 0.57955686,
+      "sizing": 1.380320923,
+      "stickiness": 0.95590048
     },
     {
-      "aggression": 1.381332346,
-      "bluff": 0.976512769,
-      "tightness": 0.601188959,
-      "sizing": 1.225365222,
-      "stickiness": 0.883836373
+      "aggression": 1.438039228,
+      "bluff": 1.06964541,
+      "tightness": 0.592600845,
+      "sizing": 1.324763907,
+      "stickiness": 0.92673715
     },
     {
-      "aggression": 1.406027491,
-      "bluff": 1.014312645,
-      "tightness": 0.599175453,
-      "sizing": 1.261992285,
-      "stickiness": 0.9080028
+      "aggression": 1.459652329,
+      "bluff": 1.107411168,
+      "tightness": 0.590866767,
+      "sizing": 1.358078941,
+      "stickiness": 0.95038759
     },
     {
-      "aggression": 1.374613504,
-      "bluff": 0.989946197,
-      "tightness": 0.592171976,
-      "sizing": 1.225719811,
-      "stickiness": 0.881305948
+      "aggression": 1.43115169,
+      "bluff": 1.084123112,
+      "tightness": 0.583845878,
+      "sizing": 1.325685233,
+      "stickiness": 0.922413389
     },
     {
-      "aggression": 1.372749859,
-      "bluff": 0.985508798,
-      "tightness": 0.594079371,
-      "sizing": 1.222830486,
-      "stickiness": 0.880674032
+      "aggression": 1.43136794,
+      "bluff": 1.080077207,
+      "tightness": 0.58549255,
+      "sizing": 1.323250351,
+      "stickiness": 0.923112999
     },
     {
-      "aggression": 1.364525537,
-      "bluff": 0.956713165,
-      "tightness": 0.601998876,
-      "sizing": 1.202007001,
-      "stickiness": 0.871751165
+      "aggression": 1.420871369,
+      "bluff": 1.04451386,
+      "tightness": 0.593136742,
+      "sizing": 1.297763538,
+      "stickiness": 0.912018565
     },
     {
-      "aggression": 1.350896347,
-      "bluff": 0.931283246,
-      "tightness": 0.610328144,
-      "sizing": 1.181982033,
-      "stickiness": 0.862414131
+      "aggression": 1.406415357,
+      "bluff": 1.014490802,
+      "tightness": 0.600926175,
+      "sizing": 1.275086012,
+      "stickiness": 0.901252927
     },
     {
-      "aggression": 1.350099618,
-      "bluff": 0.925826795,
-      "tightness": 0.612743872,
-      "sizing": 1.177817522,
-      "stickiness": 0.861894626
+      "aggression": 1.405206656,
+      "bluff": 1.007667894,
+      "tightness": 0.603177318,
+      "sizing": 1.269875066,
+      "stickiness": 0.900386845
     },
     {
-      "aggression": 1.484430196,
-      "bluff": 1.135121161,
-      "tightness": 0.581379975,
-      "sizing": 1.354667565,
-      "stickiness": 0.980254068
+      "aggression": 1.531411326,
+      "bluff": 1.229142552,
+      "tightness": 0.574192775,
+      "sizing": 1.443622742,
+      "stickiness": 1.021948628
     },
     {
-      "aggression": 1.470841596,
-      "bluff": 1.101501603,
-      "tightness": 0.586454093,
-      "sizing": 1.332850442,
-      "stickiness": 0.962702778
+      "aggression": 1.517061093,
+      "bluff": 1.189795187,
+      "tightness": 0.579331587,
+      "sizing": 1.417956599,
+      "stickiness": 1.002725851
     },
     {
-      "aggression": 1.424959286,
-      "bluff": 1.006137417,
-      "tightness": 0.605760973,
-      "sizing": 1.261058192,
-      "stickiness": 0.919335555
+      "aggression": 1.470947133,
+      "bluff": 1.084873348,
+      "tightness": 0.597506952,
+      "sizing": 1.342342003,
+      "stickiness": 0.956130574
     },
     {
-      "aggression": 1.492621631,
-      "bluff": 1.13129086,
-      "tightness": 0.586878029,
-      "sizing": 1.359231734,
-      "stickiness": 0.988019659
+      "aggression": 1.536276989,
+      "bluff": 1.216832059,
+      "tightness": 0.579735154,
+      "sizing": 1.439944175,
+      "stickiness": 1.026986501
     },
     {
-      "aggression": 1.512133362,
-      "bluff": 1.141964565,
-      "tightness": 0.584596208,
-      "sizing": 1.358521838,
-      "stickiness": 1.008409494
+      "aggression": 1.570772183,
+      "bluff": 1.257089935,
+      "tightness": 0.577300428,
+      "sizing": 1.46635179,
+      "stickiness": 1.067245999
     },
     {
-      "aggression": 1.511354886,
-      "bluff": 1.130913701,
-      "tightness": 0.591622173,
-      "sizing": 1.356320423,
-      "stickiness": 1.010897753
+      "aggression": 1.567143346,
+      "bluff": 1.238995833,
+      "tightness": 0.584101559,
+      "sizing": 1.458018696,
+      "stickiness": 1.066553484
     },
     {
-      "aggression": 1.516521567,
-      "bluff": 1.141548935,
-      "tightness": 0.58996751,
-      "sizing": 1.362873316,
-      "stickiness": 1.017670296
+      "aggression": 1.572223724,
+      "bluff": 1.250047752,
+      "tightness": 0.582529721,
+      "sizing": 1.464559598,
+      "stickiness": 1.073559018
     },
     {
-      "aggression": 1.520619184,
-      "bluff": 1.152175594,
-      "tightness": 0.587126268,
-      "sizing": 1.368088527,
-      "stickiness": 1.02247845
+      "aggression": 1.576796321,
+      "bluff": 1.262203268,
+      "tightness": 0.579796111,
+      "sizing": 1.470863242,
+      "stickiness": 1.079071219
     },
     {
-      "aggression": 1.540143014,
-      "bluff": 1.156663118,
-      "tightness": 0.588481127,
-      "sizing": 1.383316943,
-      "stickiness": 1.029599188
+      "aggression": 1.588131542,
+      "bluff": 1.252589853,
+      "tightness": 0.582541369,
+      "sizing": 1.472024048,
+      "stickiness": 1.080793713
     },
     {
-      "aggression": 1.558552051,
-      "bluff": 1.228544958,
-      "tightness": 0.577648154,
-      "sizing": 1.430007126,
-      "stickiness": 1.060535558
+      "aggression": 1.605450662,
+      "bluff": 1.322450545,
+      "tightness": 0.572235558,
+      "sizing": 1.514538781,
+      "stickiness": 1.110965206
     },
     {
-      "aggression": 1.56246225,
-      "bluff": 1.232302945,
-      "tightness": 0.579036147,
-      "sizing": 1.433777347,
-      "stickiness": 1.067384981
+      "aggression": 1.60791968,
+      "bluff": 1.323166354,
+      "tightness": 0.573601661,
+      "sizing": 1.515503106,
+      "stickiness": 1.116241176
     },
     {
-      "aggression": 1.553663009,
-      "bluff": 1.205974995,
-      "tightness": 0.584299568,
-      "sizing": 1.416563878,
-      "stickiness": 1.057869649
+      "aggression": 1.599137552,
+      "bluff": 1.295567545,
+      "tightness": 0.578550069,
+      "sizing": 1.497989636,
+      "stickiness": 1.105846051
     },
     {
-      "aggression": 1.55378102,
-      "bluff": 1.204717542,
-      "tightness": 0.584566866,
-      "sizing": 1.414811979,
-      "stickiness": 1.058676327
+      "aggression": 1.599441584,
+      "bluff": 1.294660294,
+      "tightness": 0.578722114,
+      "sizing": 1.496656629,
+      "stickiness": 1.106752989
     },
     {
-      "aggression": 1.555093619,
-      "bluff": 1.193329248,
-      "tightness": 0.586336008,
-      "sizing": 1.403130562,
-      "stickiness": 1.06070185
+      "aggression": 1.605225611,
+      "bluff": 1.292199854,
+      "tightness": 0.580028618,
+      "sizing": 1.493172444,
+      "stickiness": 1.114852508
     },
     {
-      "aggression": 1.545423019,
-      "bluff": 1.174381971,
-      "tightness": 0.588813814,
-      "sizing": 1.390340049,
-      "stickiness": 1.048434409
+      "aggression": 1.596094499,
+      "bluff": 1.27219927,
+      "tightness": 0.582523601,
+      "sizing": 1.480339013,
+      "stickiness": 1.102190581
     },
     {
-      "aggression": 1.534960453,
-      "bluff": 1.140036203,
-      "tightness": 0.595120635,
-      "sizing": 1.370990037,
-      "stickiness": 1.030507638
+      "aggression": 1.583996625,
+      "bluff": 1.231879239,
+      "tightness": 0.589021096,
+      "sizing": 1.456807567,
+      "stickiness": 1.081774261
     },
     {
-      "aggression": 1.512387979,
-      "bluff": 1.095564465,
-      "tightness": 0.602882682,
-      "sizing": 1.340489058,
-      "stickiness": 1.004058978
+      "aggression": 1.561813873,
+      "bluff": 1.184384603,
+      "tightness": 0.596292392,
+      "sizing": 1.425412806,
+      "stickiness": 1.053596632
     },
     {
-      "aggression": 1.507732203,
-      "bluff": 1.084869996,
-      "tightness": 0.604933042,
-      "sizing": 1.332395189,
-      "stickiness": 0.998918821
+      "aggression": 1.557314396,
+      "bluff": 1.172940555,
+      "tightness": 0.598177862,
+      "sizing": 1.417174579,
+      "stickiness": 1.048101882
     },
     {
-      "aggression": 1.487866783,
-      "bluff": 1.116286136,
-      "tightness": 0.584809383,
-      "sizing": 1.33976333,
-      "stickiness": 0.980478402
+      "aggression": 1.538309631,
+      "bluff": 1.209084855,
+      "tightness": 0.578118434,
+      "sizing": 1.429206598,
+      "stickiness": 1.025694788
     },
     {
-      "aggression": 1.460944722,
-      "bluff": 1.057962187,
-      "tightness": 0.594585101,
-      "sizing": 1.298118827,
-      "stickiness": 0.95085467
+      "aggression": 1.511208209,
+      "bluff": 1.144317674,
+      "tightness": 0.58757703,
+      "sizing": 1.384478911,
+      "stickiness": 0.993822478
     },
     {
-      "aggression": 1.418245577,
-      "bluff": 0.975564642,
-      "tightness": 0.61269129,
-      "sizing": 1.232555327,
-      "stickiness": 0.912332624
+      "aggression": 1.469842915,
+      "bluff": 1.054267262,
+      "tightness": 0.604461201,
+      "sizing": 1.316527158,
+      "stickiness": 0.953152962
     },
     {
-      "aggression": 1.435562061,
-      "bluff": 1.003592515,
-      "tightness": 0.606710652,
-      "sizing": 1.255573093,
-      "stickiness": 0.927678154
+      "aggression": 1.485901366,
+      "bluff": 1.084332436,
+      "tightness": 0.598890019,
+      "sizing": 1.339707067,
+      "stickiness": 0.968716317
     },
     {
-      "aggression": 1.358219456,
-      "bluff": 0.975833858,
-      "tightness": 0.596130407,
-      "sizing": 1.212727556,
-      "stickiness": 0.87362957
+      "aggression": 1.408994424,
+      "bluff": 1.055886547,
+      "tightness": 0.588142456,
+      "sizing": 1.29999844,
+      "stickiness": 0.908029823
     },
     {
-      "aggression": 1.35894038,
-      "bluff": 0.966803107,
-      "tightness": 0.604845465,
-      "sizing": 1.212529176,
-      "stickiness": 0.876903175
+      "aggression": 1.408037985,
+      "bluff": 1.042759915,
+      "tightness": 0.596390276,
+      "sizing": 1.295817307,
+      "stickiness": 0.910339099
     },
     {
-      "aggression": 1.366507102,
-      "bluff": 0.979673113,
-      "tightness": 0.602380955,
-      "sizing": 1.223203866,
-      "stickiness": 0.883556465
+      "aggression": 1.415586749,
+      "bluff": 1.05690049,
+      "tightness": 0.594024189,
+      "sizing": 1.306902107,
+      "stickiness": 0.917287091
     },
     {
-      "aggression": 1.373103247,
-      "bluff": 0.993058532,
-      "tightness": 0.598493086,
-      "sizing": 1.232611269,
-      "stickiness": 0.888883821
+      "aggression": 1.42245783,
+      "bluff": 1.072153221,
+      "tightness": 0.590296479,
+      "sizing": 1.317349698,
+      "stickiness": 0.923036251
     },
     {
-      "aggression": 1.402502142,
-      "bluff": 0.998180372,
-      "tightness": 0.601107606,
-      "sizing": 1.249195171,
-      "stickiness": 0.90078339
+      "aggression": 1.445488334,
+      "bluff": 1.068041248,
+      "tightness": 0.594005365,
+      "sizing": 1.323290951,
+      "stickiness": 0.932543937
     },
     {
-      "aggression": 1.445359929,
-      "bluff": 1.099734196,
-      "tightness": 0.586674337,
-      "sizing": 1.323898539,
-      "stickiness": 0.954056307
+      "aggression": 1.49378477,
+      "bluff": 1.187807592,
+      "tightness": 0.578898752,
+      "sizing": 1.409937964,
+      "stickiness": 0.992284258
     },
     {
-      "aggression": 1.456077851,
-      "bluff": 1.114999571,
-      "tightness": 0.586215189,
-      "sizing": 1.336352926,
-      "stickiness": 0.96609463
+      "aggression": 1.503590002,
+      "bluff": 1.202459438,
+      "tightness": 0.578367303,
+      "sizing": 1.420928869,
+      "stickiness": 1.003957128
     },
     {
-      "aggression": 1.44730231,
-      "bluff": 1.088998789,
-      "tightness": 0.592474889,
-      "sizing": 1.318980288,
-      "stickiness": 0.957787349
+      "aggression": 1.494241871,
+      "bluff": 1.172741394,
+      "tightness": 0.584442155,
+      "sizing": 1.401314365,
+      "stickiness": 0.994758914
     },
     {
-      "aggression": 1.450121461,
-      "bluff": 1.092252485,
-      "tightness": 0.592050305,
-      "sizing": 1.320251887,
-      "stickiness": 0.961247494
+      "aggression": 1.497329668,
+      "bluff": 1.176921931,
+      "tightness": 0.583908798,
+      "sizing": 1.403341547,
+      "stickiness": 0.998522353
     },
     {
-      "aggression": 1.468323608,
-      "bluff": 1.117115665,
-      "tightness": 0.584349782,
-      "sizing": 1.343486625,
-      "stickiness": 0.965917977
+      "aggression": 1.519307087,
+      "bluff": 1.207583203,
+      "tightness": 0.577420816,
+      "sizing": 1.429482085,
+      "stickiness": 1.009820725
     },
     {
-      "aggression": 1.459635868,
-      "bluff": 1.102461268,
-      "tightness": 0.585756953,
-      "sizing": 1.332954826,
-      "stickiness": 0.955964586
+      "aggression": 1.510464909,
+      "bluff": 1.190713957,
+      "tightness": 0.57890583,
+      "sizing": 1.417607085,
+      "stickiness": 0.999025211
     },
     {
-      "aggression": 1.449775412,
-      "bluff": 1.068285198,
-      "tightness": 0.592441171,
-      "sizing": 1.310994632,
-      "stickiness": 0.942238464
+      "aggression": 1.499090457,
+      "bluff": 1.150873275,
+      "tightness": 0.585537598,
+      "sizing": 1.391873262,
+      "stickiness": 0.983381598
     },
     {
-      "aggression": 1.434646104,
-      "bluff": 1.036411754,
-      "tightness": 0.599169929,
-      "sizing": 1.287160927,
-      "stickiness": 0.928355147
+      "aggression": 1.483793016,
+      "bluff": 1.116075689,
+      "tightness": 0.591869581,
+      "sizing": 1.367018932,
+      "stickiness": 0.96830397
     },
     {
-      "aggression": 1.418023,
-      "bluff": 1.013970174,
-      "tightness": 0.601096486,
-      "sizing": 1.268285887,
-      "stickiness": 0.911977407
+      "aggression": 1.468430739,
+      "bluff": 1.091474567,
+      "tightness": 0.593777621,
+      "sizing": 1.347351869,
+      "stickiness": 0.951569674
     },
     {
-      "aggression": 1.559902738,
-      "bluff": 1.240123356,
-      "tightness": 0.575856963,
-      "sizing": 1.439506508,
-      "stickiness": 1.061976518
+      "aggression": 1.600398768,
+      "bluff": 1.319003474,
+      "tightness": 0.570182741,
+      "sizing": 1.509612483,
+      "stickiness": 1.102658456
     },
     {
-      "aggression": 1.549268284,
-      "bluff": 1.204222771,
-      "tightness": 0.58208475,
-      "sizing": 1.418344209,
-      "stickiness": 1.046284363
+      "aggression": 1.589126848,
+      "bluff": 1.279753142,
+      "tightness": 0.576280159,
+      "sizing": 1.486316888,
+      "stickiness": 1.085523978
     },
     {
-      "aggression": 1.557238517,
-      "bluff": 1.211071165,
-      "tightness": 0.586939877,
-      "sizing": 1.427494518,
-      "stickiness": 1.061696466
+      "aggression": 1.595190078,
+      "bluff": 1.282925917,
+      "tightness": 0.580937998,
+      "sizing": 1.491828494,
+      "stickiness": 1.099268031
     },
     {
-      "aggression": 1.565018983,
-      "bluff": 1.231845567,
-      "tightness": 0.582500764,
-      "sizing": 1.438968692,
-      "stickiness": 1.071480413
+      "aggression": 1.603297928,
+      "bluff": 1.30517436,
+      "tightness": 0.576639421,
+      "sizing": 1.504217664,
+      "stickiness": 1.109796437
     },
     {
-      "aggression": 1.569249081,
-      "bluff": 1.23410746,
-      "tightness": 0.577715416,
-      "sizing": 1.439871559,
-      "stickiness": 1.065409293
+      "aggression": 1.619380613,
+      "bluff": 1.328323209,
+      "tightness": 0.572338109,
+      "sizing": 1.522202937,
+      "stickiness": 1.1212717
     },
     {
-      "aggression": 1.549783301,
-      "bluff": 1.179684678,
-      "tightness": 0.590166385,
-      "sizing": 1.408110834,
-      "stickiness": 1.044004078
+      "aggression": 1.599275927,
+      "bluff": 1.269174976,
+      "tightness": 0.58429522,
+      "sizing": 1.487895707,
+      "stickiness": 1.097127107
     },
     {
-      "aggression": 1.557313923,
-      "bluff": 1.194855284,
-      "tightness": 0.588154405,
-      "sizing": 1.417912697,
-      "stickiness": 1.053977293
+      "aggression": 1.606224779,
+      "bluff": 1.284179615,
+      "tightness": 0.582361009,
+      "sizing": 1.497054546,
+      "stickiness": 1.10706295
     },
     {
-      "aggression": 1.562481185,
-      "bluff": 1.20728129,
-      "tightness": 0.58549829,
-      "sizing": 1.4247119,
-      "stickiness": 1.060422445
+      "aggression": 1.611403736,
+      "bluff": 1.297254502,
+      "tightness": 0.579813232,
+      "sizing": 1.504169237,
+      "stickiness": 1.113905207
     },
     {
-      "aggression": 1.572405437,
-      "bluff": 1.184539618,
-      "tightness": 0.590953103,
-      "sizing": 1.420175666,
-      "stickiness": 1.055771095
+      "aggression": 1.613894853,
+      "bluff": 1.261516305,
+      "tightness": 0.586229328,
+      "sizing": 1.488076831,
+      "stickiness": 1.103032637
     },
     {
-      "aggression": 1.607142402,
-      "bluff": 1.293415406,
-      "tightness": 0.5766774,
-      "sizing": 1.483109212,
-      "stickiness": 1.120243874
+      "aggression": 1.64906689,
+      "bluff": 1.373787051,
+      "tightness": 0.571943218,
+      "sizing": 1.552083997,
+      "stickiness": 1.169641874
     },
     {
-      "aggression": 1.592481404,
-      "bluff": 1.26807147,
-      "tightness": 0.578372029,
-      "sizing": 1.465736589,
-      "stickiness": 1.099583273
+      "aggression": 1.636052239,
+      "bluff": 1.349832156,
+      "tightness": 0.573458812,
+      "sizing": 1.536447927,
+      "stickiness": 1.149348626
     },
     {
-      "aggression": 1.567782433,
-      "bluff": 1.200593351,
-      "tightness": 0.589012327,
-      "sizing": 1.424601557,
-      "stickiness": 1.063600903
+      "aggression": 1.61136648,
+      "bluff": 1.27935463,
+      "tightness": 0.583663938,
+      "sizing": 1.494104099,
+      "stickiness": 1.111107997
     },
     {
-      "aggression": 1.567990634,
-      "bluff": 1.231389102,
-      "tightness": 0.579068679,
-      "sizing": 1.441257008,
-      "stickiness": 1.063070262
+      "aggression": 1.613455869,
+      "bluff": 1.312403271,
+      "tightness": 0.574293057,
+      "sizing": 1.512327107,
+      "stickiness": 1.112276948
     },
     {
-      "aggression": 1.537573967,
-      "bluff": 1.194124413,
-      "tightness": 0.57898867,
-      "sizing": 1.405132586,
-      "stickiness": 1.031898803
+      "aggression": 1.57277644,
+      "bluff": 1.269864701,
+      "tightness": 0.572960012,
+      "sizing": 1.476999469,
+      "stickiness": 1.062942822
     },
     {
-      "aggression": 1.535338847,
-      "bluff": 1.18419072,
-      "tightness": 0.582616237,
-      "sizing": 1.400882165,
-      "stickiness": 1.030638723
+      "aggression": 1.569946734,
+      "bluff": 1.257982538,
+      "tightness": 0.576397504,
+      "sizing": 1.471012814,
+      "stickiness": 1.060995348
     },
     {
-      "aggression": 1.528211903,
-      "bluff": 1.152738855,
-      "tightness": 0.589561274,
-      "sizing": 1.383693989,
-      "stickiness": 1.018969862
+      "aggression": 1.560900998,
+      "bluff": 1.221304496,
+      "tightness": 0.583247281,
+      "sizing": 1.449409395,
+      "stickiness": 1.047602175
     },
     {
-      "aggression": 1.523951519,
-      "bluff": 1.142562648,
-      "tightness": 0.591628569,
-      "sizing": 1.376982136,
-      "stickiness": 1.014320945
+      "aggression": 1.556591704,
+      "bluff": 1.210491194,
+      "tightness": 0.585208596,
+      "sizing": 1.442380155,
+      "stickiness": 1.042756538
     },
     {
-      "aggression": 1.540237744,
-      "bluff": 1.179010181,
-      "tightness": 0.585674979,
-      "sizing": 1.401225411,
-      "stickiness": 1.033960566
+      "aggression": 1.573016516,
+      "bluff": 1.248923244,
+      "tightness": 0.579469376,
+      "sizing": 1.467465858,
+      "stickiness": 1.06300441
     },
     {
-      "aggression": 1.580016051,
-      "bluff": 1.245976492,
-      "tightness": 0.578432852,
-      "sizing": 1.445368764,
-      "stickiness": 1.083799939
+      "aggression": 1.62071495,
+      "bluff": 1.333960857,
+      "tightness": 0.572209716,
+      "sizing": 1.524713541,
+      "stickiness": 1.126370563
     },
     {
-      "aggression": 1.55415538,
-      "bluff": 1.185143494,
-      "tightness": 0.586884081,
-      "sizing": 1.406793748,
-      "stickiness": 1.048007504
+      "aggression": 1.595493333,
+      "bluff": 1.269505338,
+      "tightness": 0.58055675,
+      "sizing": 1.484657942,
+      "stickiness": 1.089559661
     },
     {
-      "aggression": 1.510937151,
-      "bluff": 1.094074824,
-      "tightness": 0.602293013,
-      "sizing": 1.342786823,
-      "stickiness": 0.998398949
+      "aggression": 1.554099894,
+      "bluff": 1.17457347,
+      "tightness": 0.594940937,
+      "sizing": 1.420449035,
+      "stickiness": 1.038712767
     },
     {
-      "aggression": 1.526119039,
-      "bluff": 1.126854019,
-      "tightness": 0.595450165,
-      "sizing": 1.364822848,
-      "stickiness": 1.015253003
+      "aggression": 1.569467317,
+      "bluff": 1.209924348,
+      "tightness": 0.588470865,
+      "sizing": 1.443591843,
+      "stickiness": 1.056678544
     },
     {
-      "aggression": 1.452362756,
-      "bluff": 1.087323274,
-      "tightness": 0.588606795,
-      "sizing": 1.318688999,
-      "stickiness": 0.95192253
+      "aggression": 1.499675682,
+      "bluff": 1.174155352,
+      "tightness": 0.580917459,
+      "sizing": 1.405111476,
+      "stickiness": 0.989020112
     },
     {
-      "aggression": 1.428412716,
-      "bluff": 1.034592483,
-      "tightness": 0.600357061,
-      "sizing": 1.281046205,
-      "stickiness": 0.929660045
+      "aggression": 1.476365954,
+      "bluff": 1.116093811,
+      "tightness": 0.59202925,
+      "sizing": 1.364856488,
+      "stickiness": 0.966101105
     },
     {
-      "aggression": 1.429602725,
-      "bluff": 1.038214573,
-      "tightness": 0.598912397,
-      "sizing": 1.283034141,
-      "stickiness": 0.930507175
+      "aggression": 1.477929768,
+      "bluff": 1.120268522,
+      "tightness": 0.590671548,
+      "sizing": 1.367192644,
+      "stickiness": 0.967252294
     },
     {
-      "aggression": 1.421317736,
-      "bluff": 1.031542826,
-      "tightness": 0.597390397,
-      "sizing": 1.27668086,
-      "stickiness": 0.921089282
+      "aggression": 1.470158817,
+      "bluff": 1.11228203,
+      "tightness": 0.589505221,
+      "sizing": 1.359943405,
+      "stickiness": 0.957728463
     },
     {
-      "aggression": 1.42033911,
-      "bluff": 0.98082413,
-      "tightness": 0.610977507,
-      "sizing": 1.245343994,
-      "stickiness": 0.90742473
+      "aggression": 1.4611289,
+      "bluff": 1.045788463,
+      "tightness": 0.603660403,
+      "sizing": 1.314788673,
+      "stickiness": 0.938713006
     },
     {
-      "aggression": 1.548463083,
-      "bluff": 1.249729363,
-      "tightness": 0.578789036,
-      "sizing": 1.450436682,
-      "stickiness": 1.061853083
+      "aggression": 1.586938863,
+      "bluff": 1.326832969,
+      "tightness": 0.572090458,
+      "sizing": 1.52015241,
+      "stickiness": 1.096063189
     }
   ]
 }

@@ -373,7 +373,7 @@ screenshots from the sandbox `web/prototypes/emotion-lab`; the code is the contr
   with `decided` and `aggressor`, who bet or raised last (`heFolded`: hers, pride by coping, no luck; `showdown`:
   luck and her fault weighed over the `story` of her chips, `Portion { chips, actual, known }`, the rest split by `shareOf(stance, aggressor) = σ(logit stance ± ln 3)` with self-blame
   on a loss and coping on a win as the stance: her own bet that got called is mostly her doing, his bet she called
-  mostly his; `sheFolded`: pushed off by the size of his bet and her belief in the hand, some relief when it was cheap) and `chat` (a `ChatSignal`, the
+  mostly his; `sheFolded`: pushed off by the size of his bet and her belief in the hand and the money she left) and `chat` (a `ChatSignal`, the
   opponent's, realized or prospective). Her bet and his call have no impulses of their own; the engine remembers
   the aggressor of the hand and fills it in. A `street` after the hand is over is ignored.
 - Belief (`tension.ts`): her bet sets `foldChanceOf(bet, pot) = bet / (pot + bet)`; his call or bet, a deal and

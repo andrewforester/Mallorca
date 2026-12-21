@@ -296,7 +296,8 @@ describe('who decided the outcome', () => {
 
   it('feels being pushed off a hand she believed in by her coping', () => {
     const fold: TableEvent = { kind: 'result', netBb: -20, lastEquity: 0.7, decided: 'sheFolded' };
-    expect(axes(fold).value).toBeCloseTo(-0.35 * settled(20) * smoothstep(0.35, 0.75, 0.7), 12);
+    const regret = 0.35 * smoothstep(0.35, 0.75, 0.7);
+    expect(axes(fold).value).toBeCloseTo(-settled(20) * (1 - (1 - regret) * 0.75), 12);
     expect(axes(fold).opponent).toBe(1);
     const calm = felt(fold, stance(0.75));
     expect(calm.anger).toBeGreaterThan(calm.distress);
@@ -304,7 +305,7 @@ describe('who decided the outcome', () => {
     expect(lost.distress).toBeGreaterThan(lost.anger);
   });
 
-  it('feels no loss when she folds junk, only relief of the fear she holds', () => {
+  it('feels nothing when she folds junk, no loss and no relief', () => {
     const t = traitsOf(MALLORCA);
     const junk: TableEvent = {
       kind: 'result',
@@ -315,7 +316,7 @@ describe('who decided the outcome', () => {
     const felt0 = felt(junk, t, { ...noEmotions(), fear: 0.5 });
     expect(felt0.distress).toBe(0);
     expect(felt0.shame).toBe(0);
-    expect(felt0.relief).toBeCloseTo(0.5 * t.gains.relief, 12);
+    expect(felt0.relief).toBe(0);
   });
 });
 
@@ -349,7 +350,6 @@ describe('impulsesOf', () => {
       opponent: 0,
       luck: 1,
       robbed: 0,
-      escaped: 0,
       borne: 0,
       expected: 0,
       unexpected: 0,

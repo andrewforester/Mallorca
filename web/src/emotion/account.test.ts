@@ -43,6 +43,13 @@ describe('the account of a hand', () => {
     expect(felt(stepAccount(account, 10, half)).distress).toBeLessThan(0.01);
   });
 
+  it('wipes a smile off faster than it lets a scare go', () => {
+    const fading = (e: Emotion, won: boolean) =>
+      felt(stepAccount(closeAccount(holding(e, 0.6), won, 1).account, 1, half))[e];
+    expect(fading('joy', false)).toBeLessThan(0.2);
+    expect(fading('distress', true)).toBeGreaterThan(0.3);
+  });
+
   it('keeps the blows of a lost hand and the share of the anger that came true', () => {
     const blow = closeAccount(holding('distress', 0.6), false, 0.1);
     expect(1 - Math.exp(-blow.landed.distress)).toBeCloseTo(0.6, 2);

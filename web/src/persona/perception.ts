@@ -1,5 +1,5 @@
 import type { Card, Rng } from '../cards/index.ts';
-import { MALLORCA, createEngine } from '../emotion/index.ts';
+import { MALLORCA, REACTION_S, createEngine } from '../emotion/index.ts';
 import type {
   Cause,
   Engine,
@@ -177,7 +177,7 @@ class TableFeeling implements Feeling {
   }
 
   words(): string[] {
-    return wordsOf(this.engine.snapshot());
+    return wordsOf(this.engine.ahead(REACTION_S));
   }
 
   perceived(): number {

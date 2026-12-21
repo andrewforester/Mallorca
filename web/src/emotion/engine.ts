@@ -10,10 +10,10 @@ import {
   withAccount,
 } from './account.ts';
 import type { Account } from './account.ts';
-import { appraisalOf, settled } from './appraisal.ts';
+import { appraisalOf, scaled, settled } from './appraisal.ts';
 import type { Aggressor, Appraisal, Impulse, Prospect, TableEvent } from './appraisal.ts';
 import { impulsesOf } from './feelings.ts';
-import { RELEASE_S, beliefOf, foldChanceOf, tensionTargets } from './tension.ts';
+import { RELEASE_S, atStakeOf, beliefOf, foldChanceOf, tensionTargets } from './tension.ts';
 import {
   APPROACH,
   CERTAINTY,
@@ -111,16 +111,20 @@ class EmotionEngine implements Engine {
     }
     const a = this.appraised(e);
     const impulses = a === null ? [] : impulsesOf(a, this.threatened(e), this.traits);
-    if (e.kind === 'result') {
-      this.settle(e.netBb, e.decided !== 'sheFolded' && e.netBb >= 0);
-    } else if (a?.realized === true && e.kind !== 'chat') {
-      this.account = bear(this.account, a.value);
-    }
+    this.reckon(e, a);
     for (const i of impulses) {
       this.receive(e, i);
     }
     this.remember(e);
     return impulses;
+  }
+
+  private reckon(e: TableEvent, a: Appraisal | null): void {
+    if (e.kind === 'result') {
+      this.settle(e.netBb, e.decided !== 'sheFolded' && e.netBb >= 0);
+    } else if (a?.realized === true && (e.kind === 'deal' || e.kind === 'street')) {
+      this.account = bear(this.account, a.value * scaled(atStakeOf(e)));
+    }
   }
 
   private appraised(e: TableEvent): Appraisal | null {
@@ -303,6 +307,7 @@ class EmotionEngine implements Engine {
         intensity: play.intensity,
         strain,
         overload: overloadOf(strain, traits.composure),
+        tilt: overloadOf(strainOf({ ...this.emotions, fear: 0 }, moodShift), traits.composure),
         reach: play.reach,
         composure: traits.composure,
         discipline: traits.discipline,

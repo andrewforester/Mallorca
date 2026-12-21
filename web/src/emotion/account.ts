@@ -29,6 +29,8 @@ const each = (f: (e: Emotion) => number): Masses =>
 const shareOf = (now: number, before: number): number =>
   before <= 0 ? 1 : Math.min(1, Math.max(0, now / before));
 
+export const DASHED_S = 0.5;
+
 export const NO_ACCOUNT: Account = {
   landed: none,
   pending: none,
@@ -69,14 +71,14 @@ export function turn(a: Account, before: number, after: number): Account {
 
 export function stepAccount(a: Account, dt: number, halfLife: (e: Emotion) => number): Account {
   const rest = 0.5 ** (dt / ATTACK_S);
-  const fade = 0.5 ** (dt / RELEASE_S);
+  const fade = (e: Emotion): number => 0.5 ** (dt / (POSITIVE.has(e) ? DASHED_S : RELEASE_S));
   const faded = (value: number, share: number): number =>
     Math.max(0, -Math.log(1 - feltOf(value) * share));
   return {
     ...a,
     landed: each((e) => faded(a.landed[e] + a.pending[e] * (1 - rest), 0.5 ** (dt / halfLife(e)))),
     pending: each((e) => a.pending[e] * rest),
-    releasing: each((e) => faded(a.releasing[e], fade)),
+    releasing: each((e) => faded(a.releasing[e], fade(e))),
   };
 }
 

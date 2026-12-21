@@ -40,7 +40,7 @@ feels is the saturated union of the two and of what is being released.
 | --------------------------- | -------------------------------------------------------------------------------------------------------- |
 | A card                      | Felt at once, provisional. When her equity turns, feelings of the other sign are released in proportion. |
 | His bet, his narrowed range | Prospective: fear, held anger or, with equity from about 90%, hope. Never a loss.                        |
-| An ordinary bet             | Weight `s^2 / (s^2 + 2^2)` on the size in bb: an open weighs half as much, a 12 bb bet keeps 97%.         |
+| An ordinary bet             | Weight `s^2 / (s^2 + 2^2)` on the size in bb: an open weighs half as much, a 12 bb bet keeps 97%.        |
 | Cards shown                 | No feeling of its own: the result carries it.                                                            |
 | Result                      | Only what the cards have not made her feel yet: `1 - (1 - m) / (1 - borne)`.                             |
 | Win                         | Bad provisional feelings are released (half-life 1.5 s); relief grows with the fear and held anger.      |
@@ -50,7 +50,8 @@ feels is the saturated union of the two and of what is being released.
 luck and injustice. Her own fault also needs a poor decision by what she knew then, so a bet made in good faith is not
 shameful.
 
-**A fold under pressure** weighs the money she leaves by the size of the bet that pushed her out.
+**A fold under pressure** weighs the money she leaves by the size of the bet that pushed her out. A
+fold brings no relief.
 
 **Surprise** comes only from a bet far larger than the pot, less so when he raises all the time.
 
@@ -65,3 +66,9 @@ shameful.
 - "Unusual" is measured by bet size, not by the blueprint's frequency of his action.
 - Rare boards (quads, a straight flush) do not surprise her yet.
 - The default character of the site stays as it is; Lola is the one the model is tuned on.
+
+## Found by the reviews
+
+A blind `feeling-check` of 45 hands on the old and the new model chose the new one. It also led to four fixes: the joy
+of her cards no longer swallows the joy of the pot, a fold brings no relief, "on tilt" needs a decided loss and not
+just tension, and the mood words of the history are read once the impulse has landed.
