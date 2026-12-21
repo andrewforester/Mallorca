@@ -4,6 +4,7 @@ export type {
   Decided,
   Impulse,
   Money,
+  Portion,
   Prospect,
   TableEvent,
 } from './appraisal.ts';

@@ -14,7 +14,6 @@ export interface HandState {
   startStack: number;
   her: [Card, Card] | null;
   actions: string[];
-  actionBoard: Card[];
   showdown: [ShowdownHand, ShowdownHand] | null;
   awarded: Stacks;
   herLateBet: boolean;
@@ -33,7 +32,6 @@ export const NO_HAND: HandState = {
   startStack: 0,
   her: null,
   actions: [],
-  actionBoard: [],
   showdown: null,
   awarded: [0, 0],
   herLateBet: false,
@@ -84,7 +82,6 @@ const onActed: Handler<'acted'> = (state, event, seat) => {
     pot: state.pot + event.amount,
     stacks: moved(state.stacks, event.seat, -event.amount),
     actions: [...state.actions, actionText(event, nameOf(event.seat, seat))],
-    actionBoard: state.board,
     herLateBet: state.herLateBet || (mine && raise && state.board.length >= TURN_BOARD),
     playerRiverBet: state.playerRiverBet || (!mine && raise && state.board.length === FULL_BOARD),
     playerAllIn: state.playerAllIn || (!mine && event.allIn),

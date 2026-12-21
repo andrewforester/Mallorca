@@ -1,3 +1,4 @@
+import { remainder } from './account.ts';
 import { clamp01 } from './emotions.ts';
 import type { Emotion, Emotions } from './emotions.ts';
 import type { Traits } from './personality.ts';
@@ -15,6 +16,9 @@ export interface Appraisal {
   self: number;
   opponent: number;
   luck: number;
+  robbed: number;
+  escaped: number;
+  borne: number;
   expected: number;
   unexpected: number;
   control: number;
@@ -25,14 +29,15 @@ const FELT = 0.005;
 
 type Amounts = Partial<Record<Emotion, number>>;
 
-function badRealized(a: Appraisal, m: number): Amounts {
-  const { opponent, luck, expected, control, self } = a;
+function badRealized(a: Appraisal, m: number, now: Emotions): Amounts {
+  const { opponent, robbed, expected, control, self } = a;
   return {
-    distress: m * (1 - (opponent + luck * expected) * control),
-    injustice: m * luck * expected,
+    distress: m * (1 - (opponent + robbed) * control),
+    injustice: m * robbed,
     anger: m * opponent * control,
     shame: m * self,
     disappointment: m * expected * (1 - control),
+    relief: now.fear * a.escaped,
   };
 }
 
@@ -45,10 +50,10 @@ function goodRealized(a: Appraisal, m: number, now: Emotions): Amounts {
 }
 
 function amountsOf(a: Appraisal, now: Emotions): Amounts {
-  const m = Math.abs(a.value);
+  const m = remainder(Math.abs(a.value), a.borne);
   const bad = a.value < 0;
   if (a.realized) {
-    return bad ? badRealized(a, m) : goodRealized(a, m, now);
+    return bad ? badRealized(a, m, now) : goodRealized(a, m, now);
   }
   return bad ? badProspective(a, m) : { hope: m };
 }

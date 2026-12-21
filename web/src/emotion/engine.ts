@@ -1,20 +1,30 @@
-import { appraisalOf } from './appraisal.ts';
-import type { Aggressor, Impulse, Prospect, TableEvent } from './appraisal.ts';
-import { impulsesOf } from './feelings.ts';
 import {
-  NOTHING_HELD,
-  RELEASE_S,
-  beliefOf,
-  foldChanceOf,
-  holdOf,
-  stepHeld,
-  tensionTargets,
-  withHeld,
-} from './tension.ts';
-import type { Held } from './tension.ts';
-import { APPROACH, CERTAINTY, HALF_LIFE_S, decay, noEmotions, queue, rise } from './emotions.ts';
-import type { Pending } from './emotions.ts';
-import type { Emotions, Pad } from './emotions.ts';
+  NO_ACCOUNT,
+  bear,
+  book,
+  closeAccount,
+  heldAnger,
+  stepAccount,
+  turn,
+  union,
+  withAccount,
+} from './account.ts';
+import type { Account } from './account.ts';
+import { appraisalOf, settled } from './appraisal.ts';
+import type { Aggressor, Appraisal, Impulse, Prospect, TableEvent } from './appraisal.ts';
+import { impulsesOf } from './feelings.ts';
+import { RELEASE_S, beliefOf, foldChanceOf, tensionTargets } from './tension.ts';
+import {
+  APPROACH,
+  CERTAINTY,
+  EMOTIONS,
+  HALF_LIFE_S,
+  decay,
+  noEmotions,
+  queue,
+  rise,
+} from './emotions.ts';
+import type { Emotion, Emotions, Pad, Pending } from './emotions.ts';
 import { GAME_MOOD, octantOf, stepAxis, stepMood } from './mood.ts';
 import type { MoodConfig } from './mood.ts';
 import { traitsOf } from './personality.ts';
@@ -26,6 +36,7 @@ import type { Affect, LoadReading } from './play.ts';
 export const PROSPECT_HALF_LIFE_S = 0.8;
 export const PROSPECT_DROP_HALF_LIFE_S = 0.25;
 export const PRESSURE_HALF_LIFE_S = 300;
+export const ANTICIPATION_HALF_LIFE_S = 30;
 
 export interface Snapshot {
   time: number;
@@ -73,7 +84,8 @@ class EmotionEngine implements Engine {
   private time = 0;
   private emotions: Emotions = noEmotions();
   private pending: Pending = {};
-  private held: Held = NOTHING_HELD;
+  private account: Account = NO_ACCOUNT;
+  private pressedBb = 0;
   private mood: Pad;
   private approach = 0;
   private certainty = 0;
@@ -94,21 +106,65 @@ class EmotionEngine implements Engine {
     if (e.kind === 'street' && !this.prospect) {
       return [];
     }
+    if (e.kind === 'street' && this.prospect) {
+      this.account = turn(this.account, this.prospect.equity, e.equity);
+    }
+    const a = this.appraised(e);
+    const impulses = a === null ? [] : impulsesOf(a, this.threatened(e), this.traits);
+    if (e.kind === 'result') {
+      this.settle(e.netBb, e.decided !== 'sheFolded' && e.netBb >= 0);
+    } else if (a?.realized === true && e.kind !== 'chat') {
+      this.account = bear(this.account, a.value);
+    }
+    for (const i of impulses) {
+      this.receive(e, i);
+    }
+    this.remember(e);
+    return impulses;
+  }
+
+  private appraised(e: TableEvent): Appraisal | null {
     const a = appraisalOf(this.completed(e), {
       prospect: this.prospect,
       pressure: this.pressure,
       traits: this.traits,
     });
-    const impulses = a === null ? [] : impulsesOf(a, this.felt(), this.traits);
-    for (const i of impulses) {
-      if (a?.realized === false && i.emotion === 'anger') {
-        this.held = holdOf(this.held, i.amount);
-      } else {
-        this.pending = queue(this.pending, i.emotion, i.amount);
+    if (a === null || e.kind !== 'result') {
+      return a;
+    }
+    const { good, bad } = this.account.borne;
+    return { ...a, borne: a.value < 0 ? bad : good };
+  }
+
+  private threatened(e: TableEvent): Emotions {
+    const felt = this.felt();
+    return e.kind === 'result' && e.decided !== 'sheFolded'
+      ? { ...felt, fear: union(felt.fear, heldAnger(this.account)) }
+      : felt;
+  }
+
+  private receive(e: TableEvent, i: Impulse): void {
+    const lasting = e.kind === 'result' || e.kind === 'chat';
+    if (lasting || i.emotion === 'fear' || i.emotion === 'surprise') {
+      this.pending = queue(this.pending, i.emotion, i.amount);
+    } else {
+      this.account = book(this.account, i.emotion, i.amount);
+    }
+  }
+
+  private settle(netBb: number, won: boolean): void {
+    const { landed, pending, account } = closeAccount(this.account, won, settled(netBb));
+    const emotions = { ...this.emotions };
+    const queued: Partial<Record<Emotion, number>> = { ...this.pending };
+    for (const e of EMOTIONS) {
+      emotions[e] = 1 - (1 - emotions[e]) * Math.exp(-landed[e]);
+      if (pending[e] > 0) {
+        queued[e] = (queued[e] ?? 0) + pending[e];
       }
     }
-    this.remember(e);
-    return impulses;
+    this.emotions = emotions;
+    this.pending = queued;
+    this.account = account;
   }
 
   private completed(e: TableEvent): TableEvent {
@@ -121,6 +177,7 @@ class EmotionEngine implements Engine {
         ...e,
         lastEquity: e.lastEquity ?? beliefOf(lastEquityOf(p), this.foldChance),
         aggressor: e.aggressor ?? this.aggressor,
+        pressedBb: e.pressedBb ?? this.pressedBb,
       };
     }
     return e;
@@ -142,6 +199,7 @@ class EmotionEngine implements Engine {
     this.foldChance =
       e.kind === 'ownMove' ? foldChanceOf(e.amountBb, e.potBb) : this.keptFoldChance(e);
     this.aggressor = this.aggressorAfter(e);
+    this.pressedBb = this.pressedAfter(e);
   }
 
   private aggressorAfter(e: TableEvent): Aggressor | undefined {
@@ -152,6 +210,13 @@ class EmotionEngine implements Engine {
       return 'him';
     }
     return e.kind === 'deal' || e.kind === 'result' ? undefined : this.aggressor;
+  }
+
+  private pressedAfter(e: TableEvent): number {
+    if (e.kind === 'opponentBet') {
+      return e.sizeBb;
+    }
+    return e.kind === 'street' || e.kind === 'chat' ? this.pressedBb : 0;
   }
 
   private keptFoldChance(e: TableEvent): number {
@@ -170,8 +235,10 @@ class EmotionEngine implements Engine {
     this.pending = risen.pending;
     this.emotions = decay(risen.emotions, dt, (name) => this.traits.halfLifeFactor[name]);
     this.trackProspect(dt);
-    const holding = HALF_LIFE_S.anger * this.traits.halfLifeFactor.anger;
-    this.held = stepHeld(this.held, dt, this.prospect ? holding : RELEASE_S);
+    this.account = stepAccount(this.account, dt, (e) => {
+      const halfLife = e === 'hope' ? ANTICIPATION_HALF_LIFE_S : HALF_LIFE_S[e];
+      return halfLife * this.traits.halfLifeFactor[e];
+    });
     const felt = this.felt();
     this.mood = stepMood(this.mood, felt, dt, {
       ...this.config,
@@ -208,7 +275,7 @@ class EmotionEngine implements Engine {
   }
 
   private felt(): Emotions {
-    return { ...this.emotions, anger: withHeld(this.emotions.anger, this.held) };
+    return withAccount(this.emotions, this.account);
   }
 
   snapshot(): Snapshot {
@@ -247,7 +314,8 @@ class EmotionEngine implements Engine {
   }
 
   ahead(dt: number): Snapshot {
-    const { time, emotions, pending, held, mood, approach, certainty, prospect, pressure } = this;
+    const { time, emotions, pending, account, mood, approach, certainty, prospect, pressure } =
+      this;
     const { foldChance } = this;
     this.step(dt);
     const later = this.snapshot();
@@ -255,7 +323,7 @@ class EmotionEngine implements Engine {
       time,
       emotions,
       pending,
-      held,
+      account,
       mood,
       approach,
       certainty,
@@ -274,7 +342,8 @@ class EmotionEngine implements Engine {
     this.time = 0;
     this.emotions = noEmotions();
     this.pending = {};
-    this.held = NOTHING_HELD;
+    this.account = NO_ACCOUNT;
+    this.pressedBb = 0;
     this.mood = this.traits.defaultMood;
     this.approach = 0;
     this.certainty = 0;

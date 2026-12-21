@@ -84,8 +84,8 @@
         "act": "claim",
         "occasion": "you stayed in on the flop",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.18
+          "emotion": "calm",
+          "intensity": 0
         },
         "words": {
           "min": 2,
@@ -172,7 +172,7 @@
         "occasion": "you won a 18 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.36
+          "intensity": 0.19
         },
         "words": {
           "min": 2,
@@ -277,7 +277,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.39
+          "intensity": 0.23
         },
         "words": {
           "min": 2,
@@ -371,7 +371,7 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.47
+          "intensity": 0.31
         },
         "words": {
           "min": 1,
@@ -455,11 +455,135 @@
       },
       "plan": {
         "version": 2,
+        "act": "tease",
+        "occasion": "the player bet the river and showed a bluff; you won a 42 bb pot",
+        "voice": {
+          "emotion": "joy",
+          "intensity": 0.48
+        },
+        "words": {
+          "min": 3,
+          "max": 9
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "complete",
+          "board": ["6h", "3s", "3d", "5c", "9s"],
+          "potBb": 42,
+          "stacksBb": {
+            "her": 139,
+            "player": 79
+          },
+          "actions": [
+            "player posts 10",
+            "Mallorca posts 20",
+            "player raises to 70",
+            "Mallorca raises to 120",
+            "player calls 50",
+            "flop 6h 3s 3d",
+            "Mallorca checks",
+            "player checks",
+            "turn 5c",
+            "Mallorca checks",
+            "player checks",
+            "river 9s",
+            "Mallorca raises to 20",
+            "player raises to 300",
+            "Mallorca calls 280",
+            "Mallorca shows Td 9c",
+            "player shows Kd 7s",
+            "Mallorca wins 840"
+          ],
+          "card": null,
+          "result": {
+            "won": true,
+            "potBb": 42
+          },
+          "shown": {
+            "her": ["Td", "9c"],
+            "player": ["Kd", "7s"]
+          }
+        },
+        "heard": null,
+        "session": {
+          "hands": 4,
+          "netBb": 33,
+          "playerBluffsShown": 1,
+          "playerAllIns": 0,
+          "signals": {},
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 1,
+              "potBb": 12,
+              "won": false,
+              "bets": 2
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 4,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
+      },
+      "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
         "act": "claim",
         "occasion": "you bet on the flop",
         "voice": {
-          "emotion": "joy",
-          "intensity": 0.31
+          "emotion": "pride",
+          "intensity": 0.35
         },
         "words": {
           "min": 2,
@@ -547,6 +671,10 @@
         {
           "speaker": "mallorca",
           "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         }
       ],
       "debug": false
@@ -569,7 +697,7 @@
         "occasion": "you lost a 16 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.4
+          "intensity": 0.21
         },
         "words": {
           "min": 2,
@@ -674,6 +802,10 @@
         {
           "speaker": "mallorca",
           "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         }
       ],
       "debug": false
@@ -696,11 +828,11 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.51
+          "intensity": 0.39
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
         "humour": null,
         "claim": {
@@ -793,6 +925,10 @@
         {
           "speaker": "mallorca",
           "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         }
       ],
       "debug": false
@@ -814,16 +950,16 @@
         "act": "claim",
         "occasion": "you bet on the flop",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.52
+          "emotion": "joy",
+          "intensity": 0.25
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
         "humour": null,
         "claim": {
-          "about": "medium",
+          "about": "strong",
           "honest": true
         },
         "facts": {
@@ -937,11 +1073,11 @@
         "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.53
+          "intensity": 0.41
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
         "humour": {
           "style": "affiliative",
@@ -1057,12 +1193,12 @@
         "act": "claim",
         "occasion": "the player raised on the river",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.38
+          "emotion": "joy",
+          "intensity": 0.26
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
         "humour": null,
         "claim": {
@@ -1189,13 +1325,18 @@
         "occasion": "you stayed in before the flop",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.58
+          "intensity": 0.46
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
-        "humour": null,
+        "humour": {
+          "style": "affiliative",
+          "target": "situation",
+          "intensity": "clear",
+          "softened": false
+        },
         "claim": {
           "about": "medium",
           "honest": true
@@ -1308,27 +1449,24 @@
       },
       "plan": {
         "version": 2,
-        "act": "claim",
-        "occasion": "you stayed in on the turn",
+        "act": "react",
+        "occasion": "the player raised on the turn",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.43
+          "emotion": "anger",
+          "intensity": 0.21
         },
         "words": {
-          "min": 2,
-          "max": 4
+          "min": 1,
+          "max": 3
         },
         "humour": null,
-        "claim": {
-          "about": "weak",
-          "honest": false
-        },
+        "claim": null,
         "facts": {
           "street": "turn",
           "board": ["8h", "Th", "Jc", "As"],
-          "potBb": 16,
+          "potBb": 10,
           "stacksBb": {
-            "her": 102,
+            "her": 108,
             "player": 121
           },
           "actions": [
@@ -1341,8 +1479,7 @@
             "Mallorca raises to 20",
             "player calls 20",
             "turn As",
-            "player raises to 120",
-            "Mallorca calls 120"
+            "player raises to 120"
           ],
           "card": null,
           "result": null,
@@ -1389,7 +1526,7 @@
           ]
         },
         "handNumber": 9,
-        "street": "river",
+        "street": "turn",
         "actionStreet": "turn",
         "endsHand": false
       },
@@ -1447,11 +1584,11 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.52
+          "intensity": 0.4
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 7
         },
         "humour": null,
         "claim": {
@@ -1575,155 +1712,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "enjoy",
-        "occasion": "you won a 18 bb pot",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.58
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "complete",
-          "board": ["Ts", "8c", "Tc", "Qd", "3s"],
-          "potBb": 18,
-          "stacksBb": {
-            "her": 118,
-            "player": 121
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop Ts 8c Tc",
-            "player raises to 80",
-            "Mallorca raises to 160",
-            "player calls 80",
-            "turn Qd",
-            "player checks",
-            "Mallorca checks",
-            "river 3s",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows Td 6c",
-            "player shows 4h 4s",
-            "Mallorca wins 360"
-          ],
-          "card": null,
-          "result": {
-            "won": true,
-            "potBb": 18
-          },
-          "shown": {
-            "her": ["Td", "6c"],
-            "player": ["4h", "4s"]
-          }
-        },
-        "heard": null,
-        "session": {
-          "hands": 11,
-          "netBb": 12,
-          "playerBluffsShown": 1,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 1
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 10,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 11,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
         "act": "claim",
-        "occasion": "you bet before the flop",
+        "occasion": "the player raised before the flop",
         "voice": {
-          "emotion": "joy",
-          "intensity": 0.44
+          "emotion": "anger",
+          "intensity": 0.18
         },
         "words": {
           "min": 2,
@@ -1731,31 +1724,26 @@
         },
         "humour": null,
         "claim": {
-          "about": "strong",
+          "about": "weak",
           "honest": false
         },
         "facts": {
           "street": "preflop",
           "board": [],
-          "potBb": 3,
+          "potBb": 4.5,
           "stacksBb": {
-            "her": 145,
-            "player": 99
+            "her": 117,
+            "player": 117.5
           },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player calls 10",
-            "Mallorca raises to 40"
-          ],
+          "actions": ["player posts 10", "Mallorca posts 20", "player raises to 70"],
           "card": null,
           "result": null,
           "shown": null
         },
         "heard": null,
         "session": {
-          "hands": 13,
-          "netBb": 41,
+          "hands": 11,
+          "netBb": 12,
           "playerBluffsShown": 1,
           "playerAllIns": 0,
           "signals": {
@@ -1793,7 +1781,7 @@
             }
           ]
         },
-        "handNumber": 14,
+        "handNumber": 12,
         "street": "preflop",
         "actionStreet": "preflop",
         "endsHand": false
@@ -1801,7 +1789,7 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -1851,19 +1839,14 @@
         "act": "enjoy",
         "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "joy",
-          "intensity": 0.68
+          "emotion": "relief",
+          "intensity": 0.21
         },
         "words": {
           "min": 2,
-          "max": 4
+          "max": 8
         },
-        "humour": {
-          "style": "aggressive",
-          "target": "play",
-          "intensity": "soft",
-          "softened": true
-        },
+        "humour": null,
         "claim": null,
         "facts": {
           "street": "complete",
@@ -2003,7 +1986,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.61
+          "intensity": 0.55
         },
         "words": {
           "min": 2,
@@ -2130,156 +2113,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "complain",
-        "occasion": "you lost a 18 bb pot",
-        "voice": {
-          "emotion": "distress",
-          "intensity": 0.56
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "complete",
-          "board": ["Jd", "6s", "7c", "5h", "Jc"],
-          "potBb": 18,
-          "stacksBb": {
-            "her": 147,
-            "player": 109
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop Jd 6s 7c",
-            "player raises to 80",
-            "Mallorca raises to 160",
-            "player calls 80",
-            "turn 5h",
-            "player checks",
-            "Mallorca checks",
-            "river Jc",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows Td Ah",
-            "player shows 5s 8c",
-            "player wins 360"
-          ],
-          "card": null,
-          "result": {
-            "won": false,
-            "potBb": 18
-          },
-          "shown": {
-            "her": ["Td", "Ah"],
-            "player": ["5s", "8c"]
-          }
-        },
-        "heard": null,
-        "session": {
-          "hands": 15,
-          "netBb": 41,
-          "playerBluffsShown": 1,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 2,
-            "mockBluff": 1
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 10,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 15,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
         "act": "react",
         "occasion": "the player raised before the flop",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.54
+          "emotion": "joy",
+          "intensity": 0.45
         },
         "words": {
           "min": 1,
@@ -2348,6 +2186,151 @@
       },
       "recent": [
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Bluffing?"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
+        "act": "concede",
+        "occasion": "you lost a 16 bb pot",
+        "voice": {
+          "emotion": "distress",
+          "intensity": 0.42
+        },
+        "words": {
+          "min": 2,
+          "max": 4
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "complete",
+          "board": ["Td", "Qh", "Kc", "4d", "Jd"],
+          "potBb": 16,
+          "stacksBb": {
+            "her": 160,
+            "player": 108
+          },
+          "actions": [
+            "Mallorca posts 10",
+            "player posts 20",
+            "Mallorca calls 10",
+            "player checks",
+            "flop Td Qh Kc",
+            "player checks",
+            "Mallorca raises to 20",
+            "player calls 20",
+            "turn 4d",
+            "player raises to 120",
+            "Mallorca calls 120",
+            "river Jd",
+            "player checks",
+            "Mallorca checks",
+            "Mallorca shows 7c 2s",
+            "player shows 6s 8d",
+            "player wins 320"
+          ],
+          "card": null,
+          "result": {
+            "won": false,
+            "potBb": 16
+          },
+          "shown": {
+            "her": ["7c", "2s"],
+            "player": ["6s", "8d"]
+          }
+        },
+        "heard": null,
+        "session": {
+          "hands": 17,
+          "netBb": 54,
+          "playerBluffsShown": 2,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 2,
+            "mockBluff": 1
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 10,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 17,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
+      },
+      "recent": [
+        {
           "speaker": "player",
           "text": "Bluffing?"
         },
@@ -2396,143 +2379,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
-        "occasion": "the player raised on the turn",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.64
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "turn",
-          "board": ["Td", "Qh", "Kc", "4d"],
-          "potBb": 10,
-          "stacksBb": {
-            "her": 166,
-            "player": 92
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop Td Qh Kc",
-            "player checks",
-            "Mallorca raises to 20",
-            "player calls 20",
-            "turn 4d",
-            "player raises to 120"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 16,
-          "netBb": 62,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 2,
-            "mockBluff": 1
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 10,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 17,
-        "street": "turn",
-        "actionStreet": "turn",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
         "act": "claim",
-        "occasion": "the player raised on the flop",
+        "occasion": "you stayed in on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.56
+          "intensity": 0.38
         },
         "words": {
           "min": 2,
@@ -2551,9 +2402,9 @@
         "facts": {
           "street": "flop",
           "board": ["2h", "3s", "Tc"],
-          "potBb": 10,
+          "potBb": 16,
           "stacksBb": {
-            "her": 158,
+            "her": 152,
             "player": 100
           },
           "actions": [
@@ -2564,7 +2415,8 @@
             "player calls 20",
             "flop 2h 3s Tc",
             "Mallorca checks",
-            "player raises to 120"
+            "player raises to 120",
+            "Mallorca calls 120"
           ],
           "card": null,
           "result": null,
@@ -2612,11 +2464,15 @@
           ]
         },
         "handNumber": 18,
-        "street": "flop",
+        "street": "turn",
         "actionStreet": "flop",
         "endsHand": false
       },
       "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
         {
           "speaker": "mallorca",
           "text": "Here we go"
@@ -2632,10 +2488,6 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2670,7 +2522,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.58
+          "intensity": 0.47
         },
         "words": {
           "min": 1,
@@ -2746,6 +2598,10 @@
       },
       "recent": [
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Nice hand"
         },
@@ -2756,10 +2612,6 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2794,11 +2646,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "complain",
+        "act": "concede",
         "occasion": "you lost a 18 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.58
+          "intensity": 0.43
         },
         "words": {
           "min": 2,
@@ -2891,16 +2743,16 @@
       },
       "recent": [
         {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
           "speaker": "mallorca",
           "text": "Here we go"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -2940,144 +2792,10 @@
       "plan": {
         "version": 2,
         "act": "react",
-        "occasion": "the river came Ad",
-        "voice": {
-          "emotion": "distress",
-          "intensity": 0.43
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "river",
-          "board": ["5s", "Td", "Tc", "9h", "Ad"],
-          "potBb": 12,
-          "stacksBb": {
-            "her": 154,
-            "player": 103
-          },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player raises to 70",
-            "Mallorca raises to 120",
-            "player calls 50",
-            "flop 5s Td Tc",
-            "Mallorca checks",
-            "player checks",
-            "turn 9h",
-            "Mallorca checks",
-            "player checks",
-            "river Ad"
-          ],
-          "card": "Ad",
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 19,
-          "netBb": 54,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 2,
-            "mockBluff": 1
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 10,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 20,
-        "street": "river",
-        "actionStreet": "river",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
-        "occasion": "you won a 16 bb pot",
+        "occasion": "you stayed in on the turn",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.69
+          "intensity": 0.51
         },
         "words": {
           "min": 1,
@@ -3086,11 +2804,11 @@
         "humour": null,
         "claim": null,
         "facts": {
-          "street": "complete",
-          "board": ["2d", "8c", "4c", "4s", "2s"],
+          "street": "turn",
+          "board": ["2d", "8c", "4c", "4s"],
           "potBb": 16,
           "stacksBb": {
-            "her": 189,
+            "her": 173,
             "player": 92
           },
           "actions": [
@@ -3104,28 +2822,16 @@
             "player calls 20",
             "turn 4s",
             "player raises to 120",
-            "Mallorca calls 120",
-            "river 2s",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows Jc 6d",
-            "player shows 6h 7d",
-            "Mallorca wins 320"
+            "Mallorca calls 120"
           ],
           "card": null,
-          "result": {
-            "won": true,
-            "potBb": 16
-          },
-          "shown": {
-            "her": ["Jc", "6d"],
-            "player": ["6h", "7d"]
-          }
+          "result": null,
+          "shown": null
         },
         "heard": null,
         "session": {
-          "hands": 21,
-          "netBb": 83,
+          "hands": 20,
+          "netBb": 75,
           "playerBluffsShown": 2,
           "playerAllIns": 0,
           "signals": {
@@ -3164,9 +2870,9 @@
           ]
         },
         "handNumber": 21,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
+        "street": "river",
+        "actionStreet": "turn",
+        "endsHand": false
       },
       "recent": [
         {
@@ -3175,7 +2881,7 @@
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -3222,13 +2928,18 @@
         "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.47
+          "intensity": 0.35
         },
         "words": {
           "min": 2,
           "max": 4
         },
-        "humour": null,
+        "humour": {
+          "style": "affiliative",
+          "target": "situation",
+          "intensity": "clear",
+          "softened": false
+        },
         "claim": {
           "about": "weak",
           "honest": true
@@ -3347,25 +3058,25 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
-        "occasion": "you stayed in on the river",
+        "act": "concede",
+        "occasion": "the player called your bet and you lost a 18 bb pot",
         "voice": {
-          "emotion": "joy",
-          "intensity": 0.61
+          "emotion": "distress",
+          "intensity": 0.46
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
         "humour": null,
         "claim": null,
         "facts": {
-          "street": "river",
+          "street": "complete",
           "board": ["5c", "9h", "4s", "Jd", "5d"],
           "potBb": 18,
           "stacksBb": {
             "her": 180,
-            "player": 91
+            "player": 109
           },
           "actions": [
             "player posts 10",
@@ -3381,16 +3092,26 @@
             "Mallorca raises to 20",
             "player calls 20",
             "river 5d",
-            "Mallorca checks"
+            "Mallorca checks",
+            "player checks",
+            "Mallorca shows 7d 8h",
+            "player shows Kd Ac",
+            "player wins 360"
           ],
           "card": null,
-          "result": null,
-          "shown": null
+          "result": {
+            "won": false,
+            "potBb": 18
+          },
+          "shown": {
+            "her": ["7d", "8h"],
+            "player": ["Kd", "Ac"]
+          }
         },
         "heard": null,
         "session": {
-          "hands": 21,
-          "netBb": 83,
+          "hands": 22,
+          "netBb": 74,
           "playerBluffsShown": 2,
           "playerAllIns": 0,
           "signals": {
@@ -3414,7 +3135,7 @@
             },
             {
               "kind": "bluffCaught",
-              "handNumber": 10,
+              "handNumber": 22,
               "potBb": 18,
               "won": false,
               "bets": 3
@@ -3429,9 +3150,9 @@
           ]
         },
         "handNumber": 22,
-        "street": "river",
-        "actionStreet": "river",
-        "endsHand": false
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
       },
       "recent": [
         {
@@ -3483,24 +3204,27 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
-        "occasion": "the player raised on the flop",
+        "act": "claim",
+        "occasion": "you bet on the flop",
         "voice": {
-          "emotion": "anger",
-          "intensity": 0.25
+          "emotion": "joy",
+          "intensity": 0.5
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
         "humour": null,
-        "claim": null,
+        "claim": {
+          "about": "strong",
+          "honest": true
+        },
         "facts": {
           "street": "flop",
           "board": ["4s", "6c", "3h"],
-          "potBb": 6,
+          "potBb": 14,
           "stacksBb": {
-            "her": 179,
+            "her": 171,
             "player": 104
           },
           "actions": [
@@ -3509,7 +3233,8 @@
             "Mallorca calls 10",
             "player checks",
             "flop 4s 6c 3h",
-            "player raises to 80"
+            "player raises to 80",
+            "Mallorca raises to 160"
           ],
           "card": null,
           "result": null,
@@ -3583,285 +3308,16 @@
           "text": "Here we go"
         },
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
           "speaker": "player",
           "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
-          "text": "Sure"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
-        "occasion": "you won a 18 bb pot",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.72
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "complete",
-          "board": ["4s", "6c", "3h", "Js", "7d"],
-          "potBb": 18,
-          "stacksBb": {
-            "her": 189,
-            "player": 100
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop 4s 6c 3h",
-            "player raises to 80",
-            "Mallorca raises to 160",
-            "player calls 80",
-            "turn Js",
-            "player checks",
-            "Mallorca checks",
-            "river 7d",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows Kc Kd",
-            "player shows Th As",
-            "Mallorca wins 360"
-          ],
-          "card": null,
-          "result": {
-            "won": true,
-            "potBb": 18
-          },
-          "shown": {
-            "her": ["Kc", "Kd"],
-            "player": ["Th", "As"]
-          }
-        },
-        "heard": null,
-        "session": {
-          "hands": 23,
-          "netBb": 83,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 3,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 22,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 23,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
           "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "claim",
-        "occasion": "the player raised before the flop",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.52
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": {
-          "about": "weak",
-          "honest": false
-        },
-        "facts": {
-          "street": "preflop",
-          "board": [],
-          "potBb": 4.5,
-          "stacksBb": {
-            "her": 188,
-            "player": 96.5
-          },
-          "actions": ["player posts 10", "Mallorca posts 20", "player raises to 70"],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 23,
-          "netBb": 83,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 3,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 22,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 24,
-        "street": "preflop",
-        "actionStreet": "preflop",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         }
       ],
       "debug": false
@@ -3884,7 +3340,7 @@
         "occasion": "you bet on the river",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.48
+          "intensity": 0.39
         },
         "words": {
           "min": 2,
@@ -3971,11 +3427,15 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Sure"
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -3987,139 +3447,11 @@
         },
         {
           "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
           "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "claim",
-        "occasion": "you stayed in before the flop",
-        "voice": {
-          "emotion": "distress",
-          "intensity": 0.63
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": {
-          "about": "medium",
-          "honest": true
-        },
-        "facts": {
-          "street": "preflop",
-          "board": [],
-          "potBb": 2,
-          "stacksBb": {
-            "her": 167,
-            "player": 120
-          },
-          "actions": ["Mallorca posts 10", "player posts 20", "Mallorca calls 10"],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 24,
-          "netBb": 62,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 3,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 24,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 25,
-        "street": "preflop",
-        "actionStreet": "preflop",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -4143,23 +3475,28 @@
       "plan": {
         "version": 2,
         "act": "react",
-        "occasion": "the river came 5s",
+        "occasion": "the player raised on the turn",
         "voice": {
-          "emotion": "surprise",
-          "intensity": 0.2
+          "emotion": "distress",
+          "intensity": 0.51
         },
         "words": {
           "min": 1,
           "max": 3
         },
-        "humour": null,
+        "humour": {
+          "style": "affiliative",
+          "target": "play",
+          "intensity": "soft",
+          "softened": false
+        },
         "claim": null,
         "facts": {
-          "street": "river",
-          "board": ["5d", "2s", "6s", "4s", "5s"],
-          "potBb": 16,
+          "street": "turn",
+          "board": ["5d", "2s", "6s", "4s"],
+          "potBb": 10,
           "stacksBb": {
-            "her": 160,
+            "her": 166,
             "player": 113
           },
           "actions": [
@@ -4172,11 +3509,9 @@
             "Mallorca raises to 20",
             "player calls 20",
             "turn 4s",
-            "player raises to 120",
-            "Mallorca calls 120",
-            "river 5s"
+            "player raises to 120"
           ],
-          "card": "5s",
+          "card": null,
           "result": null,
           "shown": null
         },
@@ -4222,18 +3557,14 @@
           ]
         },
         "handNumber": 25,
-        "street": "river",
-        "actionStreet": "river",
+        "street": "turn",
+        "actionStreet": "turn",
         "endsHand": false
       },
       "recent": [
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
           "speaker": "player",
-          "text": "Bluffing?"
+          "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
@@ -4244,12 +3575,16 @@
           "text": "Here we go"
         },
         {
+          "speaker": "player",
+          "text": "Bluffing?"
+        },
+        {
           "speaker": "mallorca",
           "text": "Here we go"
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -4276,34 +3611,35 @@
       },
       "plan": {
         "version": 2,
-        "act": "claim",
-        "occasion": "you bet before the flop",
+        "act": "react",
+        "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "distress",
           "intensity": 0.49
         },
         "words": {
-          "min": 2,
-          "max": 4
+          "min": 1,
+          "max": 3
         },
         "humour": null,
-        "claim": {
-          "about": "strong",
-          "honest": false
-        },
+        "claim": null,
         "facts": {
-          "street": "preflop",
-          "board": [],
-          "potBb": 3,
+          "street": "flop",
+          "board": ["Td", "2d", "5c"],
+          "potBb": 10,
           "stacksBb": {
             "her": 158,
-            "player": 128
+            "player": 121
           },
           "actions": [
             "player posts 10",
             "Mallorca posts 20",
             "player calls 10",
-            "Mallorca raises to 40"
+            "Mallorca raises to 40",
+            "player calls 20",
+            "flop Td 2d 5c",
+            "Mallorca checks",
+            "player raises to 120"
           ],
           "card": null,
           "result": null,
@@ -4351,15 +3687,11 @@
           ]
         },
         "handNumber": 26,
-        "street": "preflop",
-        "actionStreet": "preflop",
+        "street": "flop",
+        "actionStreet": "flop",
         "endsHand": false
       },
       "recent": [
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
         {
           "speaker": "mallorca",
           "text": "Sure"
@@ -4369,12 +3701,16 @@
           "text": "Here we go"
         },
         {
+          "speaker": "player",
+          "text": "Bluffing?"
+        },
+        {
           "speaker": "mallorca",
           "text": "Here we go"
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -4406,10 +3742,10 @@
       "plan": {
         "version": 2,
         "act": "react",
-        "occasion": "you stayed in on the river",
+        "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.61
+          "emotion": "relief",
+          "intensity": 0.3
         },
         "words": {
           "min": 1,
@@ -4418,150 +3754,11 @@
         "humour": null,
         "claim": null,
         "facts": {
-          "street": "river",
-          "board": ["Td", "2d", "5c", "Ts", "3h"],
+          "street": "complete",
+          "board": ["7h", "3c", "4s", "8h", "As"],
           "potBb": 18,
           "stacksBb": {
-            "her": 151,
-            "player": 120
-          },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player calls 10",
-            "Mallorca raises to 40",
-            "player calls 20",
-            "flop Td 2d 5c",
-            "Mallorca checks",
-            "player raises to 120",
-            "Mallorca calls 120",
-            "turn Ts",
-            "Mallorca raises to 20",
-            "player calls 20",
-            "river 3h",
-            "Mallorca checks"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 25,
-          "netBb": 54,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 3,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 24,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 26,
-        "street": "river",
-        "actionStreet": "river",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "claim",
-        "occasion": "you stayed in on the turn",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.51
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": {
-          "about": "weak",
-          "honest": false
-        },
-        "facts": {
-          "street": "turn",
-          "board": ["7h", "3c", "4s", "8h"],
-          "potBb": 18,
-          "stacksBb": {
-            "her": 160,
+            "her": 178,
             "player": 111
           },
           "actions": [
@@ -4575,147 +3772,23 @@
             "player calls 80",
             "turn 8h",
             "player checks",
-            "Mallorca checks"
+            "Mallorca checks",
+            "river As",
+            "player checks",
+            "Mallorca checks",
+            "Mallorca shows Kc Ah",
+            "player shows Jh 7c",
+            "Mallorca wins 360"
           ],
           "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 26,
-          "netBb": 63,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 3,
-            "mockBluff": 2
+          "result": {
+            "won": true,
+            "potBb": 18
           },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 24,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 27,
-        "street": "river",
-        "actionStreet": "turn",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
-        "occasion": "the player raised on the river",
-        "voice": {
-          "emotion": "anger",
-          "intensity": 0.29
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "river",
-          "board": ["Ad", "Jc", "7h", "Js", "5s"],
-          "potBb": 28,
-          "stacksBb": {
-            "her": 171,
-            "player": 90
-          },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player raises to 70",
-            "Mallorca raises to 120",
-            "player calls 50",
-            "flop Ad Jc 7h",
-            "Mallorca checks",
-            "player checks",
-            "turn Js",
-            "Mallorca checks",
-            "player checks",
-            "river 5s",
-            "Mallorca raises to 20",
-            "player raises to 300"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
+          "shown": {
+            "her": ["Kc", "Ah"],
+            "player": ["Jh", "7c"]
+          }
         },
         "heard": null,
         "session": {
@@ -4758,10 +3831,10 @@
             }
           ]
         },
-        "handNumber": 28,
-        "street": "river",
-        "actionStreet": "river",
-        "endsHand": false
+        "handNumber": 27,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
       },
       "recent": [
         {
@@ -4769,8 +3842,8 @@
           "text": "Here we go"
         },
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
+          "speaker": "player",
+          "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
@@ -4778,7 +3851,7 @@
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -4814,7 +3887,7 @@
       "plan": {
         "version": 2,
         "act": "claim",
-        "occasion": "you bet on the flop",
+        "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
           "intensity": 0.53
@@ -4825,283 +3898,9 @@
         },
         "humour": null,
         "claim": {
-          "about": "strong",
+          "about": "medium",
           "honest": true
         },
-        "facts": {
-          "street": "flop",
-          "board": ["3d", "5s", "Ts"],
-          "potBb": 3,
-          "stacksBb": {
-            "her": 197,
-            "player": 99
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop 3d 5s Ts",
-            "player checks",
-            "Mallorca raises to 20"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 28,
-          "netBb": 93,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 4,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 24,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 29,
-        "street": "flop",
-        "actionStreet": "flop",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "enjoy",
-        "occasion": "you won a 16 bb pot",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.69
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "complete",
-          "board": ["3d", "5s", "Ts", "Kd", "4c"],
-          "potBb": 16,
-          "stacksBb": {
-            "her": 207,
-            "player": 92
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop 3d 5s Ts",
-            "player checks",
-            "Mallorca raises to 20",
-            "player calls 20",
-            "turn Kd",
-            "player raises to 120",
-            "Mallorca calls 120",
-            "river 4c",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows 3h Td",
-            "player shows Ks Qc",
-            "Mallorca wins 320"
-          ],
-          "card": null,
-          "result": {
-            "won": true,
-            "potBb": 16
-          },
-          "shown": {
-            "her": ["3h", "Td"],
-            "player": ["Ks", "Qc"]
-          }
-        },
-        "heard": null,
-        "session": {
-          "hands": 29,
-          "netBb": 101,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 4,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 24,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 29,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "press",
-        "occasion": "you bet before the flop",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.62
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": null,
         "facts": {
           "street": "preflop",
           "board": [],
@@ -5169,6 +3968,14 @@
       "recent": [
         {
           "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
           "text": "Here we go"
         },
         {
@@ -5190,14 +3997,6 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         }
       ],
       "debug": false
@@ -5216,25 +4015,28 @@
       },
       "plan": {
         "version": 2,
-        "act": "deflect",
-        "occasion": "the player called your bet and you lost a 18 bb pot",
+        "act": "claim",
+        "occasion": "you stayed in on the river",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.55
+          "emotion": "joy",
+          "intensity": 0.52
         },
         "words": {
-          "min": 1,
+          "min": 2,
           "max": 4
         },
         "humour": null,
-        "claim": null,
+        "claim": {
+          "about": "weak",
+          "honest": true
+        },
         "facts": {
-          "street": "complete",
+          "street": "river",
           "board": ["9c", "9s", "6c", "Kc", "Qd"],
           "potBb": 18,
           "stacksBb": {
             "her": 198,
-            "player": 109
+            "player": 91
           },
           "actions": [
             "player posts 10",
@@ -5250,26 +4052,16 @@
             "Mallorca raises to 20",
             "player calls 20",
             "river Qd",
-            "Mallorca checks",
-            "player checks",
-            "Mallorca shows 5d Ah",
-            "player shows Kd 3d",
-            "player wins 360"
+            "Mallorca checks"
           ],
           "card": null,
-          "result": {
-            "won": false,
-            "potBb": 18
-          },
-          "shown": {
-            "her": ["5d", "Ah"],
-            "player": ["Kd", "3d"]
-          }
+          "result": null,
+          "shown": null
         },
         "heard": null,
         "session": {
-          "hands": 30,
-          "netBb": 92,
+          "hands": 29,
+          "netBb": 101,
           "playerBluffsShown": 2,
           "playerAllIns": 0,
           "signals": {
@@ -5293,10 +4085,10 @@
             },
             {
               "kind": "bluffCaught",
-              "handNumber": 30,
-              "potBb": 18,
+              "handNumber": 24,
+              "potBb": 42,
               "won": false,
-              "bets": 3
+              "bets": 4
             },
             {
               "kind": "fought",
@@ -5308,11 +4100,19 @@
           ]
         },
         "handNumber": 30,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
+        "street": "river",
+        "actionStreet": "river",
+        "endsHand": false
       },
       "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
         {
           "speaker": "mallorca",
           "text": "Here we go"
@@ -5336,14 +4136,6 @@
         {
           "speaker": "mallorca",
           "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         }
       ],
       "debug": false
@@ -5362,18 +4154,21 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
+        "act": "claim",
         "occasion": "the player raised on the flop",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.53
+          "emotion": "joy",
+          "intensity": 0.45
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
         "humour": null,
-        "claim": null,
+        "claim": {
+          "about": "weak",
+          "honest": true
+        },
         "facts": {
           "street": "flop",
           "board": ["Ac", "6c", "Ah"],
@@ -5450,20 +4245,20 @@
           "text": "Here we go"
         },
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -5494,7 +4289,7 @@
         "occasion": "you lost a 18 bb pot",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.62
+          "intensity": 0.48
         },
         "words": {
           "min": 2,
@@ -5591,20 +4386,20 @@
           "text": "Here we go"
         },
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -5635,25 +4430,25 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
-        "occasion": "you stayed in on the flop",
+        "act": "tease",
+        "occasion": "the player bet the river and showed a bluff; you won a 42 bb pot",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.47
+          "emotion": "joy",
+          "intensity": 0.56
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 3,
+          "max": 4
         },
         "humour": null,
         "claim": null,
         "facts": {
-          "street": "flop",
-          "board": ["5h", "Js", "6c"],
-          "potBb": 12,
+          "street": "complete",
+          "board": ["5h", "Js", "6c", "Th", "4c"],
+          "potBb": 42,
           "stacksBb": {
-            "her": 183,
-            "player": 112
+            "her": 210,
+            "player": 97
           },
           "actions": [
             "player posts 10",
@@ -5662,17 +4457,34 @@
             "Mallorca raises to 120",
             "player calls 50",
             "flop 5h Js 6c",
-            "Mallorca checks"
+            "Mallorca checks",
+            "player checks",
+            "turn Th",
+            "Mallorca checks",
+            "player checks",
+            "river 4c",
+            "Mallorca raises to 20",
+            "player raises to 300",
+            "Mallorca calls 280",
+            "Mallorca shows 9d Jc",
+            "player shows Ac 9c",
+            "Mallorca wins 840"
           ],
           "card": null,
-          "result": null,
-          "shown": null
+          "result": {
+            "won": true,
+            "potBb": 42
+          },
+          "shown": {
+            "her": ["9d", "Jc"],
+            "player": ["Ac", "9c"]
+          }
         },
         "heard": null,
         "session": {
-          "hands": 31,
-          "netBb": 83,
-          "playerBluffsShown": 2,
+          "hands": 32,
+          "netBb": 104,
+          "playerBluffsShown": 3,
           "playerAllIns": 0,
           "signals": {
             "tease": 4,
@@ -5710,11 +4522,19 @@
           ]
         },
         "handNumber": 32,
-        "street": "flop",
-        "actionStreet": "flop",
-        "endsHand": false
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
       },
       "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
         {
           "speaker": "player",
           "text": "Nice hand"
@@ -5722,14 +4542,6 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -5765,10 +4577,10 @@
       "plan": {
         "version": 2,
         "act": "claim",
-        "occasion": "the player raised on the river",
+        "occasion": "you bet on the flop",
         "voice": {
-          "emotion": "anger",
-          "intensity": 0.28
+          "emotion": "joy",
+          "intensity": 0.42
         },
         "words": {
           "min": 2,
@@ -5776,151 +4588,15 @@
         },
         "humour": null,
         "claim": {
-          "about": "strong",
-          "honest": true
+          "about": "weak",
+          "honest": false
         },
-        "facts": {
-          "street": "river",
-          "board": ["5h", "Js", "6c", "Th", "4c"],
-          "potBb": 28,
-          "stacksBb": {
-            "her": 182,
-            "player": 97
-          },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player raises to 70",
-            "Mallorca raises to 120",
-            "player calls 50",
-            "flop 5h Js 6c",
-            "Mallorca checks",
-            "player checks",
-            "turn Th",
-            "Mallorca checks",
-            "player checks",
-            "river 4c",
-            "Mallorca raises to 20",
-            "player raises to 300"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 31,
-          "netBb": 83,
-          "playerBluffsShown": 2,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 4,
-            "mockBluff": 2
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 30,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 32,
-        "street": "river",
-        "actionStreet": "river",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
-        "occasion": "the flop came 5c 9c 9s",
-        "voice": {
-          "emotion": "surprise",
-          "intensity": 0.19
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
         "facts": {
           "street": "flop",
           "board": ["5c", "9c", "9s"],
-          "potBb": 2,
+          "potBb": 3,
           "stacksBb": {
-            "her": 209,
+            "her": 208,
             "player": 99
           },
           "actions": [
@@ -5928,7 +4604,9 @@
             "player posts 20",
             "Mallorca calls 10",
             "player checks",
-            "flop 5c 9c 9s"
+            "flop 5c 9c 9s",
+            "player checks",
+            "Mallorca raises to 20"
           ],
           "card": null,
           "result": null,
@@ -5986,8 +4664,153 @@
           "text": "Here we go"
         },
         {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
           "speaker": "mallorca",
           "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
+        "act": "enjoy",
+        "occasion": "you won a 16 bb pot",
+        "voice": {
+          "emotion": "joy",
+          "intensity": 0.57
+        },
+        "words": {
+          "min": 2,
+          "max": 4
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "complete",
+          "board": ["5c", "9c", "9s", "8c", "Kh"],
+          "potBb": 16,
+          "stacksBb": {
+            "her": 218,
+            "player": 92
+          },
+          "actions": [
+            "Mallorca posts 10",
+            "player posts 20",
+            "Mallorca calls 10",
+            "player checks",
+            "flop 5c 9c 9s",
+            "player checks",
+            "Mallorca raises to 20",
+            "player calls 20",
+            "turn 8c",
+            "player raises to 120",
+            "Mallorca calls 120",
+            "river Kh",
+            "player checks",
+            "Mallorca checks",
+            "Mallorca shows 9d Jc",
+            "player shows Js 3h",
+            "Mallorca wins 320"
+          ],
+          "card": null,
+          "result": {
+            "won": true,
+            "potBb": 16
+          },
+          "shown": {
+            "her": ["9d", "Jc"],
+            "player": ["Js", "3h"]
+          }
+        },
+        "heard": null,
+        "session": {
+          "hands": 33,
+          "netBb": 112,
+          "playerBluffsShown": 3,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 4,
+            "mockBluff": 2
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 30,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 33,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
+      },
+      "recent": [
+        {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -6030,34 +4853,31 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
-        "occasion": "you stayed in on the flop",
+        "act": "press",
+        "occasion": "you bet before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.61
+          "intensity": 0.41
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
         "humour": null,
         "claim": null,
         "facts": {
-          "street": "flop",
-          "board": ["5d", "Qd", "6h"],
-          "potBb": 4,
+          "street": "preflop",
+          "board": [],
+          "potBb": 3,
           "stacksBb": {
             "her": 216,
-            "player": 98
+            "player": 99
           },
           "actions": [
             "player posts 10",
             "Mallorca posts 20",
             "player calls 10",
-            "Mallorca raises to 40",
-            "player calls 20",
-            "flop 5d Qd 6h",
-            "Mallorca checks"
+            "Mallorca raises to 40"
           ],
           "card": null,
           "result": null,
@@ -6105,8 +4925,8 @@
           ]
         },
         "handNumber": 34,
-        "street": "flop",
-        "actionStreet": "flop",
+        "street": "preflop",
+        "actionStreet": "preflop",
         "endsHand": false
       },
       "recent": [
@@ -6159,17 +4979,22 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
+        "act": "enjoy",
         "occasion": "you won a 18 bb pot",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.7
+          "intensity": 0.58
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
-        "humour": null,
+        "humour": {
+          "style": "aggressive",
+          "target": "play",
+          "intensity": "clear",
+          "softened": true
+        },
         "claim": null,
         "facts": {
           "street": "complete",
@@ -6306,138 +5131,10 @@
       "plan": {
         "version": 2,
         "act": "react",
-        "occasion": "the player raised on the flop",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.63
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "flop",
-          "board": ["Qh", "Tc", "Kc"],
-          "potBb": 6,
-          "stacksBb": {
-            "her": 226,
-            "player": 95
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop Qh Tc Kc",
-            "player raises to 80"
-          ],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 34,
-          "netBb": 121,
-          "playerBluffsShown": 3,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 4,
-            "mockBluff": 3
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 30,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 35,
-        "street": "flop",
-        "actionStreet": "flop",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Bluffing?"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
         "occasion": "you won a 18 bb pot",
         "voice": {
-          "emotion": "joy",
-          "intensity": 0.7
+          "emotion": "relief",
+          "intensity": 0.25
         },
         "words": {
           "min": 1,
@@ -6542,16 +5239,16 @@
           "text": "Here we go"
         },
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -6579,10 +5276,10 @@
       "plan": {
         "version": 2,
         "act": "claim",
-        "occasion": "you bet before the flop",
+        "occasion": "the player raised before the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.49
+          "intensity": 0.52
         },
         "words": {
           "min": 2,
@@ -6590,23 +5287,18 @@
         },
         "humour": null,
         "claim": {
-          "about": "strong",
-          "honest": false
+          "about": "medium",
+          "honest": true
         },
         "facts": {
           "street": "preflop",
           "board": [],
-          "potBb": 9.5,
+          "potBb": 4.5,
           "stacksBb": {
-            "her": 230,
+            "her": 235,
             "player": 96.5
           },
-          "actions": [
-            "player posts 10",
-            "Mallorca posts 20",
-            "player raises to 70",
-            "Mallorca raises to 120"
-          ],
+          "actions": ["player posts 10", "Mallorca posts 20", "player raises to 70"],
           "card": null,
           "result": null,
           "shown": null
@@ -6659,16 +5351,16 @@
       },
       "recent": [
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -6707,18 +5399,21 @@
       },
       "plan": {
         "version": 2,
-        "act": "react",
+        "act": "claim",
         "occasion": "the player raised on the river",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.39
+          "intensity": 0.38
         },
         "words": {
-          "min": 1,
-          "max": 3
+          "min": 2,
+          "max": 4
         },
         "humour": null,
-        "claim": null,
+        "claim": {
+          "about": "medium",
+          "honest": true
+        },
         "facts": {
           "street": "river",
           "board": ["Kd", "Qc", "5d", "2s", "5s"],
@@ -6795,12 +5490,12 @@
       },
       "recent": [
         {
-          "speaker": "mallorca",
-          "text": "Sure"
+          "speaker": "player",
+          "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -6821,127 +5516,6 @@
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
-        "act": "react",
-        "occasion": "you stayed in before the flop",
-        "voice": {
-          "emotion": "joy",
-          "intensity": 0.67
-        },
-        "words": {
-          "min": 1,
-          "max": 3
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "preflop",
-          "board": [],
-          "potBb": 2,
-          "stacksBb": {
-            "her": 256,
-            "player": 99
-          },
-          "actions": ["Mallorca posts 10", "player posts 20", "Mallorca calls 10"],
-          "card": null,
-          "result": null,
-          "shown": null
-        },
-        "heard": null,
-        "session": {
-          "hands": 36,
-          "netBb": 151,
-          "playerBluffsShown": 4,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 5,
-            "mockBluff": 3
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 30,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 37,
-        "street": "preflop",
-        "actionStreet": "preflop",
-        "endsHand": false
-      },
-      "recent": [
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -6965,10 +5539,10 @@
       "plan": {
         "version": 2,
         "act": "claim",
-        "occasion": "you stayed in on the turn",
+        "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.63
+          "intensity": 0.4
         },
         "words": {
           "min": 2,
@@ -6976,16 +5550,16 @@
         },
         "humour": null,
         "claim": {
-          "about": "weak",
-          "honest": true
+          "about": "strong",
+          "honest": false
         },
         "facts": {
-          "street": "turn",
-          "board": ["7d", "8h", "Qh", "4h"],
-          "potBb": 16,
+          "street": "flop",
+          "board": ["7d", "8h", "Qh"],
+          "potBb": 3,
           "stacksBb": {
-            "her": 249,
-            "player": 92
+            "her": 255,
+            "player": 99
           },
           "actions": [
             "Mallorca posts 10",
@@ -6994,11 +5568,7 @@
             "player checks",
             "flop 7d 8h Qh",
             "player checks",
-            "Mallorca raises to 20",
-            "player calls 20",
-            "turn 4h",
-            "player raises to 120",
-            "Mallorca calls 120"
+            "Mallorca raises to 20"
           ],
           "card": null,
           "result": null,
@@ -7046,9 +5616,154 @@
           ]
         },
         "handNumber": 37,
-        "street": "river",
-        "actionStreet": "turn",
+        "street": "flop",
+        "actionStreet": "flop",
         "endsHand": false
+      },
+      "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
+        "act": "concede",
+        "occasion": "you lost a 16 bb pot",
+        "voice": {
+          "emotion": "distress",
+          "intensity": 0.4
+        },
+        "words": {
+          "min": 2,
+          "max": 4
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "complete",
+          "board": ["7d", "8h", "Qh", "4h", "3c"],
+          "potBb": 16,
+          "stacksBb": {
+            "her": 249,
+            "player": 108
+          },
+          "actions": [
+            "Mallorca posts 10",
+            "player posts 20",
+            "Mallorca calls 10",
+            "player checks",
+            "flop 7d 8h Qh",
+            "player checks",
+            "Mallorca raises to 20",
+            "player calls 20",
+            "turn 4h",
+            "player raises to 120",
+            "Mallorca calls 120",
+            "river 3c",
+            "player checks",
+            "Mallorca checks",
+            "Mallorca shows 2c Th",
+            "player shows 9h 4c",
+            "player wins 320"
+          ],
+          "card": null,
+          "result": {
+            "won": false,
+            "potBb": 16
+          },
+          "shown": {
+            "her": ["2c", "Th"],
+            "player": ["9h", "4c"]
+          }
+        },
+        "heard": null,
+        "session": {
+          "hands": 37,
+          "netBb": 143,
+          "playerBluffsShown": 4,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 5,
+            "mockBluff": 3
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 30,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 37,
+        "street": "complete",
+        "actionStreet": "showdown",
+        "endsHand": true
       },
       "recent": [
         {
@@ -7104,7 +5819,7 @@
         "occasion": "the player raised on the flop",
         "voice": {
           "emotion": "anger",
-          "intensity": 0.24
+          "intensity": 0.21
         },
         "words": {
           "min": 2,
@@ -7237,13 +5952,18 @@
         "occasion": "you bet on the flop",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.44
+          "intensity": 0.36
         },
         "words": {
           "min": 2,
           "max": 4
         },
-        "humour": null,
+        "humour": {
+          "style": "aggressive",
+          "target": "play",
+          "intensity": "soft",
+          "softened": true
+        },
         "claim": {
           "about": "strong",
           "honest": false
@@ -7365,156 +6085,11 @@
       },
       "plan": {
         "version": 2,
-        "act": "complain",
-        "occasion": "you lost a 18 bb pot",
-        "voice": {
-          "emotion": "distress",
-          "intensity": 0.54
-        },
-        "words": {
-          "min": 2,
-          "max": 4
-        },
-        "humour": null,
-        "claim": null,
-        "facts": {
-          "street": "complete",
-          "board": ["3d", "Ks", "3c", "7h", "Js"],
-          "potBb": 18,
-          "stacksBb": {
-            "her": 249,
-            "player": 109
-          },
-          "actions": [
-            "Mallorca posts 10",
-            "player posts 20",
-            "Mallorca calls 10",
-            "player checks",
-            "flop 3d Ks 3c",
-            "player raises to 80",
-            "Mallorca raises to 160",
-            "player calls 80",
-            "turn 7h",
-            "player checks",
-            "Mallorca checks",
-            "river Js",
-            "player checks",
-            "Mallorca checks",
-            "Mallorca shows Th 5s",
-            "player shows 7d Kc",
-            "player wins 360"
-          ],
-          "card": null,
-          "result": {
-            "won": false,
-            "potBb": 18
-          },
-          "shown": {
-            "her": ["Th", "5s"],
-            "player": ["7d", "Kc"]
-          }
-        },
-        "heard": null,
-        "session": {
-          "hands": 39,
-          "netBb": 143,
-          "playerBluffsShown": 4,
-          "playerAllIns": 0,
-          "signals": {
-            "tease": 5,
-            "mockBluff": 3
-          },
-          "notable": [
-            {
-              "kind": "bigWin",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            },
-            {
-              "kind": "bigLoss",
-              "handNumber": 8,
-              "potBb": 42,
-              "won": false,
-              "bets": 4
-            },
-            {
-              "kind": "bluffCaught",
-              "handNumber": 30,
-              "potBb": 18,
-              "won": false,
-              "bets": 3
-            },
-            {
-              "kind": "fought",
-              "handNumber": 4,
-              "potBb": 42,
-              "won": true,
-              "bets": 4
-            }
-          ]
-        },
-        "handNumber": 39,
-        "street": "complete",
-        "actionStreet": "showdown",
-        "endsHand": true
-      },
-      "recent": [
-        {
-          "speaker": "player",
-          "text": "Nice hand"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
-        }
-      ],
-      "debug": false
-    },
-    {
-      "kind": "line",
-      "version": 2,
-      "sessionId": "seed-11",
-      "locale": "en",
-      "personality": {
-        "openness": 0.4,
-        "conscientiousness": 0.2,
-        "extraversion": 0.4,
-        "agreeableness": 0.5,
-        "neuroticism": 0.1
-      },
-      "plan": {
-        "version": 2,
         "act": "claim",
-        "occasion": "the player raised before the flop",
+        "occasion": "you bet before the flop",
         "voice": {
-          "emotion": "distress",
-          "intensity": 0.42
+          "emotion": "joy",
+          "intensity": 0.34
         },
         "words": {
           "min": 2,
@@ -7528,12 +6103,17 @@
         "facts": {
           "street": "preflop",
           "board": [],
-          "potBb": 4.5,
+          "potBb": 9.5,
           "stacksBb": {
-            "her": 248,
+            "her": 243,
             "player": 105.5
           },
-          "actions": ["player posts 10", "Mallorca posts 20", "player raises to 70"],
+          "actions": [
+            "player posts 10",
+            "Mallorca posts 20",
+            "player raises to 70",
+            "Mallorca raises to 120"
+          ],
           "card": null,
           "result": null,
           "shown": null
@@ -7586,8 +6166,264 @@
       },
       "recent": [
         {
+          "speaker": "player",
+          "text": "Nice hand"
+        },
+        {
           "speaker": "mallorca",
           "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
+        "act": "press",
+        "occasion": "you bet on the river",
+        "voice": {
+          "emotion": "distress",
+          "intensity": 0.31
+        },
+        "words": {
+          "min": 2,
+          "max": 4
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "river",
+          "board": ["Ts", "8h", "7d", "8c", "Kh"],
+          "potBb": 13,
+          "stacksBb": {
+            "her": 242,
+            "player": 103
+          },
+          "actions": [
+            "player posts 10",
+            "Mallorca posts 20",
+            "player raises to 70",
+            "Mallorca raises to 120",
+            "player calls 50",
+            "flop Ts 8h 7d",
+            "Mallorca checks",
+            "player checks",
+            "turn 8c",
+            "Mallorca checks",
+            "player checks",
+            "river Kh",
+            "Mallorca raises to 20"
+          ],
+          "card": null,
+          "result": null,
+          "shown": null
+        },
+        "heard": null,
+        "session": {
+          "hands": 39,
+          "netBb": 143,
+          "playerBluffsShown": 4,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 5,
+            "mockBluff": 3
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 30,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 40,
+        "street": "river",
+        "actionStreet": "river",
+        "endsHand": false
+      },
+      "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Sure"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        }
+      ],
+      "debug": false
+    },
+    {
+      "kind": "line",
+      "version": 2,
+      "sessionId": "seed-11",
+      "locale": "en",
+      "personality": {
+        "openness": 0.4,
+        "conscientiousness": 0.2,
+        "extraversion": 0.4,
+        "agreeableness": 0.5,
+        "neuroticism": 0.1
+      },
+      "plan": {
+        "version": 2,
+        "act": "react",
+        "occasion": "you stayed in before the flop",
+        "voice": {
+          "emotion": "joy",
+          "intensity": 0.48
+        },
+        "words": {
+          "min": 1,
+          "max": 3
+        },
+        "humour": null,
+        "claim": null,
+        "facts": {
+          "street": "preflop",
+          "board": [],
+          "potBb": 2,
+          "stacksBb": {
+            "her": 269,
+            "player": 99
+          },
+          "actions": ["Mallorca posts 10", "player posts 20", "Mallorca calls 10"],
+          "card": null,
+          "result": null,
+          "shown": null
+        },
+        "heard": null,
+        "session": {
+          "hands": 40,
+          "netBb": 164,
+          "playerBluffsShown": 5,
+          "playerAllIns": 0,
+          "signals": {
+            "tease": 5,
+            "mockBluff": 3
+          },
+          "notable": [
+            {
+              "kind": "bigWin",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            },
+            {
+              "kind": "bigLoss",
+              "handNumber": 8,
+              "potBb": 42,
+              "won": false,
+              "bets": 4
+            },
+            {
+              "kind": "bluffCaught",
+              "handNumber": 30,
+              "potBb": 18,
+              "won": false,
+              "bets": 3
+            },
+            {
+              "kind": "fought",
+              "handNumber": 4,
+              "potBb": 42,
+              "won": true,
+              "bets": 4
+            }
+          ]
+        },
+        "handNumber": 41,
+        "street": "preflop",
+        "actionStreet": "preflop",
+        "endsHand": false
+      },
+      "recent": [
+        {
+          "speaker": "mallorca",
+          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -7640,11 +6476,11 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.57
+          "intensity": 0.43
         },
         "words": {
           "min": 3,
-          "max": 4
+          "max": 13
         },
         "humour": null,
         "claim": null,
@@ -7774,7 +6610,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.59
+          "intensity": 0.47
         },
         "words": {
           "min": 3,
@@ -7864,16 +6700,16 @@
       },
       "recent": [
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -7918,11 +6754,11 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.68
+          "intensity": 0.58
         },
         "words": {
           "min": 3,
-          "max": 4
+          "max": 13
         },
         "humour": null,
         "claim": null,
@@ -8063,7 +6899,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.69
+          "intensity": 0.56
         },
         "words": {
           "min": 3,
@@ -8154,7 +6990,7 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -8207,7 +7043,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "distress",
-          "intensity": 0.62
+          "intensity": 0.51
         },
         "words": {
           "min": 3,
@@ -8314,16 +7150,16 @@
           "text": "Here we go"
         },
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Nice hand"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -8352,7 +7188,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.72
+          "intensity": 0.61
         },
         "words": {
           "min": 3,
@@ -8443,8 +7279,8 @@
       },
       "recent": [
         {
-          "speaker": "mallorca",
-          "text": "Here we go"
+          "speaker": "player",
+          "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
@@ -8452,7 +7288,7 @@
         },
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -8497,7 +7333,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.67
+          "intensity": 0.57
         },
         "words": {
           "min": 3,
@@ -8588,7 +7424,7 @@
       "recent": [
         {
           "speaker": "mallorca",
-          "text": "Here we go"
+          "text": "Sure"
         },
         {
           "speaker": "mallorca",
@@ -8641,7 +7477,7 @@
         "occasion": "the player said something",
         "voice": {
           "emotion": "joy",
-          "intensity": 0.7
+          "intensity": 0.58
         },
         "words": {
           "min": 3,
@@ -8739,16 +7575,16 @@
           "text": "Here we go"
         },
         {
+          "speaker": "mallorca",
+          "text": "Here we go"
+        },
+        {
           "speaker": "player",
           "text": "Bluffing?"
         },
         {
           "speaker": "mallorca",
           "text": "Sure"
-        },
-        {
-          "speaker": "mallorca",
-          "text": "Here we go"
         },
         {
           "speaker": "mallorca",
@@ -8808,1257 +7644,1257 @@
       "stickiness": 0.881601379
     },
     {
-      "aggression": 1.239725707,
-      "bluff": 0.699823272,
-      "tightness": 0.74752031,
-      "sizing": 0.842900039,
-      "stickiness": 0.865586732
+      "aggression": 1.238499559,
+      "bluff": 0.699248418,
+      "tightness": 0.748026185,
+      "sizing": 0.841793817,
+      "stickiness": 0.865284051
     },
     {
-      "aggression": 1.238933251,
-      "bluff": 0.704842581,
-      "tightness": 0.738488317,
-      "sizing": 0.846325385,
-      "stickiness": 0.86609636
+      "aggression": 1.238458778,
+      "bluff": 0.704633077,
+      "tightness": 0.738944828,
+      "sizing": 0.84550294,
+      "stickiness": 0.866578896
     },
     {
-      "aggression": 1.161033882,
-      "bluff": 0.683908864,
-      "tightness": 0.728759821,
-      "sizing": 0.81928456,
-      "stickiness": 0.811093217
+      "aggression": 1.210532981,
+      "bluff": 0.697749096,
+      "tightness": 0.734516409,
+      "sizing": 0.836127442,
+      "stickiness": 0.846763702
     },
     {
-      "aggression": 1.175422671,
-      "bluff": 0.683238758,
-      "tightness": 0.747773543,
-      "sizing": 0.825547986,
-      "stickiness": 0.821159322
+      "aggression": 1.217623397,
+      "bluff": 0.701740466,
+      "tightness": 0.736131557,
+      "sizing": 0.842470385,
+      "stickiness": 0.852668036
     },
     {
-      "aggression": 1.170783457,
-      "bluff": 0.678022082,
-      "tightness": 0.754224539,
-      "sizing": 0.829089173,
-      "stickiness": 0.809209613
+      "aggression": 1.208292691,
+      "bluff": 0.695191792,
+      "tightness": 0.741068547,
+      "sizing": 0.843027736,
+      "stickiness": 0.838291742
     },
     {
-      "aggression": 1.152448709,
-      "bluff": 0.6688348,
-      "tightness": 0.75969355,
-      "sizing": 0.821191507,
-      "stickiness": 0.79352861
+      "aggression": 1.188723144,
+      "bluff": 0.684437007,
+      "tightness": 0.747099138,
+      "sizing": 0.833896609,
+      "stickiness": 0.820873258
     },
     {
-      "aggression": 1.142659734,
-      "bluff": 0.666360055,
-      "tightness": 0.757105446,
-      "sizing": 0.820856451,
-      "stickiness": 0.783744442
+      "aggression": 1.175200634,
+      "bluff": 0.67783931,
+      "tightness": 0.749834858,
+      "sizing": 0.829652755,
+      "stickiness": 0.807645934
     },
     {
-      "aggression": 1.335662661,
-      "bluff": 0.829972502,
-      "tightness": 0.691415287,
-      "sizing": 1.004456902,
-      "stickiness": 0.947628125
+      "aggression": 1.311154431,
+      "bluff": 0.774165382,
+      "tightness": 0.711400474,
+      "sizing": 0.931767736,
+      "stickiness": 0.927231711
     },
     {
-      "aggression": 1.357272511,
-      "bluff": 0.842368871,
-      "tightness": 0.700787961,
-      "sizing": 1.035443858,
-      "stickiness": 0.959120401
+      "aggression": 1.321807688,
+      "bluff": 0.782982005,
+      "tightness": 0.713228873,
+      "sizing": 0.949277481,
+      "stickiness": 0.932905686
     },
     {
-      "aggression": 1.338821411,
-      "bluff": 0.820948197,
-      "tightness": 0.716099542,
-      "sizing": 1.025041586,
-      "stickiness": 0.938282102
+      "aggression": 1.313661419,
+      "bluff": 0.770430723,
+      "tightness": 0.730905894,
+      "sizing": 0.948369776,
+      "stickiness": 0.921726048
     },
     {
-      "aggression": 1.336652394,
-      "bluff": 0.822937423,
-      "tightness": 0.709683312,
-      "sizing": 1.023313369,
-      "stickiness": 0.936513475
+      "aggression": 1.31223341,
+      "bluff": 0.771034944,
+      "tightness": 0.727308378,
+      "sizing": 0.947124151,
+      "stickiness": 0.92050406
     },
     {
-      "aggression": 1.459826015,
-      "bluff": 0.99275566,
-      "tightness": 0.663926025,
-      "sizing": 1.188869072,
-      "stickiness": 1.059751922
+      "aggression": 1.425470678,
+      "bluff": 0.902283539,
+      "tightness": 0.685710802,
+      "sizing": 1.085382199,
+      "stickiness": 1.028612865
     },
     {
-      "aggression": 1.417293685,
-      "bluff": 0.923699277,
-      "tightness": 0.689363732,
-      "sizing": 1.146665142,
-      "stickiness": 1.00386982
+      "aggression": 1.374513297,
+      "bluff": 0.842046257,
+      "tightness": 0.706515304,
+      "sizing": 1.03879799,
+      "stickiness": 0.969963802
     },
     {
-      "aggression": 1.405405882,
-      "bluff": 0.923945528,
-      "tightness": 0.678987856,
-      "sizing": 1.141435894,
-      "stickiness": 0.991584195
+      "aggression": 1.358727395,
+      "bluff": 0.836870089,
+      "tightness": 0.698113222,
+      "sizing": 1.027947865,
+      "stickiness": 0.955643039
     },
     {
-      "aggression": 1.466835586,
-      "bluff": 0.923039208,
-      "tightness": 0.735376542,
-      "sizing": 1.171781191,
-      "stickiness": 1.052375834
+      "aggression": 1.416126497,
+      "bluff": 0.907536147,
+      "tightness": 0.684746444,
+      "sizing": 1.09985174,
+      "stickiness": 1.016753232
     },
     {
-      "aggression": 1.512061478,
-      "bluff": 0.970272044,
-      "tightness": 0.713658156,
-      "sizing": 1.233182601,
-      "stickiness": 1.07440523
+      "aggression": 1.485021256,
+      "bluff": 0.974941918,
+      "tightness": 0.671813491,
+      "sizing": 1.188668292,
+      "stickiness": 1.060634518
     },
     {
-      "aggression": 1.496083694,
-      "bluff": 1.076551031,
-      "tightness": 0.644685606,
-      "sizing": 1.268846344,
-      "stickiness": 1.096770475
+      "aggression": 1.498518614,
+      "bluff": 1.016687185,
+      "tightness": 0.667358549,
+      "sizing": 1.197383761,
+      "stickiness": 1.113444404
     },
     {
-      "aggression": 1.475627969,
-      "bluff": 1.035915578,
-      "tightness": 0.65563768,
-      "sizing": 1.241639908,
-      "stickiness": 1.06959858
+      "aggression": 1.475163696,
+      "bluff": 0.988044949,
+      "tightness": 0.670544819,
+      "sizing": 1.17319413,
+      "stickiness": 1.084914694
     },
     {
-      "aggression": 1.468215468,
-      "bluff": 1.012044045,
-      "tightness": 0.663549368,
-      "sizing": 1.23484372,
-      "stickiness": 1.049227791
+      "aggression": 1.465707531,
+      "bluff": 0.958457125,
+      "tightness": 0.683413295,
+      "sizing": 1.160278386,
+      "stickiness": 1.063689034
     },
     {
-      "aggression": 1.470102922,
-      "bluff": 1.002946399,
-      "tightness": 0.6709764,
-      "sizing": 1.238074219,
-      "stickiness": 1.044011188
+      "aggression": 1.431969083,
+      "bluff": 0.950930923,
+      "tightness": 0.662955539,
+      "sizing": 1.14253522,
+      "stickiness": 1.026000693
     },
     {
-      "aggression": 1.34786511,
-      "bluff": 0.923717088,
-      "tightness": 0.649799661,
-      "sizing": 1.127364202,
-      "stickiness": 0.940772606
+      "aggression": 1.377867846,
+      "bluff": 0.884217536,
+      "tightness": 0.676349718,
+      "sizing": 1.069193968,
+      "stickiness": 0.979886084
     },
     {
-      "aggression": 1.341116808,
-      "bluff": 0.919914848,
-      "tightness": 0.651010546,
-      "sizing": 1.131480671,
-      "stickiness": 0.930414258
+      "aggression": 1.36221216,
+      "bluff": 0.866472678,
+      "tightness": 0.680967025,
+      "sizing": 1.05471972,
+      "stickiness": 0.962709127
     },
     {
-      "aggression": 1.342649459,
-      "bluff": 0.921027331,
-      "tightness": 0.652105224,
-      "sizing": 1.150031872,
-      "stickiness": 0.919158713
+      "aggression": 1.365202268,
+      "bluff": 0.866230955,
+      "tightness": 0.684393861,
+      "sizing": 1.069380726,
+      "stickiness": 0.954615465
     },
     {
-      "aggression": 1.335912334,
-      "bluff": 0.911365529,
-      "tightness": 0.656795861,
-      "sizing": 1.14571756,
-      "stickiness": 0.911828009
+      "aggression": 1.361918782,
+      "bluff": 0.862162087,
+      "tightness": 0.688877353,
+      "sizing": 1.069505786,
+      "stickiness": 0.951033249
     },
     {
-      "aggression": 1.328199191,
-      "bluff": 0.905092661,
-      "tightness": 0.656426209,
-      "sizing": 1.143338063,
-      "stickiness": 0.901547308
+      "aggression": 1.353725416,
+      "bluff": 0.857256543,
+      "tightness": 0.688550669,
+      "sizing": 1.068878121,
+      "stickiness": 0.939831245
     },
     {
-      "aggression": 1.175523097,
-      "bluff": 0.842277285,
-      "tightness": 0.639595162,
-      "sizing": 1.052261727,
-      "stickiness": 0.806195423
+      "aggression": 1.280214252,
+      "bluff": 0.804861,
+      "tightness": 0.683217085,
+      "sizing": 0.98002692,
+      "stickiness": 0.895272082
     },
     {
-      "aggression": 1.182095347,
-      "bluff": 0.832662123,
-      "tightness": 0.650588503,
-      "sizing": 1.055681258,
-      "stickiness": 0.805088556
+      "aggression": 1.286625592,
+      "bluff": 0.82210574,
+      "tightness": 0.681476053,
+      "sizing": 1.012402542,
+      "stickiness": 0.895621067
     },
     {
-      "aggression": 1.20053015,
-      "bluff": 0.846364629,
-      "tightness": 0.651632553,
-      "sizing": 1.071522511,
-      "stickiness": 0.819262212
+      "aggression": 1.294687482,
+      "bluff": 0.828467458,
+      "tightness": 0.684701635,
+      "sizing": 1.019800937,
+      "stickiness": 0.905580732
     },
     {
-      "aggression": 1.205301181,
-      "bluff": 0.854260786,
-      "tightness": 0.646005898,
-      "sizing": 1.075604909,
-      "stickiness": 0.822756246
+      "aggression": 1.29637507,
+      "bluff": 0.827382357,
+      "tightness": 0.683233093,
+      "sizing": 1.01491371,
+      "stickiness": 0.907556262
     },
     {
-      "aggression": 1.279366972,
-      "bluff": 0.938563855,
-      "tightness": 0.629048041,
-      "sizing": 1.177019347,
-      "stickiness": 0.864572037
+      "aggression": 1.320498163,
+      "bluff": 0.863431197,
+      "tightness": 0.665595304,
+      "sizing": 1.068164077,
+      "stickiness": 0.910695193
     },
     {
-      "aggression": 1.243842303,
-      "bluff": 0.874625887,
-      "tightness": 0.650712212,
-      "sizing": 1.128363829,
-      "stickiness": 0.831579737
+      "aggression": 1.286683165,
+      "bluff": 0.837203907,
+      "tightness": 0.673558289,
+      "sizing": 1.058242984,
+      "stickiness": 0.873847041
     },
     {
-      "aggression": 1.249253924,
-      "bluff": 0.888745846,
-      "tightness": 0.643194901,
-      "sizing": 1.138991628,
-      "stickiness": 0.835914789
+      "aggression": 1.290371477,
+      "bluff": 0.84399063,
+      "tightness": 0.667912936,
+      "sizing": 1.059873143,
+      "stickiness": 0.87845181
     },
     {
-      "aggression": 1.260129031,
-      "bluff": 0.915397228,
-      "tightness": 0.630884705,
-      "sizing": 1.158053443,
-      "stickiness": 0.845237268
+      "aggression": 1.297247724,
+      "bluff": 0.853979703,
+      "tightness": 0.659739936,
+      "sizing": 1.059850791,
+      "stickiness": 0.887466004
     },
     {
-      "aggression": 1.254340198,
-      "bluff": 0.899020332,
-      "tightness": 0.635093924,
-      "sizing": 1.147265118,
-      "stickiness": 0.83607965
+      "aggression": 1.293910822,
+      "bluff": 0.850484418,
+      "tightness": 0.660856086,
+      "sizing": 1.066539551,
+      "stickiness": 0.877147761
     },
     {
-      "aggression": 1.202342207,
-      "bluff": 0.900130182,
-      "tightness": 0.615664869,
-      "sizing": 1.132531055,
-      "stickiness": 0.804885516
+      "aggression": 1.242885526,
+      "bluff": 0.847420174,
+      "tightness": 0.64133635,
+      "sizing": 1.050625896,
+      "stickiness": 0.843148545
     },
     {
-      "aggression": 1.210314664,
-      "bluff": 0.887588067,
-      "tightness": 0.626992781,
-      "sizing": 1.126453352,
-      "stickiness": 0.810602553
+      "aggression": 1.250111214,
+      "bluff": 0.851348445,
+      "tightness": 0.64421845,
+      "sizing": 1.056579923,
+      "stickiness": 0.84981355
     },
     {
-      "aggression": 1.20895132,
-      "bluff": 0.867680622,
-      "tightness": 0.633675547,
-      "sizing": 1.114008558,
-      "stickiness": 0.80282907
+      "aggression": 1.245226649,
+      "bluff": 0.840766979,
+      "tightness": 0.648819621,
+      "sizing": 1.062590576,
+      "stickiness": 0.834547688
     },
     {
-      "aggression": 1.244668292,
-      "bluff": 0.894117722,
-      "tightness": 0.635664164,
-      "sizing": 1.145978413,
-      "stickiness": 0.827946044
+      "aggression": 1.263320646,
+      "bluff": 0.862337305,
+      "tightness": 0.645266284,
+      "sizing": 1.074516466,
+      "stickiness": 0.857488523
     },
     {
-      "aggression": 1.255537983,
-      "bluff": 0.941511596,
-      "tightness": 0.617760051,
-      "sizing": 1.177406164,
-      "stickiness": 0.843944994
+      "aggression": 1.282886764,
+      "bluff": 0.862881109,
+      "tightness": 0.648434375,
+      "sizing": 1.06537659,
+      "stickiness": 0.877050525
     },
     {
-      "aggression": 1.248654774,
-      "bluff": 0.926992999,
-      "tightness": 0.622225893,
-      "sizing": 1.165672492,
-      "stickiness": 0.838376794
+      "aggression": 1.276915603,
+      "bluff": 0.855622483,
+      "tightness": 0.651848957,
+      "sizing": 1.061877743,
+      "stickiness": 0.870927491
     },
     {
-      "aggression": 1.249205352,
-      "bluff": 0.908394615,
-      "tightness": 0.629191574,
-      "sizing": 1.157299538,
-      "stickiness": 0.831492856
+      "aggression": 1.276935216,
+      "bluff": 0.851868989,
+      "tightness": 0.654698056,
+      "sizing": 1.071749487,
+      "stickiness": 0.861475839
     },
     {
-      "aggression": 1.236153908,
-      "bluff": 0.886706501,
-      "tightness": 0.635488581,
-      "sizing": 1.138977586,
-      "stickiness": 0.8205826
+      "aggression": 1.262519598,
+      "bluff": 0.835841619,
+      "tightness": 0.660692198,
+      "sizing": 1.061250024,
+      "stickiness": 0.847533735
     },
     {
-      "aggression": 1.234211007,
-      "bluff": 0.866638426,
-      "tightness": 0.644615272,
-      "sizing": 1.123656051,
-      "stickiness": 0.8158719
+      "aggression": 1.253024637,
+      "bluff": 0.831953185,
+      "tightness": 0.65700067,
+      "sizing": 1.060307075,
+      "stickiness": 0.83579189
     },
     {
-      "aggression": 1.128513103,
-      "bluff": 0.846365529,
-      "tightness": 0.621053806,
-      "sizing": 1.075186994,
-      "stickiness": 0.761382275
+      "aggression": 1.259499054,
+      "bluff": 0.863331193,
+      "tightness": 0.63218961,
+      "sizing": 1.078053037,
+      "stickiness": 0.841012253
     },
     {
-      "aggression": 1.168352355,
-      "bluff": 0.817009227,
-      "tightness": 0.663429105,
-      "sizing": 1.06574271,
-      "stickiness": 0.785297686
+      "aggression": 1.277847255,
+      "bluff": 0.879057183,
+      "tightness": 0.637261637,
+      "sizing": 1.098900897,
+      "stickiness": 0.858743254
     },
     {
-      "aggression": 1.156704642,
-      "bluff": 0.822741314,
-      "tightness": 0.65245474,
-      "sizing": 1.067166682,
-      "stickiness": 0.778079504
+      "aggression": 1.27307857,
+      "bluff": 0.864975701,
+      "tightness": 0.645818796,
+      "sizing": 1.089306473,
+      "stickiness": 0.854958021
     },
     {
-      "aggression": 1.160125179,
-      "bluff": 0.844524814,
-      "tightness": 0.637618705,
-      "sizing": 1.085132718,
-      "stickiness": 0.780210289
+      "aggression": 1.281643065,
+      "bluff": 0.876239237,
+      "tightness": 0.640535386,
+      "sizing": 1.096020213,
+      "stickiness": 0.86250687
     },
     {
-      "aggression": 1.257800821,
-      "bluff": 0.974493684,
-      "tightness": 0.611884813,
-      "sizing": 1.232506436,
-      "stickiness": 0.835506353
+      "aggression": 1.371687819,
+      "bluff": 0.989583536,
+      "tightness": 0.621765656,
+      "sizing": 1.231017794,
+      "stickiness": 0.918340325
     },
     {
-      "aggression": 1.245749745,
-      "bluff": 0.94001099,
-      "tightness": 0.623673475,
-      "sizing": 1.20440888,
-      "stickiness": 0.827022465
+      "aggression": 1.354284325,
+      "bluff": 0.954377625,
+      "tightness": 0.633773238,
+      "sizing": 1.207002917,
+      "stickiness": 0.901600447
     },
     {
-      "aggression": 1.248184992,
-      "bluff": 0.943833885,
-      "tightness": 0.622147626,
-      "sizing": 1.207302832,
-      "stickiness": 0.828448545
+      "aggression": 1.358925783,
+      "bluff": 0.96052312,
+      "tightness": 0.632177095,
+      "sizing": 1.211083472,
+      "stickiness": 0.906169382
     },
     {
-      "aggression": 1.254495413,
-      "bluff": 0.957529126,
-      "tightness": 0.617387952,
-      "sizing": 1.217904089,
-      "stickiness": 0.832925453
+      "aggression": 1.366455385,
+      "bluff": 0.972704494,
+      "tightness": 0.627978861,
+      "sizing": 1.218918934,
+      "stickiness": 0.913186309
     },
     {
-      "aggression": 1.289993808,
-      "bluff": 0.955799533,
-      "tightness": 0.621438956,
-      "sizing": 1.228107125,
-      "stickiness": 0.844174228
+      "aggression": 1.400513128,
+      "bluff": 0.981985585,
+      "tightness": 0.629025873,
+      "sizing": 1.244512575,
+      "stickiness": 0.923139744
     },
     {
-      "aggression": 1.335664865,
-      "bluff": 1.065671876,
-      "tightness": 0.599830812,
-      "sizing": 1.309268382,
-      "stickiness": 0.894291498
+      "aggression": 1.405505104,
+      "bluff": 1.011811141,
+      "tightness": 0.616697211,
+      "sizing": 1.234700982,
+      "stickiness": 0.952340336
     },
     {
-      "aggression": 1.331751749,
-      "bluff": 1.054715875,
-      "tightness": 0.601218828,
-      "sizing": 1.29845996,
-      "stickiness": 0.891043537
+      "aggression": 1.401476149,
+      "bluff": 1.000364343,
+      "tightness": 0.619558795,
+      "sizing": 1.224534212,
+      "stickiness": 0.948697139
     },
     {
-      "aggression": 1.317507566,
-      "bluff": 1.005807613,
-      "tightness": 0.612318341,
-      "sizing": 1.265198176,
-      "stickiness": 0.87249209
+      "aggression": 1.389677873,
+      "bluff": 0.969904091,
+      "tightness": 0.628008206,
+      "sizing": 1.211472688,
+      "stickiness": 0.927469969
     },
     {
-      "aggression": 1.311609309,
-      "bluff": 0.984744133,
-      "tightness": 0.61957258,
-      "sizing": 1.249551221,
-      "stickiness": 0.867629499
+      "aggression": 1.382316574,
+      "bluff": 0.951984032,
+      "tightness": 0.636186829,
+      "sizing": 1.199543395,
+      "stickiness": 0.92129513
     },
     {
-      "aggression": 1.378107654,
-      "bluff": 1.082013426,
-      "tightness": 0.601680643,
-      "sizing": 1.317606431,
-      "stickiness": 0.929412646
+      "aggression": 1.44029985,
+      "bluff": 1.025496406,
+      "tightness": 0.620252467,
+      "sizing": 1.244874407,
+      "stickiness": 0.985033929
     },
     {
-      "aggression": 1.374547022,
-      "bluff": 1.072743931,
-      "tightness": 0.603906603,
-      "sizing": 1.310960164,
-      "stickiness": 0.926129032
+      "aggression": 1.43490458,
+      "bluff": 1.014208664,
+      "tightness": 0.623648061,
+      "sizing": 1.237715351,
+      "stickiness": 0.978925285
     },
     {
-      "aggression": 1.366850551,
-      "bluff": 1.040379686,
-      "tightness": 0.611479822,
-      "sizing": 1.293616565,
-      "stickiness": 0.911344447
+      "aggression": 1.426612492,
+      "bluff": 0.989440037,
+      "tightness": 0.631343825,
+      "sizing": 1.229514129,
+      "stickiness": 0.960960726
     },
     {
-      "aggression": 1.411508943,
-      "bluff": 1.010499598,
-      "tightness": 0.650287116,
-      "sizing": 1.286712168,
-      "stickiness": 0.954843609
+      "aggression": 1.4549565,
+      "bluff": 1.044526753,
+      "tightness": 0.623903861,
+      "sizing": 1.269648853,
+      "stickiness": 1.001216987
     },
     {
-      "aggression": 1.423935325,
-      "bluff": 1.042415962,
-      "tightness": 0.638115909,
-      "sizing": 1.31090028,
-      "stickiness": 0.965312191
+      "aggression": 1.463199842,
+      "bluff": 1.060981442,
+      "tightness": 0.619405782,
+      "sizing": 1.27939635,
+      "stickiness": 1.011318884
     },
     {
-      "aggression": 1.449324891,
-      "bluff": 1.170141008,
-      "tightness": 0.593741317,
-      "sizing": 1.397479388,
-      "stickiness": 0.986413474
+      "aggression": 1.468793771,
+      "bluff": 1.069276013,
+      "tightness": 0.612138366,
+      "sizing": 1.286839803,
+      "stickiness": 1.007207281
     },
     {
-      "aggression": 1.440060871,
-      "bluff": 1.142991767,
-      "tightness": 0.597247496,
-      "sizing": 1.381773134,
-      "stickiness": 0.970411876
+      "aggression": 1.460091792,
+      "bluff": 1.050990387,
+      "tightness": 0.615243823,
+      "sizing": 1.280820256,
+      "stickiness": 0.989903518
     },
     {
-      "aggression": 1.385219347,
-      "bluff": 1.031073065,
-      "tightness": 0.618617734,
-      "sizing": 1.300123821,
-      "stickiness": 0.91515448
+      "aggression": 1.406895706,
+      "bluff": 0.96199886,
+      "tightness": 0.635218825,
+      "sizing": 1.218206654,
+      "stickiness": 0.930580784
     },
     {
-      "aggression": 1.397035718,
-      "bluff": 1.052449227,
-      "tightness": 0.614101896,
-      "sizing": 1.316497864,
-      "stickiness": 0.926052234
+      "aggression": 1.418812734,
+      "bluff": 0.979936156,
+      "tightness": 0.631244253,
+      "sizing": 1.231734636,
+      "stickiness": 0.943166921
     },
     {
-      "aggression": 1.26909421,
-      "bluff": 0.987336712,
-      "tightness": 0.601091066,
-      "sizing": 1.240693371,
-      "stickiness": 0.834008788
+      "aggression": 1.378997849,
+      "bluff": 0.969943136,
+      "tightness": 0.616137759,
+      "sizing": 1.199448046,
+      "stickiness": 0.915703605
     },
     {
-      "aggression": 1.232980556,
-      "bluff": 0.896210041,
-      "tightness": 0.627364441,
-      "sizing": 1.162201272,
-      "stickiness": 0.80664812
+      "aggression": 1.327046812,
+      "bluff": 0.895780491,
+      "tightness": 0.634107311,
+      "sizing": 1.143027863,
+      "stickiness": 0.866131465
     },
     {
-      "aggression": 1.254100548,
-      "bluff": 0.918076511,
-      "tightness": 0.625714758,
-      "sizing": 1.186152749,
-      "stickiness": 0.821430921
+      "aggression": 1.350146575,
+      "bluff": 0.928960424,
+      "tightness": 0.626816241,
+      "sizing": 1.172905447,
+      "stickiness": 0.886563042
     },
     {
-      "aggression": 1.254757196,
-      "bluff": 0.929193598,
-      "tightness": 0.619418546,
-      "sizing": 1.194859942,
-      "stickiness": 0.820936451
+      "aggression": 1.347801062,
+      "bluff": 0.932956609,
+      "tightness": 0.622895877,
+      "sizing": 1.174773224,
+      "stickiness": 0.884034686
     },
     {
-      "aggression": 1.261528645,
-      "bluff": 0.893295248,
-      "tightness": 0.630949387,
-      "sizing": 1.166315569,
-      "stickiness": 0.815985576
+      "aggression": 1.348591397,
+      "bluff": 0.898081052,
+      "tightness": 0.63532842,
+      "sizing": 1.156628676,
+      "stickiness": 0.870408844
     },
     {
-      "aggression": 1.372696799,
-      "bluff": 1.131577601,
-      "tightness": 0.584715011,
-      "sizing": 1.36659492,
-      "stickiness": 0.912227871
+      "aggression": 1.462786389,
+      "bluff": 1.074183632,
+      "tightness": 0.608858748,
+      "sizing": 1.291315805,
+      "stickiness": 1.000449251
     },
     {
-      "aggression": 1.360729125,
-      "bluff": 1.114728895,
-      "tightness": 0.585143871,
-      "sizing": 1.351711675,
-      "stickiness": 0.90114093
+      "aggression": 1.451040423,
+      "bluff": 1.057469931,
+      "tightness": 0.610502988,
+      "sizing": 1.277775575,
+      "stickiness": 0.987630697
     },
     {
-      "aggression": 1.336960639,
-      "bluff": 1.064006769,
-      "tightness": 0.592351087,
-      "sizing": 1.313526214,
-      "stickiness": 0.87840426
+      "aggression": 1.430517123,
+      "bluff": 1.021094611,
+      "tightness": 0.616916036,
+      "sizing": 1.254305396,
+      "stickiness": 0.961587873
     },
     {
-      "aggression": 1.339904752,
-      "bluff": 1.074712758,
-      "tightness": 0.589497152,
-      "sizing": 1.319743141,
-      "stickiness": 0.881540266
+      "aggression": 1.431624766,
+      "bluff": 1.026207305,
+      "tightness": 0.61456591,
+      "sizing": 1.254646812,
+      "stickiness": 0.964592796
     },
     {
-      "aggression": 1.290828781,
-      "bluff": 1.033256427,
-      "tightness": 0.588364429,
-      "sizing": 1.274442328,
-      "stickiness": 0.84786119
+      "aggression": 1.388749934,
+      "bluff": 0.99073996,
+      "tightness": 0.613070071,
+      "sizing": 1.214097203,
+      "stickiness": 0.929634518
     },
     {
-      "aggression": 1.289442922,
-      "bluff": 1.008268198,
-      "tightness": 0.597642384,
-      "sizing": 1.258369115,
-      "stickiness": 0.847152204
+      "aggression": 1.385442102,
+      "bluff": 0.981454971,
+      "tightness": 0.617706195,
+      "sizing": 1.210286502,
+      "stickiness": 0.926404102
     },
     {
-      "aggression": 1.287106896,
-      "bluff": 0.97682754,
-      "tightness": 0.6065622,
-      "sizing": 1.237029477,
-      "stickiness": 0.840682176
+      "aggression": 1.38290551,
+      "bluff": 0.962098459,
+      "tightness": 0.625112578,
+      "sizing": 1.204663986,
+      "stickiness": 0.916214876
     },
     {
-      "aggression": 1.322839691,
-      "bluff": 0.990711446,
-      "tightness": 0.616788022,
-      "sizing": 1.258508753,
-      "stickiness": 0.869366509
+      "aggression": 1.40028629,
+      "bluff": 1.000031865,
+      "tightness": 0.618129876,
+      "sizing": 1.230939471,
+      "stickiness": 0.940577167
     },
     {
-      "aggression": 1.328115827,
-      "bluff": 1.003851056,
-      "tightness": 0.612401877,
-      "sizing": 1.269181932,
-      "stickiness": 0.872581334
+      "aggression": 1.404329579,
+      "bluff": 1.005361109,
+      "tightness": 0.617199707,
+      "sizing": 1.235284576,
+      "stickiness": 0.944296108
     },
     {
-      "aggression": 1.372511506,
-      "bluff": 1.123104311,
-      "tightness": 0.585723826,
-      "sizing": 1.357182111,
-      "stickiness": 0.912495454
+      "aggression": 1.427759453,
+      "bluff": 1.02379843,
+      "tightness": 0.61414194,
+      "sizing": 1.242320794,
+      "stickiness": 0.969001548
     },
     {
-      "aggression": 1.363889505,
-      "bluff": 1.087539451,
-      "tightness": 0.591903539,
-      "sizing": 1.333869663,
-      "stickiness": 0.899762764
+      "aggression": 1.414884679,
+      "bluff": 0.996276139,
+      "tightness": 0.620628273,
+      "sizing": 1.22882393,
+      "stickiness": 0.949071344
     },
     {
-      "aggression": 1.32048374,
-      "bluff": 0.991321296,
-      "tightness": 0.612847171,
-      "sizing": 1.258664634,
-      "stickiness": 0.863819854
+      "aggression": 1.380421552,
+      "bluff": 0.930145748,
+      "tightness": 0.641666012,
+      "sizing": 1.18075016,
+      "stickiness": 0.914323284
     },
     {
-      "aggression": 1.320479376,
-      "bluff": 0.998303303,
-      "tightness": 0.609153227,
-      "sizing": 1.262971833,
-      "stickiness": 0.863336453
+      "aggression": 1.381321494,
+      "bluff": 0.936344523,
+      "tightness": 0.637073594,
+      "sizing": 1.184200872,
+      "stickiness": 0.914499562
     },
     {
-      "aggression": 1.214933339,
-      "bluff": 0.950252823,
-      "tightness": 0.598249718,
-      "sizing": 1.199639337,
-      "stickiness": 0.798023892
+      "aggression": 1.339506455,
+      "bluff": 0.939138841,
+      "tightness": 0.616903568,
+      "sizing": 1.17023671,
+      "stickiness": 0.883121435
     },
     {
-      "aggression": 1.1986491,
-      "bluff": 0.904046513,
-      "tightness": 0.612547764,
-      "sizing": 1.15964944,
-      "stickiness": 0.787441451
+      "aggression": 1.316979674,
+      "bluff": 0.896597404,
+      "tightness": 0.632111295,
+      "sizing": 1.138020591,
+      "stickiness": 0.863910082
     },
     {
-      "aggression": 1.200187382,
-      "bluff": 0.908472789,
-      "tightness": 0.610318186,
-      "sizing": 1.162974804,
-      "stickiness": 0.787998046
+      "aggression": 1.317441876,
+      "bluff": 0.898776525,
+      "tightness": 0.630434082,
+      "sizing": 1.13904427,
+      "stickiness": 0.864122472
     },
     {
-      "aggression": 1.24150548,
-      "bluff": 0.910660559,
-      "tightness": 0.627725479,
-      "sizing": 1.177537894,
-      "stickiness": 0.81606282
+      "aggression": 1.349410529,
+      "bluff": 0.946651195,
+      "tightness": 0.620333521,
+      "sizing": 1.180807936,
+      "stickiness": 0.893243273
     },
     {
-      "aggression": 1.280273573,
-      "bluff": 0.933024736,
-      "tightness": 0.623794035,
-      "sizing": 1.20621647,
-      "stickiness": 0.833064648
+      "aggression": 1.392961851,
+      "bluff": 0.978873145,
+      "tightness": 0.616331932,
+      "sizing": 1.224665687,
+      "stickiness": 0.914271749
     },
     {
-      "aggression": 1.296844564,
-      "bluff": 1.070895543,
-      "tightness": 0.585946597,
-      "sizing": 1.31064603,
-      "stickiness": 0.858636513
+      "aggression": 1.425433652,
+      "bluff": 1.042189023,
+      "tightness": 0.61003214,
+      "sizing": 1.263890315,
+      "stickiness": 0.965699319
     },
     {
-      "aggression": 1.282289901,
-      "bluff": 1.03783469,
-      "tightness": 0.591524815,
-      "sizing": 1.2850073,
-      "stickiness": 0.84633407
+      "aggression": 1.415112151,
+      "bluff": 1.025949369,
+      "tightness": 0.612142245,
+      "sizing": 1.251175553,
+      "stickiness": 0.954391498
     },
     {
-      "aggression": 1.25959873,
-      "bluff": 0.978899516,
-      "tightness": 0.602760887,
-      "sizing": 1.237733902,
-      "stickiness": 0.825772656
+      "aggression": 1.392431414,
+      "bluff": 0.980162385,
+      "tightness": 0.622377142,
+      "sizing": 1.22340803,
+      "stickiness": 0.924580236
     },
     {
-      "aggression": 1.255783234,
-      "bluff": 0.970478744,
-      "tightness": 0.604190028,
-      "sizing": 1.229817609,
-      "stickiness": 0.82278229
+      "aggression": 1.38788407,
+      "bluff": 0.970928653,
+      "tightness": 0.62448868,
+      "sizing": 1.215836223,
+      "stickiness": 0.919889287
     },
     {
-      "aggression": 1.359779147,
-      "bluff": 1.133880612,
-      "tightness": 0.577697888,
-      "sizing": 1.362870934,
-      "stickiness": 0.897845999
+      "aggression": 1.474071004,
+      "bluff": 1.094283732,
+      "tightness": 0.60147509,
+      "sizing": 1.312217148,
+      "stickiness": 1.000943406
     },
     {
-      "aggression": 1.343742337,
-      "bluff": 1.102639472,
-      "tightness": 0.581891978,
-      "sizing": 1.340144592,
-      "stickiness": 0.883496717
+      "aggression": 1.460136594,
+      "bluff": 1.069410212,
+      "tightness": 0.605829966,
+      "sizing": 1.295743369,
+      "stickiness": 0.984565111
     },
     {
-      "aggression": 1.326384275,
-      "bluff": 1.048436769,
-      "tightness": 0.59177281,
-      "sizing": 1.302165758,
-      "stickiness": 0.864961927
+      "aggression": 1.445313542,
+      "bluff": 1.030276044,
+      "tightness": 0.614917316,
+      "sizing": 1.273949112,
+      "stickiness": 0.961884017
     },
     {
-      "aggression": 1.313729898,
-      "bluff": 1.021564496,
-      "tightness": 0.596760488,
-      "sizing": 1.280733272,
-      "stickiness": 0.854679844
+      "aggression": 1.428772309,
+      "bluff": 1.004125311,
+      "tightness": 0.619915087,
+      "sizing": 1.25476137,
+      "stickiness": 0.944304952
     },
     {
-      "aggression": 1.323916182,
-      "bluff": 1.033427716,
-      "tightness": 0.59508767,
-      "sizing": 1.291091164,
-      "stickiness": 0.861561787
+      "aggression": 1.433216183,
+      "bluff": 1.033673461,
+      "tightness": 0.60723464,
+      "sizing": 1.273701009,
+      "stickiness": 0.947801491
     },
     {
-      "aggression": 1.266763233,
-      "bluff": 1.068200509,
-      "tightness": 0.575722082,
-      "sizing": 1.309721408,
-      "stickiness": 0.826468461
+      "aggression": 1.431453784,
+      "bluff": 1.104113161,
+      "tightness": 0.590106723,
+      "sizing": 1.332394208,
+      "stickiness": 0.950700359
     },
     {
-      "aggression": 1.265614908,
-      "bluff": 1.041650251,
-      "tightness": 0.582486692,
-      "sizing": 1.292579436,
-      "stickiness": 0.823875171
+      "aggression": 1.427809864,
+      "bluff": 1.083153584,
+      "tightness": 0.596724183,
+      "sizing": 1.323298873,
+      "stickiness": 0.944356173
     },
     {
-      "aggression": 1.253321742,
-      "bluff": 0.999571987,
-      "tightness": 0.593123072,
-      "sizing": 1.259136717,
-      "stickiness": 0.81658531
+      "aggression": 1.413985389,
+      "bluff": 1.042270509,
+      "tightness": 0.608555217,
+      "sizing": 1.294609457,
+      "stickiness": 0.932690398
     },
     {
-      "aggression": 1.251225343,
-      "bluff": 0.995541523,
-      "tightness": 0.59250166,
-      "sizing": 1.254890799,
-      "stickiness": 0.813733099
+      "aggression": 1.410588688,
+      "bluff": 1.037969889,
+      "tightness": 0.607103377,
+      "sizing": 1.290651734,
+      "stickiness": 0.92698574
     },
     {
-      "aggression": 1.336823934,
-      "bluff": 1.113679203,
-      "tightness": 0.577903794,
-      "sizing": 1.357341818,
-      "stickiness": 0.871320544
+      "aggression": 1.44217612,
+      "bluff": 1.068252161,
+      "tightness": 0.597982807,
+      "sizing": 1.299307315,
+      "stickiness": 0.956979667
     },
     {
-      "aggression": 1.312659277,
-      "bluff": 1.054231204,
-      "tightness": 0.588971246,
-      "sizing": 1.312289657,
-      "stickiness": 0.853079536
+      "aggression": 1.420237154,
+      "bluff": 1.01824026,
+      "tightness": 0.610695361,
+      "sizing": 1.26442106,
+      "stickiness": 0.935470082
     },
     {
-      "aggression": 1.309850362,
-      "bluff": 1.053666139,
-      "tightness": 0.587430626,
-      "sizing": 1.310625026,
-      "stickiness": 0.84999586
+      "aggression": 1.417278618,
+      "bluff": 1.019241585,
+      "tightness": 0.607836936,
+      "sizing": 1.264483784,
+      "stickiness": 0.930762548
     },
     {
-      "aggression": 1.305568418,
-      "bluff": 1.048614279,
-      "tightness": 0.587098824,
-      "sizing": 1.305318338,
-      "stickiness": 0.846312126
+      "aggression": 1.412914441,
+      "bluff": 1.01515048,
+      "tightness": 0.606989086,
+      "sizing": 1.26025998,
+      "stickiness": 0.925792927
     },
     {
-      "aggression": 1.31133561,
-      "bluff": 0.98753341,
-      "tightness": 0.602068303,
-      "sizing": 1.260557767,
-      "stickiness": 0.840369668
+      "aggression": 1.411752651,
+      "bluff": 0.967845621,
+      "tightness": 0.620275116,
+      "sizing": 1.233136754,
+      "stickiness": 0.909777681
     },
     {
-      "aggression": 1.253678275,
-      "bluff": 1.027481702,
-      "tightness": 0.576359356,
-      "sizing": 1.275337162,
-      "stickiness": 0.807069695
+      "aggression": 1.416077708,
+      "bluff": 1.054907245,
+      "tightness": 0.58575927,
+      "sizing": 1.286750083,
+      "stickiness": 0.916470023
     },
     {
-      "aggression": 1.249204745,
-      "bluff": 1.00659091,
-      "tightness": 0.580604724,
-      "sizing": 1.257898388,
-      "stickiness": 0.803865431
+      "aggression": 1.410024243,
+      "bluff": 1.041664988,
+      "tightness": 0.587428256,
+      "sizing": 1.275659803,
+      "stickiness": 0.91034418
     },
     {
-      "aggression": 1.232785502,
-      "bluff": 0.950788616,
-      "tightness": 0.592188574,
-      "sizing": 1.209202746,
-      "stickiness": 0.791805268
+      "aggression": 1.381332346,
+      "bluff": 0.976512769,
+      "tightness": 0.601188959,
+      "sizing": 1.225365222,
+      "stickiness": 0.883836373
     },
     {
-      "aggression": 1.262274024,
-      "bluff": 0.939314097,
-      "tightness": 0.610424608,
-      "sizing": 1.211722287,
-      "stickiness": 0.813353212
+      "aggression": 1.406027491,
+      "bluff": 1.014312645,
+      "tightness": 0.599175453,
+      "sizing": 1.261992285,
+      "stickiness": 0.9080028
     },
     {
-      "aggression": 1.228698841,
-      "bluff": 0.971315659,
-      "tightness": 0.581572742,
-      "sizing": 1.223081259,
-      "stickiness": 0.786254061
+      "aggression": 1.374613504,
+      "bluff": 0.989946197,
+      "tightness": 0.592171976,
+      "sizing": 1.225719811,
+      "stickiness": 0.881305948
     },
     {
-      "aggression": 1.229104059,
-      "bluff": 0.970537121,
-      "tightness": 0.582284083,
-      "sizing": 1.22289422,
-      "stickiness": 0.78684792
+      "aggression": 1.372749859,
+      "bluff": 0.985508798,
+      "tightness": 0.594079371,
+      "sizing": 1.222830486,
+      "stickiness": 0.880674032
     },
     {
-      "aggression": 1.229062103,
-      "bluff": 0.944266073,
-      "tightness": 0.589531709,
-      "sizing": 1.20131883,
-      "stickiness": 0.785407004
+      "aggression": 1.364525537,
+      "bluff": 0.956713165,
+      "tightness": 0.601998876,
+      "sizing": 1.202007001,
+      "stickiness": 0.871751165
     },
     {
-      "aggression": 1.221215827,
-      "bluff": 0.922056827,
-      "tightness": 0.596087503,
-      "sizing": 1.181750954,
-      "stickiness": 0.781390507
+      "aggression": 1.350896347,
+      "bluff": 0.931283246,
+      "tightness": 0.610328144,
+      "sizing": 1.181982033,
+      "stickiness": 0.862414131
     },
     {
-      "aggression": 1.222104131,
-      "bluff": 0.918354814,
-      "tightness": 0.597638477,
-      "sizing": 1.17866337,
-      "stickiness": 0.781884673
+      "aggression": 1.350099618,
+      "bluff": 0.925826795,
+      "tightness": 0.612743872,
+      "sizing": 1.177817522,
+      "stickiness": 0.861894626
     },
     {
-      "aggression": 1.349189509,
-      "bluff": 1.144114601,
-      "tightness": 0.56599107,
-      "sizing": 1.382014841,
-      "stickiness": 0.864759516
+      "aggression": 1.484430196,
+      "bluff": 1.135121161,
+      "tightness": 0.581379975,
+      "sizing": 1.354667565,
+      "stickiness": 0.980254068
     },
     {
-      "aggression": 1.341091249,
-      "bluff": 1.107915035,
-      "tightness": 0.571138553,
-      "sizing": 1.354911219,
-      "stickiness": 0.85654524
+      "aggression": 1.470841596,
+      "bluff": 1.101501603,
+      "tightness": 0.586454093,
+      "sizing": 1.332850442,
+      "stickiness": 0.962702778
     },
     {
-      "aggression": 1.300715145,
-      "bluff": 1.009251352,
-      "tightness": 0.588970236,
-      "sizing": 1.274549681,
-      "stickiness": 0.829506802
+      "aggression": 1.424959286,
+      "bluff": 1.006137417,
+      "tightness": 0.605760973,
+      "sizing": 1.261058192,
+      "stickiness": 0.919335555
     },
     {
-      "aggression": 1.363920773,
-      "bluff": 1.05385341,
-      "tightness": 0.595531055,
-      "sizing": 1.325056826,
-      "stickiness": 0.877305022
+      "aggression": 1.492621631,
+      "bluff": 1.13129086,
+      "tightness": 0.586878029,
+      "sizing": 1.359231734,
+      "stickiness": 0.988019659
     },
     {
-      "aggression": 1.411171669,
-      "bluff": 1.203196727,
-      "tightness": 0.564864306,
-      "sizing": 1.433589579,
-      "stickiness": 0.910801783
+      "aggression": 1.512133362,
+      "bluff": 1.141964565,
+      "tightness": 0.584596208,
+      "sizing": 1.358521838,
+      "stickiness": 1.008409494
     },
     {
-      "aggression": 1.412131874,
-      "bluff": 1.142577211,
-      "tightness": 0.582598826,
-      "sizing": 1.397634834,
-      "stickiness": 0.915277808
+      "aggression": 1.511354886,
+      "bluff": 1.130913701,
+      "tightness": 0.591622173,
+      "sizing": 1.356320423,
+      "stickiness": 1.010897753
     },
     {
-      "aggression": 1.417976511,
-      "bluff": 1.158691781,
-      "tightness": 0.579375077,
-      "sizing": 1.408692988,
-      "stickiness": 0.9199717
+      "aggression": 1.516521567,
+      "bluff": 1.141548935,
+      "tightness": 0.58996751,
+      "sizing": 1.362873316,
+      "stickiness": 1.017670296
     },
     {
-      "aggression": 1.423023458,
-      "bluff": 1.182106898,
-      "tightness": 0.573604818,
-      "sizing": 1.423320559,
-      "stickiness": 0.923231334
+      "aggression": 1.520619184,
+      "bluff": 1.152175594,
+      "tightness": 0.587126268,
+      "sizing": 1.368088527,
+      "stickiness": 1.02247845
     },
     {
-      "aggression": 1.441516701,
-      "bluff": 1.176813228,
-      "tightness": 0.575108465,
-      "sizing": 1.4234491,
-      "stickiness": 0.930617517
+      "aggression": 1.540143014,
+      "bluff": 1.156663118,
+      "tightness": 0.588481127,
+      "sizing": 1.383316943,
+      "stickiness": 1.029599188
     },
     {
-      "aggression": 1.460078742,
-      "bluff": 1.274562673,
-      "tightness": 0.558773244,
-      "sizing": 1.486835022,
-      "stickiness": 0.950554966
+      "aggression": 1.558552051,
+      "bluff": 1.228544958,
+      "tightness": 0.577648154,
+      "sizing": 1.430007126,
+      "stickiness": 1.060535558
     },
     {
-      "aggression": 1.468683236,
-      "bluff": 1.186506957,
-      "tightness": 0.583895105,
-      "sizing": 1.436079213,
-      "stickiness": 0.963333979
+      "aggression": 1.56246225,
+      "bluff": 1.232302945,
+      "tightness": 0.579036147,
+      "sizing": 1.433777347,
+      "stickiness": 1.067384981
     },
     {
-      "aggression": 1.464737214,
-      "bluff": 1.204236746,
-      "tightness": 0.576294204,
-      "sizing": 1.44505183,
-      "stickiness": 0.956871946
+      "aggression": 1.553663009,
+      "bluff": 1.205974995,
+      "tightness": 0.584299568,
+      "sizing": 1.416563878,
+      "stickiness": 1.057869649
     },
     {
-      "aggression": 1.466239215,
-      "bluff": 1.22143455,
-      "tightness": 0.571640698,
-      "sizing": 1.454931111,
-      "stickiness": 0.957363069
+      "aggression": 1.55378102,
+      "bluff": 1.204717542,
+      "tightness": 0.584566866,
+      "sizing": 1.414811979,
+      "stickiness": 1.058676327
     },
     {
-      "aggression": 1.463351475,
-      "bluff": 1.251974479,
-      "tightness": 0.562956169,
-      "sizing": 1.467229043,
-      "stickiness": 0.956742408
+      "aggression": 1.555093619,
+      "bluff": 1.193329248,
+      "tightness": 0.586336008,
+      "sizing": 1.403130562,
+      "stickiness": 1.06070185
     },
     {
-      "aggression": 1.453097802,
-      "bluff": 1.231014767,
-      "tightness": 0.565072103,
-      "sizing": 1.452247474,
-      "stickiness": 0.946990742
+      "aggression": 1.545423019,
+      "bluff": 1.174381971,
+      "tightness": 0.588813814,
+      "sizing": 1.390340049,
+      "stickiness": 1.048434409
     },
     {
-      "aggression": 1.443233776,
-      "bluff": 1.18723547,
-      "tightness": 0.571384623,
-      "sizing": 1.423561938,
-      "stickiness": 0.934361147
+      "aggression": 1.534960453,
+      "bluff": 1.140036203,
+      "tightness": 0.595120635,
+      "sizing": 1.370990037,
+      "stickiness": 1.030507638
     },
     {
-      "aggression": 1.419056102,
-      "bluff": 1.133893366,
-      "tightness": 0.579031553,
-      "sizing": 1.384675548,
-      "stickiness": 0.913270678
+      "aggression": 1.512387979,
+      "bluff": 1.095564465,
+      "tightness": 0.602882682,
+      "sizing": 1.340489058,
+      "stickiness": 1.004058978
     },
     {
-      "aggression": 1.415532907,
-      "bluff": 1.123158083,
-      "tightness": 0.580700716,
-      "sizing": 1.376272365,
-      "stickiness": 0.910135543
+      "aggression": 1.507732203,
+      "bluff": 1.084869996,
+      "tightness": 0.604933042,
+      "sizing": 1.332395189,
+      "stickiness": 0.998918821
     },
     {
-      "aggression": 1.297909848,
-      "bluff": 1.073418138,
-      "tightness": 0.56977944,
-      "sizing": 1.314168231,
-      "stickiness": 0.830592636
+      "aggression": 1.487866783,
+      "bluff": 1.116286136,
+      "tightness": 0.584809383,
+      "sizing": 1.33976333,
+      "stickiness": 0.980478402
     },
     {
-      "aggression": 1.279424238,
-      "bluff": 1.018756868,
-      "tightness": 0.578692379,
-      "sizing": 1.269625483,
-      "stickiness": 0.816814668
+      "aggression": 1.460944722,
+      "bluff": 1.057962187,
+      "tightness": 0.594585101,
+      "sizing": 1.298118827,
+      "stickiness": 0.95085467
     },
     {
-      "aggression": 1.249127995,
-      "bluff": 0.94318873,
-      "tightness": 0.594910259,
-      "sizing": 1.203161228,
-      "stickiness": 0.798042953
+      "aggression": 1.418245577,
+      "bluff": 0.975564642,
+      "tightness": 0.61269129,
+      "sizing": 1.232555327,
+      "stickiness": 0.912332624
     },
     {
-      "aggression": 1.260380777,
-      "bluff": 0.968609105,
-      "tightness": 0.589101733,
-      "sizing": 1.225982318,
-      "stickiness": 0.805021137
+      "aggression": 1.435562061,
+      "bluff": 1.003592515,
+      "tightness": 0.606710652,
+      "sizing": 1.255573093,
+      "stickiness": 0.927678154
     },
     {
-      "aggression": 1.192178258,
-      "bluff": 0.949021528,
-      "tightness": 0.57980713,
-      "sizing": 1.191368364,
-      "stickiness": 0.768515691
+      "aggression": 1.358219456,
+      "bluff": 0.975833858,
+      "tightness": 0.596130407,
+      "sizing": 1.212727556,
+      "stickiness": 0.87362957
     },
     {
-      "aggression": 1.208454078,
-      "bluff": 0.906279716,
-      "tightness": 0.605049481,
-      "sizing": 1.167021172,
-      "stickiness": 0.780654496
+      "aggression": 1.35894038,
+      "bluff": 0.966803107,
+      "tightness": 0.604845465,
+      "sizing": 1.212529176,
+      "stickiness": 0.876903175
     },
     {
-      "aggression": 1.213538383,
-      "bluff": 0.920587222,
-      "tightness": 0.600627388,
-      "sizing": 1.18021498,
-      "stickiness": 0.783531649
+      "aggression": 1.366507102,
+      "bluff": 0.979673113,
+      "tightness": 0.602380955,
+      "sizing": 1.223203866,
+      "stickiness": 0.883556465
     },
     {
-      "aggression": 1.216555798,
-      "bluff": 0.941200813,
-      "tightness": 0.592619104,
-      "sizing": 1.196651134,
-      "stickiness": 0.784647679
+      "aggression": 1.373103247,
+      "bluff": 0.993058532,
+      "tightness": 0.598493086,
+      "sizing": 1.232611269,
+      "stickiness": 0.888883821
     },
     {
-      "aggression": 1.250708095,
-      "bluff": 0.95087079,
-      "tightness": 0.592924132,
-      "sizing": 1.21168628,
-      "stickiness": 0.798259592
+      "aggression": 1.402502142,
+      "bluff": 0.998180372,
+      "tightness": 0.601107606,
+      "sizing": 1.249195171,
+      "stickiness": 0.90078339
     },
     {
-      "aggression": 1.274727052,
-      "bluff": 1.091190427,
-      "tightness": 0.566765533,
-      "sizing": 1.328023,
-      "stickiness": 0.82222272
+      "aggression": 1.445359929,
+      "bluff": 1.099734196,
+      "tightness": 0.586674337,
+      "sizing": 1.323898539,
+      "stickiness": 0.954056307
     },
     {
-      "aggression": 1.295407295,
-      "bluff": 1.0333817,
-      "tightness": 0.590057096,
-      "sizing": 1.294997467,
-      "stickiness": 0.838712587
+      "aggression": 1.456077851,
+      "bluff": 1.114999571,
+      "tightness": 0.586215189,
+      "sizing": 1.336352926,
+      "stickiness": 0.96609463
     },
     {
-      "aggression": 1.288691313,
-      "bluff": 1.043457133,
-      "tightness": 0.583166156,
-      "sizing": 1.299366104,
-      "stickiness": 0.83184888
+      "aggression": 1.44730231,
+      "bluff": 1.088998789,
+      "tightness": 0.592474889,
+      "sizing": 1.318980288,
+      "stickiness": 0.957787349
     },
     {
-      "aggression": 1.290062238,
-      "bluff": 1.061316141,
-      "tightness": 0.577687813,
-      "sizing": 1.311284366,
-      "stickiness": 0.832222246
+      "aggression": 1.450121461,
+      "bluff": 1.092252485,
+      "tightness": 0.592050305,
+      "sizing": 1.320251887,
+      "stickiness": 0.961247494
     },
     {
-      "aggression": 1.31202305,
-      "bluff": 1.111343546,
-      "tightness": 0.566067268,
-      "sizing": 1.348331376,
-      "stickiness": 0.841350572
+      "aggression": 1.468323608,
+      "bluff": 1.117115665,
+      "tightness": 0.584349782,
+      "sizing": 1.343486625,
+      "stickiness": 0.965917977
     },
     {
-      "aggression": 1.302800749,
-      "bluff": 1.092334483,
-      "tightness": 0.568310744,
-      "sizing": 1.333052036,
-      "stickiness": 0.834698432
+      "aggression": 1.459635868,
+      "bluff": 1.102461268,
+      "tightness": 0.585756953,
+      "sizing": 1.332954826,
+      "stickiness": 0.955964586
     },
     {
-      "aggression": 1.29815295,
-      "bluff": 1.053032832,
-      "tightness": 0.575569757,
-      "sizing": 1.304177156,
-      "stickiness": 0.828918526
+      "aggression": 1.449775412,
+      "bluff": 1.068285198,
+      "tightness": 0.592441171,
+      "sizing": 1.310994632,
+      "stickiness": 0.942238464
     },
     {
-      "aggression": 1.287387954,
-      "bluff": 1.024780641,
-      "tightness": 0.580771379,
-      "sizing": 1.281145443,
-      "stickiness": 0.821731905
+      "aggression": 1.434646104,
+      "bluff": 1.036411754,
+      "tightness": 0.599169929,
+      "sizing": 1.287160927,
+      "stickiness": 0.928355147
     },
     {
-      "aggression": 1.277926223,
-      "bluff": 0.994817825,
-      "tightness": 0.586798222,
-      "sizing": 1.255966321,
-      "stickiness": 0.814955162
+      "aggression": 1.418023,
+      "bluff": 1.013970174,
+      "tightness": 0.601096486,
+      "sizing": 1.268285887,
+      "stickiness": 0.911977407
     },
     {
-      "aggression": 1.413071474,
-      "bluff": 1.255920491,
-      "tightness": 0.55457851,
-      "sizing": 1.463755991,
-      "stickiness": 0.91413389
+      "aggression": 1.559902738,
+      "bluff": 1.240123356,
+      "tightness": 0.575856963,
+      "sizing": 1.439506508,
+      "stickiness": 1.061976518
     },
     {
-      "aggression": 1.404373768,
-      "bluff": 1.21967169,
-      "tightness": 0.558650309,
-      "sizing": 1.439162538,
-      "stickiness": 0.904173085
+      "aggression": 1.549268284,
+      "bluff": 1.204222771,
+      "tightness": 0.58208475,
+      "sizing": 1.418344209,
+      "stickiness": 1.046284363
     },
     {
-      "aggression": 1.419153295,
-      "bluff": 1.153706178,
-      "tightness": 0.580586155,
-      "sizing": 1.404551227,
-      "stickiness": 0.921109684
+      "aggression": 1.557238517,
+      "bluff": 1.211071165,
+      "tightness": 0.586939877,
+      "sizing": 1.427494518,
+      "stickiness": 1.061696466
     },
     {
-      "aggression": 1.427941988,
-      "bluff": 1.19482579,
-      "tightness": 0.571030431,
-      "sizing": 1.430932473,
-      "stickiness": 0.927197463
+      "aggression": 1.565018983,
+      "bluff": 1.231845567,
+      "tightness": 0.582500764,
+      "sizing": 1.438968692,
+      "stickiness": 1.071480413
     },
     {
-      "aggression": 1.452066319,
-      "bluff": 1.27337989,
-      "tightness": 0.555936735,
-      "sizing": 1.482727595,
-      "stickiness": 0.940578205
+      "aggression": 1.569249081,
+      "bluff": 1.23410746,
+      "tightness": 0.577715416,
+      "sizing": 1.439871559,
+      "stickiness": 1.065409293
     },
     {
-      "aggression": 1.442560483,
-      "bluff": 1.176456532,
-      "tightness": 0.578073069,
-      "sizing": 1.424433456,
-      "stickiness": 0.936145083
+      "aggression": 1.549783301,
+      "bluff": 1.179684678,
+      "tightness": 0.590166385,
+      "sizing": 1.408110834,
+      "stickiness": 1.044004078
     },
     {
-      "aggression": 1.449560729,
-      "bluff": 1.195933148,
-      "tightness": 0.574640143,
-      "sizing": 1.437619066,
-      "stickiness": 0.942313472
+      "aggression": 1.557313923,
+      "bluff": 1.194855284,
+      "tightness": 0.588154405,
+      "sizing": 1.417912697,
+      "stickiness": 1.053977293
     },
     {
-      "aggression": 1.455125827,
-      "bluff": 1.222098901,
-      "tightness": 0.568852908,
-      "sizing": 1.4536801,
-      "stickiness": 0.946464776
+      "aggression": 1.562481185,
+      "bluff": 1.20728129,
+      "tightness": 0.58549829,
+      "sizing": 1.4247119,
+      "stickiness": 1.060422445
     },
     {
-      "aggression": 1.468005368,
-      "bluff": 1.193604437,
-      "tightness": 0.573581428,
-      "sizing": 1.438084304,
-      "stickiness": 0.94739487
+      "aggression": 1.572405437,
+      "bluff": 1.184539618,
+      "tightness": 0.590953103,
+      "sizing": 1.420175666,
+      "stickiness": 1.055771095
     },
     {
-      "aggression": 1.507612537,
-      "bluff": 1.354000572,
-      "tightness": 0.551817001,
-      "sizing": 1.538920704,
-      "stickiness": 0.996721819
+      "aggression": 1.607142402,
+      "bluff": 1.293415406,
+      "tightness": 0.5766774,
+      "sizing": 1.483109212,
+      "stickiness": 1.120243874
     },
     {
-      "aggression": 1.49261197,
-      "bluff": 1.326922971,
-      "tightness": 0.553482822,
-      "sizing": 1.519688495,
-      "stickiness": 0.980927513
+      "aggression": 1.592481404,
+      "bluff": 1.26807147,
+      "tightness": 0.578372029,
+      "sizing": 1.465736589,
+      "stickiness": 1.099583273
     },
     {
-      "aggression": 1.462394204,
-      "bluff": 1.242269841,
-      "tightness": 0.562909944,
-      "sizing": 1.463840853,
-      "stickiness": 0.948646832
+      "aggression": 1.567782433,
+      "bluff": 1.200593351,
+      "tightness": 0.589012327,
+      "sizing": 1.424601557,
+      "stickiness": 1.063600903
     },
     {
-      "aggression": 1.465401668,
-      "bluff": 1.24037689,
-      "tightness": 0.564014321,
-      "sizing": 1.463263002,
-      "stickiness": 0.951632406
+      "aggression": 1.567990634,
+      "bluff": 1.231389102,
+      "tightness": 0.579068679,
+      "sizing": 1.441257008,
+      "stickiness": 1.063070262
     },
     {
-      "aggression": 1.403493051,
-      "bluff": 1.217497497,
-      "tightness": 0.555603705,
-      "sizing": 1.42973404,
-      "stickiness": 0.901090707
+      "aggression": 1.537573967,
+      "bluff": 1.194124413,
+      "tightness": 0.57898867,
+      "sizing": 1.405132586,
+      "stickiness": 1.031898803
     },
     {
-      "aggression": 1.403216528,
-      "bluff": 1.172868004,
-      "tightness": 0.566257776,
-      "sizing": 1.404456195,
-      "stickiness": 0.902553166
+      "aggression": 1.535338847,
+      "bluff": 1.18419072,
+      "tightness": 0.582616237,
+      "sizing": 1.400882165,
+      "stickiness": 1.030638723
     },
     {
-      "aggression": 1.397463922,
-      "bluff": 1.136681427,
-      "tightness": 0.572669299,
-      "sizing": 1.380444738,
-      "stickiness": 0.895702428
+      "aggression": 1.528211903,
+      "bluff": 1.152738855,
+      "tightness": 0.589561274,
+      "sizing": 1.383693989,
+      "stickiness": 1.018969862
     },
     {
-      "aggression": 1.394591388,
-      "bluff": 1.128896741,
-      "tightness": 0.574168343,
-      "sizing": 1.374986307,
-      "stickiness": 0.893651531
+      "aggression": 1.523951519,
+      "bluff": 1.142562648,
+      "tightness": 0.591628569,
+      "sizing": 1.376982136,
+      "stickiness": 1.014320945
     },
     {
-      "aggression": 1.414040316,
-      "bluff": 1.177387312,
-      "tightness": 0.566382989,
-      "sizing": 1.409884822,
-      "stickiness": 0.90861658
+      "aggression": 1.540237744,
+      "bluff": 1.179010181,
+      "tightness": 0.585674979,
+      "sizing": 1.401225411,
+      "stickiness": 1.033960566
     },
     {
-      "aggression": 1.469002306,
-      "bluff": 1.299859135,
-      "tightness": 0.553634665,
-      "sizing": 1.496044182,
-      "stickiness": 0.959807984
+      "aggression": 1.580016051,
+      "bluff": 1.245976492,
+      "tightness": 0.578432852,
+      "sizing": 1.445368764,
+      "stickiness": 1.083799939
     },
     {
-      "aggression": 1.445425764,
-      "bluff": 1.232273652,
-      "tightness": 0.561060917,
-      "sizing": 1.450994691,
-      "stickiness": 0.935028699
+      "aggression": 1.55415538,
+      "bluff": 1.185143494,
+      "tightness": 0.586884081,
+      "sizing": 1.406793748,
+      "stickiness": 1.048007504
     },
     {
-      "aggression": 1.400817395,
-      "bluff": 1.127935407,
-      "tightness": 0.574704476,
-      "sizing": 1.375118355,
-      "stickiness": 0.896742915
+      "aggression": 1.510937151,
+      "bluff": 1.094074824,
+      "tightness": 0.602293013,
+      "sizing": 1.342786823,
+      "stickiness": 0.998398949
     },
     {
-      "aggression": 1.416109467,
-      "bluff": 1.165276037,
-      "tightness": 0.568643991,
-      "sizing": 1.401517245,
-      "stickiness": 0.909087796
+      "aggression": 1.526119039,
+      "bluff": 1.126854019,
+      "tightness": 0.595450165,
+      "sizing": 1.364822848,
+      "stickiness": 1.015253003
     },
     {
-      "aggression": 1.297430936,
-      "bluff": 1.088268368,
-      "tightness": 0.565466584,
-      "sizing": 1.323856937,
-      "stickiness": 0.829187993
+      "aggression": 1.452362756,
+      "bluff": 1.087323274,
+      "tightness": 0.588606795,
+      "sizing": 1.318688999,
+      "stickiness": 0.95192253
     },
     {
-      "aggression": 1.279305385,
-      "bluff": 1.034014786,
-      "tightness": 0.575513214,
-      "sizing": 1.282083531,
-      "stickiness": 0.817678741
+      "aggression": 1.428412716,
+      "bluff": 1.034592483,
+      "tightness": 0.600357061,
+      "sizing": 1.281046205,
+      "stickiness": 0.929660045
     },
     {
-      "aggression": 1.280687172,
-      "bluff": 1.038737145,
-      "tightness": 0.57412377,
-      "sizing": 1.285108166,
-      "stickiness": 0.81826915
+      "aggression": 1.429602725,
+      "bluff": 1.038214573,
+      "tightness": 0.598912397,
+      "sizing": 1.283034141,
+      "stickiness": 0.930507175
     },
     {
-      "aggression": 1.275135716,
-      "bluff": 1.031830233,
-      "tightness": 0.573720154,
-      "sizing": 1.277846908,
-      "stickiness": 0.813585529
+      "aggression": 1.421317736,
+      "bluff": 1.031542826,
+      "tightness": 0.597390397,
+      "sizing": 1.27668086,
+      "stickiness": 0.921089282
     },
     {
-      "aggression": 1.289014716,
-      "bluff": 0.976706863,
-      "tightness": 0.587973614,
-      "sizing": 1.238171722,
-      "stickiness": 0.815041184
+      "aggression": 1.42033911,
+      "bluff": 0.98082413,
+      "tightness": 0.610977507,
+      "sizing": 1.245343994,
+      "stickiness": 0.90742473
     },
     {
-      "aggression": 1.407960498,
-      "bluff": 1.276224712,
-      "tightness": 0.55216704,
-      "sizing": 1.477757728,
-      "stickiness": 0.913524503
+      "aggression": 1.548463083,
+      "bluff": 1.249729363,
+      "tightness": 0.578789036,
+      "sizing": 1.450436682,
+      "stickiness": 1.061853083
     }
   ]
 }

@@ -36,15 +36,15 @@ after winning, feels nothing when pushed off a hand, and blames herself for a su
 **The account** (`web/src/emotion/account.ts`) is a layer of provisional feelings next to her lasting ones. What she
 feels is the saturated union of the two and of what is being released.
 
-| Moment | Rule |
-| --- | --- |
-| A card | Felt at once, provisional. When her equity turns, feelings of the other sign are released in proportion. |
-| His bet, his narrowed range | Prospective: fear, held anger or, with high equity, hope. Never a loss. |
-| An ordinary bet | Weight `s^2 / (s^2 + 3^2)` on the size in bb: an open barely moves her, a 12 bb bet keeps 94%. |
-| Cards shown | No feeling of its own: the result carries it. |
-| Result | Only what the cards have not made her feel yet: `1 - (1 - m) / (1 - borne)`. |
-| Win | Bad provisional feelings are released (half-life 1.5 s); relief grows with the fear and held anger. |
-| Loss | Good ones are released; bad ones stay, held anger in the share the loss made real. |
+| Moment                      | Rule                                                                                                     |
+| --------------------------- | -------------------------------------------------------------------------------------------------------- |
+| A card                      | Felt at once, provisional. When her equity turns, feelings of the other sign are released in proportion. |
+| His bet, his narrowed range | Prospective: fear, held anger or, with equity from about 90%, hope. Never a loss.                        |
+| An ordinary bet             | Weight `s^2 / (s^2 + 2^2)` on the size in bb: an open weighs half as much, a 12 bb bet keeps 97%.         |
+| Cards shown                 | No feeling of its own: the result carries it.                                                            |
+| Result                      | Only what the cards have not made her feel yet: `1 - (1 - m) / (1 - borne)`.                             |
+| Win                         | Bad provisional feelings are released (half-life 1.5 s); relief grows with the fear and held anger.      |
+| Loss                        | Good ones are released; bad ones stay, held anger in the share the loss made real.                       |
 
 **Blame by money.** Each portion of her chips counts with her equity against his real hand when it went in. That gives
 luck and injustice. Her own fault also needs a poor decision by what she knew then, so a bet made in good faith is not

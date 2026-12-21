@@ -344,13 +344,14 @@ describe('engine', () => {
     expect(lose(false).anger).toBeGreaterThan(lose(false).shame);
   });
 
-  it('judges the result by the equity before the deciding card', () => {
+  it('feels the deciding card as injustice and the result adds no second blow', () => {
     const engine = createEngine(MALLORCA);
     engine.event({ kind: 'deal', equity: 0.8, potBb: 120, investedBb: 60 });
     engine.event({ kind: 'street', equity: 0.86, potBb: 120, investedBb: 60 });
     engine.event({ kind: 'street', equity: 0, potBb: 120, investedBb: 60 });
-    const impulses = engine.event({ kind: 'result', netBb: -60, decided: 'showdown' });
-    expect(impulses.some((i) => i.emotion === 'injustice' && i.amount > 0.3)).toBe(true);
+    expect(engine.event({ kind: 'result', netBb: -60, decided: 'showdown' })).toEqual([]);
+    engine.step(3);
+    expect(engine.snapshot().emotions.injustice).toBeGreaterThan(0.3);
   });
 
   it('ignores cards shown after the hand is over', () => {

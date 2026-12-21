@@ -1,6 +1,14 @@
 import type { Card, Rng } from '../cards/index.ts';
 import { MALLORCA, createEngine } from '../emotion/index.ts';
-import type { Cause, Engine, Money, Personality, Snapshot, TableEvent } from '../emotion/index.ts';
+import type {
+  Cause,
+  Engine,
+  Money,
+  Personality,
+  Portion,
+  Snapshot,
+  TableEvent,
+} from '../emotion/index.ts';
 import type { EngineEvent, SeatIndex } from '../engine/index.ts';
 import { equityVsHand, equityVsRange } from '../equity/index.ts';
 import type { WeightedHands } from '../equity/index.ts';
@@ -36,6 +44,24 @@ const SAMPLES = 600;
 const STREETS_LEFT: Readonly<Record<number, number>> = { 0: 3, 3: 2, 4: 1, 5: 0 };
 const NO_SHOWDOWN_EQUITY = 0.5;
 
+interface Stake {
+  chips: number;
+  board: readonly Card[];
+  known: number;
+}
+
+function withoutReturned(stakes: readonly Stake[], returned: number): Stake[] {
+  let left = returned;
+  return [...stakes]
+    .reverse()
+    .map((stake) => {
+      const back = Math.min(left, stake.chips);
+      left -= back;
+      return { ...stake, chips: stake.chips - back };
+    })
+    .reverse();
+}
+
 class TableFeeling implements Feeling {
   private readonly seat: SeatIndex;
   private readonly rng: Rng;
@@ -47,6 +73,7 @@ class TableFeeling implements Feeling {
   private lastPerceived = NO_SHOWDOWN_EQUITY;
   private streetChips: [number, number] = [0, 0];
   private handNumber = 0;
+  private stakes: Stake[] = [];
   private felt: Felt[] = [];
 
   constructor(options: FeelingOptions) {
@@ -71,9 +98,14 @@ class TableFeeling implements Feeling {
         this.range = ALL_HANDS;
         this.lastPerceived = NO_SHOWDOWN_EQUITY;
         this.streetChips = [0, 0];
+        this.stakes = [];
         return;
       case 'blindPosted':
         this.streetChips[event.seat] += event.amount;
+        if (event.seat === this.seat) this.staked(event.amount, [], NO_SHOWDOWN_EQUITY);
+        return;
+      case 'betReturned':
+        if (event.seat === this.seat) this.stakes = withoutReturned(this.stakes, event.amount);
         return;
       case 'holeCards':
         if (event.seat === this.seat) this.dealt(hand);
@@ -87,7 +119,7 @@ class TableFeeling implements Feeling {
         this.acted(event, hand);
         return;
       case 'showdown':
-        this.moved(hand);
+        this.moved(hand, 'reveal');
         return;
       case 'handEnded':
         this.ended(hand);
@@ -165,6 +197,7 @@ class TableFeeling implements Feeling {
     if (event.seat === this.seat) {
       this.herAggressive ||= raise;
       this.own(event, hand);
+      this.staked(event.amount, hand.board, this.equity(hand));
     } else if (event.action.kind === 'call') {
       this.feel({ kind: 'opponentCall' });
     } else if (raise) {
@@ -198,7 +231,7 @@ class TableFeeling implements Feeling {
         kind: 'result',
         netBb,
         decided: 'showdown',
-        lastEquity: this.whenMoneyWentIn(hand),
+        story: this.storyOf(hand),
       });
       return;
     }
@@ -206,11 +239,25 @@ class TableFeeling implements Feeling {
     this.feel({ kind: 'result', netBb, decided: won ? 'heFolded' : 'sheFolded' });
   }
 
-  private whenMoneyWentIn(hand: HandState): number {
+  private staked(chips: number, board: readonly Card[], known: number): void {
+    this.stakes = [...this.stakes, { chips, board, known }];
+  }
+
+  private storyOf(hand: HandState): Portion[] {
+    const her = hand.her;
     const his = playerCardsShown(hand, this.seat);
-    if (hand.her === null || his === null) return NO_SHOWDOWN_EQUITY;
+    if (her === null || his === null) return [];
     const range = [{ cards: his, weight: 1 }];
-    return equityVsRange(hand.her, range, hand.actionBoard, { rng: this.rng, samples: SAMPLES });
+    const byBoard = new Map<number, number>();
+    return this.stakes
+      .filter((stake) => stake.chips > 0)
+      .map(({ chips, board, known }) => {
+        const actual =
+          byBoard.get(board.length) ??
+          equityVsRange(her, range, board, { rng: this.rng, samples: SAMPLES });
+        byBoard.set(board.length, actual);
+        return { chips, actual, known };
+      });
   }
 
   private money(hand: HandState): Money {

@@ -25,9 +25,10 @@ function deal(
   board: string,
   nowMs = 0,
   feeling = createFeeling({ seat: HER, rng: mulberry32(5) }),
+  stacks: [number, number] = [2000, 2000],
 ): Hand {
   let hand = NO_HAND;
-  let step: Step = startHand([2000, 2000], deckOf(her, player, board), 0);
+  let step: Step = startHand(stacks, deckOf(her, player, board), 0);
   const see = (s: Step, now: number) => {
     feeling.advance(now);
     for (const event of s.events) {
@@ -70,6 +71,8 @@ describe('the feeling of a hand', () => {
     const after = hand.feeling.at(4500);
     expect(after.emotions.anger).toBeGreaterThan(before + 0.05);
     expect(after.pressure).toBeGreaterThan(0.9);
+    expect(after.emotions.fear).toBeGreaterThan(hand.feeling.at(2500).emotions.fear);
+    expect(after.emotions.disappointment).toBe(0);
   });
 
   it('hears a mocking line as anger', () => {
@@ -125,8 +128,8 @@ describe("her equity against the player's range", () => {
     expect(equityOf(read)).toBeLessThan(0.3);
     const before = plain.feeling.at(4500).emotions;
     const after = read.feeling.at(4500).emotions;
-    expect(after.disappointment).toBeGreaterThan(before.disappointment + 0.1);
-    expect(after.surprise).toBeGreaterThan(before.surprise + 0.1);
+    expect(after.disappointment + after.distress).toBe(0);
+    expect(before.disappointment + before.distress).toBe(0);
     expect(after.injustice).toBeCloseTo(before.injustice, 12);
     expect(after.anger).toBeGreaterThan(before.anger);
     read.feeling.advance(5000);
@@ -175,6 +178,46 @@ describe("her equity against the player's range", () => {
     const plain = raisedOnTheFlop('Kh Qd');
     plain.act({ kind: 'fold' }, 3000);
     expect(onTheTurn(narrowed.feeling)).toBe(onTheTurn(plain.feeling));
+  });
+});
+
+const RIVER_SUCKOUT = ['Ks Qh', 'Qc 8c', '2d 5c Qd 9s 8d'] as const;
+
+function storyOf(hand: Hand) {
+  const event = hand.feeling
+    .takeFelt()
+    .map((f) => f.event)
+    .find((e) => e.kind === 'result');
+  return event?.kind === 'result' ? (event.story ?? []) : [];
+}
+
+describe('the story of her money', () => {
+  it('blames the river, not herself, for the bad beat of #182', () => {
+    const hand = deal(...RIVER_SUCKOUT);
+    hand.act(raiseTo(200), 1000);
+    hand.act(call, 2000);
+    hand.act(raiseTo(600), 5000);
+    hand.act(call, 6000);
+    hand.act(raiseTo(500), 9000);
+    hand.act(call, 10_000);
+    hand.act(raiseTo(700), 13_000);
+    hand.act(call, 14_000);
+    const { emotions } = hand.feeling.at(17_000);
+    expect(hand.state().ended).toBe(true);
+    expect(emotions.injustice).toBeGreaterThan(emotions.shame);
+    expect(emotions.injustice).toBeGreaterThan(0.3);
+    const story = storyOf(hand);
+    expect(story.reduce((sum, p) => sum + p.chips, 0)).toBe(2000);
+    expect(story.at(-1)?.actual).toBe(0);
+    expect(story[1]?.actual).toBeGreaterThan(0.6);
+  });
+
+  it('does not count a bet that came back to her', () => {
+    const hand = deal('As Ah', 'Js Ts', 'Kc 9d 2s 3h Qh', 0, undefined, [1000, 2000]);
+    hand.act(raiseTo(60), 1000);
+    hand.act(raiseTo(2000), 2000);
+    hand.act(call, 3000);
+    expect(storyOf(hand).reduce((sum, p) => sum + p.chips, 0)).toBe(1000);
   });
 });
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { appraisalOf, appraise } from './appraisal.ts';
+import { appraisalOf, appraise, betWeight } from './appraisal.ts';
 import type { Aggressor, Appraisal, AppraisalContext, Cause, TableEvent } from './appraisal.ts';
 import { noEmotions, smoothstep } from './emotions.ts';
 import type { Emotion, Emotions } from './emotions.ts';
@@ -90,12 +90,12 @@ describe('a lost pot', () => {
 });
 
 describe('a won pot', () => {
-  it('surprises her when she won from behind, and gives the cards the credit', () => {
+  it('gives the cards the credit when she won from behind', () => {
     const won = felt(
       { kind: 'result', netBb: 30, lastEquity: 0.2, decided: 'showdown' },
       traitsOf(MALLORCA),
     );
-    expect(won.surprise).toBeGreaterThan(0.4);
+    expect(won.surprise).toBe(0);
     expect(won.pride).toBeLessThan(won.joy * 0.5);
   });
 
@@ -119,9 +119,9 @@ describe('a bet against her', () => {
 
   it('weighs most when the outcome is open', () => {
     const open = axes(bet(0.5)).value;
-    expect(open).toBeCloseTo(-0.6 * scaled(20), 12);
+    expect(open).toBeCloseTo(-0.6 * betWeight(20), 12);
     expect(axes(bet(0.1)).value).toBeCloseTo(open * 0.36, 12);
-    expect(axes(bet(0.9)).value).toBeCloseTo(open * 0.36, 12);
+    expect(axes(bet(0.75)).value).toBeCloseTo(open * 0.75, 12);
     expect(axes(bet(0.5)).realized).toBe(false);
   });
 
@@ -140,10 +140,21 @@ describe('a bet against her', () => {
   it('weighs the challenge of a raise by its size and by how open the outcome is', () => {
     const raise = (equity: number, sizeBb: number): number =>
       axes(bet(equity, true, sizeBb), traitsOf(MALLORCA), 3).value;
-    expect(raise(0.9, 20)).toBeCloseTo(0.36 * raise(0.5, 20), 12);
+    expect(raise(0.1, 20)).toBeCloseTo(0.36 * raise(0.5, 20), 12);
     expect(raise(0.98, 20)).toBeGreaterThan(-0.06);
-    expect(raise(0.5, 5)).toBeGreaterThan(0.5 * raise(0.5, 20));
-    expect(raise(0.5, 5)).toBeCloseTo((scaled(5) / scaled(20)) * raise(0.5, 20), 12);
+    expect(raise(0.5, 5)).toBeCloseTo((betWeight(5) / betWeight(20)) * raise(0.5, 20), 12);
+  });
+
+  it('welcomes his money when she is far ahead', () => {
+    expect(axes(bet(0.98)).value).toBeGreaterThan(0.3);
+    const happy = felt(bet(0.95, true, 60), traitsOf(MALLORCA));
+    expect(happy.hope).toBeGreaterThan(0.3);
+    expect(happy.anger + happy.fear).toBe(0);
+  });
+
+  it('barely weighs an ordinary bet and keeps the weight of a big one', () => {
+    expect(betWeight(2)).toBeLessThan(0.55 * scaled(2));
+    expect(betWeight(12)).toBeGreaterThan(0.9 * scaled(12));
   });
 
   it('is felt through her leaning: anger when she copes, fear when she does not', () => {
@@ -188,25 +199,27 @@ describe('a new card', () => {
     expect(small.joy).toBeLessThan(0.05);
   });
 
-  it('settles the old expectation by the change and surprises by its size', () => {
+  it('settles the old expectation by the change, without surprise', () => {
     const a = axes(street(0.46, 0.85));
     expect(a.luck).toBe(1);
     expect(a.resolved).toBeCloseTo(0.39, 12);
     expect(a.expected).toBe(0.46);
-    expect(a.unexpected).toBeCloseTo(1 - Math.exp(-3 * 0.24), 12);
+    expect(a.unexpected).toBe(0);
     const flopped = felt(street(0.46, 0.85), traitsOf(MALLORCA));
     expect(flopped.joy).toBeGreaterThan(0.2);
-    expect(flopped.surprise).toBeGreaterThan(0.4);
+    expect(flopped.surprise).toBe(0);
   });
 
-  it('blames the opponent, not the cards, when his action narrows his range', () => {
+  it('is a threat from him, not a loss, when his action narrows his range', () => {
     const narrowed = street(0.8, 0.3, 'opponent');
     const a = axes(narrowed);
     expect(a.luck).toBe(0);
     expect(a.opponent).toBe(1);
     expect(a.value).toBeCloseTo(axes(street(0.8, 0.3)).value, 12);
     const f = felt(narrowed, traitsOf(MALLORCA));
-    expect(f.injustice).toBe(0);
+    expect(a.realized).toBe(false);
+    expect(f.injustice + f.distress + f.disappointment).toBe(0);
+    expect(f.fear).toBeGreaterThan(0.05);
     expect(f.anger).toBeGreaterThan(0.05);
     expect(felt(street(0.8, 0.3), traitsOf(MALLORCA)).injustice).toBeGreaterThan(0.05);
   });
@@ -335,6 +348,9 @@ describe('impulsesOf', () => {
       self: 0,
       opponent: 0,
       luck: 1,
+      robbed: 0,
+      escaped: 0,
+      borne: 0,
       expected: 0,
       unexpected: 0,
       control: 0.5,
