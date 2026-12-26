@@ -32,6 +32,9 @@
   `.claude/skills/` describes the input and how to judge the result.
 - Feeling check: the `feeling-check` skill in `.claude/skills/` reads the same history as an emotionally intelligent
   person and judges whether her feelings and the moves of her style are believable for her character.
+- Face check: `npm run face:check -- <cases.json> [out dir]` renders her face in the face sandbox for given emotion
+  levels, three frames per case and a contact sheet. The `face-check` skill in `.claude/skills/` describes the cases
+  and how to judge whether the face shows what she feels.
 - Screenshots: `npm run contact` builds, plays a seeded game and writes one contact sheet per device,
   `web/e2e/contact/phone.png` and `web/e2e/contact/desktop.png` (gitignored). After a UI change, look at each
   sheet once, as one image, before committing.

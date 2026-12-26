@@ -5,6 +5,7 @@ import type { FaceFrame } from '../../src/face/index.ts';
 import { HAIR } from '../../src/ui/avatar/hair.ts';
 import { mountFace, rigRenderer } from '../../src/ui/avatar/live.ts';
 import type { LiveFace } from '../../src/ui/avatar/live.ts';
+import { queryOf } from './query.ts';
 
 const RIG_BASE = `${import.meta.env.BASE_URL}avatar/her/`;
 
@@ -164,6 +165,7 @@ function render(): void {
 }
 
 async function mount(): Promise<void> {
+  document.body.dataset.ready = '0';
   live?.dispose();
   live = null;
   $('loading').style.display = '';
@@ -174,6 +176,7 @@ async function mount(): Promise<void> {
     onLost: () => void mount(),
   });
   $('loading').style.display = 'none';
+  document.body.dataset.ready = '1';
 }
 
 function setup(): void {
@@ -200,9 +203,25 @@ function setup(): void {
     render();
   });
   state.mood = [...base.mood];
+  applyQuery(select);
   buildSliders();
   render();
   void mount();
+}
+
+function applyQuery(select: HTMLSelectElement): void {
+  const query = queryOf(location.search);
+  if (query.character) {
+    state.character = query.character;
+    select.value = query.character;
+    base = createEngine(PERSONALITIES[state.character]).snapshot();
+    state.mood = [...base.mood];
+  }
+  state.emotions = { ...zero(), ...query.emotions };
+  if (query.mood) state.mood = [...query.mood];
+  if (query.mask === 'own') state.ownMask = true;
+  else if (query.mask !== undefined) state.mask = query.mask;
+  ($('ownMask') as HTMLInputElement).checked = state.ownMask;
 }
 
 setup();
